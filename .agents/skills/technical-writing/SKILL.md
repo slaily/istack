@@ -1,6 +1,6 @@
 ---
 name: technical-writing
-description: "Use when writing or reviewing docs, RFCs, READMEs, or technical documentation. Trigger on /technical-writing. Enforces Diátaxis structure, Google developer style, STE rules, and Global English syntax."
+description: "Use when writing or reviewing docs, ADRs, RFCs, READMEs, or technical documentation. Trigger on /technical-writing. Enforces Diátaxis structure, Google developer style, STE rules, and Global English syntax."
 ---
 
 # Technical writing
