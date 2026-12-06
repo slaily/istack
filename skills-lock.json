@@ -6,10 +6,22 @@
       "source": "./.agents/skills/architect",
       "sourceType": "local"
     },
+    "framing": {
+      "computedHash": "58633b5c35e45ff10c935b3458150e76fd2c23a3047a0a282667d3650b1f1dac",
+      "installMode": "copy",
+      "source": "./.agents/skills/framing",
+      "sourceType": "local"
+    },
     "sharpen": {
       "computedHash": "645309d22946c770686be40de0a0cd9d098462b5cd8d5f7d2df34801f106a301",
       "installMode": "copy",
       "source": "./.agents/skills/sharpen",
+      "sourceType": "local"
+    },
+    "shaping": {
+      "computedHash": "7a13c76923dbd5c0abad46fae43d37cd33c507f38304e61b9c152be0692aebfc",
+      "installMode": "copy",
+      "source": "./.agents/skills/shaping",
       "sourceType": "local"
     },
     "swarm": {
