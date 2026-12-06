@@ -1,0 +1,11 @@
+{
+  "skills": {
+    "unslop-skills": {
+      "computedHash": "b3ff19446e55fb425036d3421094dd76e8d375f7bf53a69d6fbe6233f8cae7e0",
+      "installMode": "copy",
+      "source": "./.agents/skills/unslop-skills",
+      "sourceType": "local"
+    }
+  },
+  "version": 2
+}
