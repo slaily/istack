@@ -1,7 +1,13 @@
 {
   "skills": {
+    "sharpen": {
+      "computedHash": "645309d22946c770686be40de0a0cd9d098462b5cd8d5f7d2df34801f106a301",
+      "installMode": "copy",
+      "source": "./.agents/skills/sharpen",
+      "sourceType": "local"
+    },
     "technical-writing": {
-      "computedHash": "7401055c1744e6281aabf6ae781e3c97614c0884e3b5e924c44fb4a25ef23d2d",
+      "computedHash": "d7ce4928d95d36d6339203a24aaf96a0ca4e6f07611f1f462cc244be26742f9c",
       "installMode": "copy",
       "source": "./.agents/skills/technical-writing",
       "sourceType": "local"

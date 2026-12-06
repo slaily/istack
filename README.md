@@ -10,6 +10,7 @@ Iliyan Slavov's opinionated AI stack.
 | `define-evals` | You need eval suites and cases for a skill or ADLC workflow. |
 | `openwiki-setup` | You want to onboard a repo to OpenWiki. |
 | `run-evals` | You want to run an eval suite and grade the results. |
+| `sharpen` | You want a deeper version of a task, not a bigger one. Use for `/sharpen`. |
 | `technical-writing` | You are writing or reviewing docs, RFCs, or READMEs. |
 | `unslop-skills` | You want to audit and refactor an existing skill. |
 
