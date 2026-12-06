@@ -7,6 +7,21 @@ description: Use when asked to review code, review a diff or PR, check changes b
 
 Multi-axis review across four dimensions: correctness, readability, performance, and architecture.
 
+## Gotchas
+
+- Repo-specific rules in `.agents/adlc/CODE_REVIEW.md` override every default in this skill. Read it before applying any axis.
+- Use a three-dot diff (`git diff <fixed-point>...HEAD`) for pull-request comparisons. A two-dot diff compares the tips and misses the merge-base semantics reviewers expect.
+- One `critical` finding forces `REQUEST_CHANGES`, whatever the computed score.
+- Run the whole review yourself; do not spawn sub-agents.
+
+## Workflow
+
+- [ ] Pin the fixed point and confirm the diff is non-empty.
+- [ ] Read `.agents/adlc/CODE_REVIEW.md` and any files it references.
+- [ ] Read `AGENTS.md`, `ARCHITECTURE.md`, and `docs/conventions.md` when they exist in the repo.
+- [ ] Run the review across all four axes in one pass.
+- [ ] Emit findings as structured objects, then derive the score and verdict last.
+
 ## Pin the fixed point
 
 Whatever the invoker said is the fixed point (a commit SHA, branch name, tag, `main`, `HEAD~5`, etc.). If none was specified: on a pull request, use the PR's base branch.
@@ -17,38 +32,15 @@ Before going further, confirm the fixed point resolves (`git rev-parse <fixed-po
 
 ## Read .agents/adlc/CODE_REVIEW.md
 
-Repo specific code review rules live in one file in the repo under `.agents/adlc/CODE_REVIEW.md`. Read it **fresh every run** — its rules change. Where it and this skill overlap, it wins: its axes, severities, weights, points, verdict, and output shape all replace the defaults here. Everything below applies as-is when there is no .agents/adlc/CODE_REVIEW.md, and fills any gap the file leaves.
+Read `.agents/adlc/CODE_REVIEW.md` fresh every run — its rules change. Where it overlaps with this skill, it wins: its axes, severities, weights, points, verdict, and output shape replace the defaults here. Apply everything below as-is only when that file is absent; otherwise use this skill only to fill gaps the file leaves.
 
-Follow the files `.agents/adlc/CODE_REVIEW.md` references, on the conditions it states, and treat their rules with the same precedence.
+Follow any files `.agents/adlc/CODE_REVIEW.md` references under the conditions it states; treat their rules with the same precedence.
 
-Also read these when they exist:
+Read these files when they exist in the repo:
 
 - `AGENTS.md` — repo instructions
 - `ARCHITECTURE.md` — module map, boundaries, architectural decisions
 - `docs/conventions.md` — patterns and anti-patterns
-
-## Review offloading
-
-How the review splits across sub-agents when the runner supports delegation (single-agent
-runners apply the axes themselves and skip this section).
-
-**Default split — one sub-agent per axis, one pass each:**
-
-- Spawn exactly four reviewers: correctness, readability, performance, architecture.
-  Each gets the same pinned diff and repo rules, reviews **only its axis**, and returns
-  findings in the schema below.
-- Reviewers record findings **incrementally as they find them** (append to the shared
-  scratchpad or emit per finding) — never as one monolithic final message; the
-  coordinator assembles the finding list from what was recorded, so a lost final reply
-  loses nothing.
-- A reviewer that returns nothing recorded gets **at most one retry**; if the retry also
-  records nothing, the coordinator reviews that axis itself rather than spawning more.
-- The coordinator assembles; it does not re-review or re-verify an axis that
-  returned findings.
-
-**Repo override:** a `## Review offloading` section in `.agents/adlc/CODE_REVIEW.md`
-replaces this default; the incremental-recording and single-retry rules still hold
-unless it says otherwise.
 
 ## The review axes
 
