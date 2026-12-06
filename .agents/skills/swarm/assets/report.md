@@ -6,13 +6,13 @@ Use this template for the consolidated report in Phase D.
 
 - Shape: [slices / race / mixed]
 - Race rule: [first pass / rank all / best-of, or N/A]
-- Workers spawned: N
-- Workers dropped: N
+- Subagents spawned: N
+- Subagents dropped: N
 - Gaps: N
 
 ## Result table
 
-| Worker | Slice / Arm | Result | Evidence |
+| Subagent | Slice / Arm | Result | Evidence |
 |---|---|---|---|
 | ... | ... | PASS / ISSUES / BLOCKED | ... |
 
@@ -25,7 +25,7 @@ One line per proved issue.
 
 ## Gaps
 
-One line per missing or invalid worker result.
+One line per missing or invalid subagent result.
 
 1. ...
 

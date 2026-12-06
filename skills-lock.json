@@ -7,7 +7,7 @@
       "sourceType": "local"
     },
     "swarm": {
-      "computedHash": "e32fa58c9729809a15e31c2d15c8c227be8b74db14a3ca0f2500bf2747c0bd36",
+      "computedHash": "30dd4990cd2aba7af011360c3d229394f1dc1c0687ac6d1ff70dcdfce0ae9a7f",
       "installMode": "copy",
       "source": "./.agents/skills/swarm",
       "sourceType": "local"
