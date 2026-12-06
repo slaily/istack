@@ -17,6 +17,7 @@ Iliyan Slavov's opinionated AI stack.
 | `swarm` | You want to fan out parallel workers and return one consolidated report. Use for `/swarm`, 'swarm this', or parallel coverage, races, gauntlets, and exploration. |
 | `technical-writing` | You are writing or reviewing docs, ADRs, RFCs, or READMEs. |
 | `unslop-skills` | You want to audit and refactor an existing skill. |
+| `writer` | You want to write a blog post or essay one mode at a time: research, ideate, draft, review, revise, or polish. |
 
 ## Setup
 

@@ -12,16 +12,16 @@
       "source": "./.agents/skills/framing",
       "sourceType": "local"
     },
-    "sharpen": {
-      "computedHash": "645309d22946c770686be40de0a0cd9d098462b5cd8d5f7d2df34801f106a301",
-      "installMode": "copy",
-      "source": "./.agents/skills/sharpen",
-      "sourceType": "local"
-    },
     "shaping": {
       "computedHash": "7a13c76923dbd5c0abad46fae43d37cd33c507f38304e61b9c152be0692aebfc",
       "installMode": "copy",
       "source": "./.agents/skills/shaping",
+      "sourceType": "local"
+    },
+    "sharpen": {
+      "computedHash": "645309d22946c770686be40de0a0cd9d098462b5cd8d5f7d2df34801f106a301",
+      "installMode": "copy",
+      "source": "./.agents/skills/sharpen",
       "sourceType": "local"
     },
     "swarm": {
@@ -40,6 +40,12 @@
       "computedHash": "b3ff19446e55fb425036d3421094dd76e8d375f7bf53a69d6fbe6233f8cae7e0",
       "installMode": "copy",
       "source": "./.agents/skills/unslop-skills",
+      "sourceType": "local"
+    },
+    "writer": {
+      "computedHash": "840e054b936007e5e284c2e14c19d36919616ced366ea313f0d210f176beb97c",
+      "installMode": "copy",
+      "source": "./.agents/skills/writer",
       "sourceType": "local"
     }
   },
