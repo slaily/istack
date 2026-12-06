@@ -1,7 +1,6 @@
 ---
 name: technical-writing
 description: "Use when writing or reviewing docs, RFCs, READMEs, or technical documentation. Trigger on /technical-writing. Enforces Diátaxis structure, Google developer style, STE rules, and Global English syntax."
-disable-model-invocation: true
 ---
 
 # Technical writing
@@ -10,7 +9,6 @@ Write so a tired engineer understands on the first read.
 
 ## Gotchas
 
-- Apply the **unslop-skills** skill to every doc this skill touches. That skill owns the slop-pattern catalog: AI vocabulary, filler, hedging, formatting tells.
 - Product UI strings are not documentation. Use your product's copy guidelines for those.
 - Indent code snippets with tabs. Write real paths. Make every count or tree claim true in the current version, and include the command that regenerates it.
 
@@ -69,8 +67,3 @@ One document, one mode. Don't mix modes. Split and link instead.
 - Use periods, not semicolons or em dashes. No slashes, and no "(s)". Make text in parentheses a full grammatical unit.
 - Call each thing by one name, everywhere.
 - Skip idioms, colloquialisms, Latin abbreviations, and metaphors.
-
-## Voice and repo specifics
-
-- Apply the **unslop-skills** skill to every doc this skill touches.
-- Product UI strings are not documentation. Use your product's copy guidelines for those.
