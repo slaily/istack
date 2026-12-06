@@ -12,6 +12,15 @@ Write so a tired engineer understands on the first read.
 - Product UI strings are not documentation. Use your product's copy guidelines for those.
 - Indent code snippets with tabs. Write real paths. Make every count or tree claim true in the current version, and include the command that regenerates it.
 
+## Output templates
+
+Use the template that matches the document the user asked for:
+
+- For an RFC, use `assets/rfc-template.md`.
+- For an ADR, use `assets/adr-template.md`.
+
+Keep the metadata table current. Remove sections that do not apply. Do not add sections that the template does not already include without asking the user.
+
 ## Core rules
 
 - Cut every word that does no work.
