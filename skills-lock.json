@@ -6,6 +6,12 @@
       "source": "./.agents/skills/sharpen",
       "sourceType": "local"
     },
+    "swarm": {
+      "computedHash": "4f2afbacdc0f2319cf7a7511bf7c168f87bf2eecede88b65d46ef540b6f17424",
+      "installMode": "copy",
+      "source": "./.agents/skills/swarm",
+      "sourceType": "local"
+    },
     "technical-writing": {
       "computedHash": "07ac5486f2eb52aec1ce584ddeec9552f70737e1ddb6cf15f5aa93e1000ed289",
       "installMode": "copy",
