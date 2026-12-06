@@ -18,12 +18,6 @@
       "source": "./.agents/skills/shaping",
       "sourceType": "local"
     },
-    "sharpen": {
-      "computedHash": "645309d22946c770686be40de0a0cd9d098462b5cd8d5f7d2df34801f106a301",
-      "installMode": "copy",
-      "source": "./.agents/skills/sharpen",
-      "sourceType": "local"
-    },
     "swarm": {
       "computedHash": "30dd4990cd2aba7af011360c3d229394f1dc1c0687ac6d1ff70dcdfce0ae9a7f",
       "installMode": "copy",

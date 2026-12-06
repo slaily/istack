@@ -13,7 +13,6 @@ Iliyan Slavov's opinionated AI stack.
 | `framing` | You have a raw feature request or complaint and need to define the problem, outcome, and appetite. |
 | `run-evals` | You want to run an eval suite and grade the results. |
 | `shaping` | You have a framed problem and need to compare solutions and slice them for build. |
-| `sharpen` | You want a deeper version of a task, not a bigger one. Use for `/sharpen`. |
 | `swarm` | You want to fan out parallel workers and return one consolidated report. Use for `/swarm`, 'swarm this', or parallel coverage, races, gauntlets, and exploration. |
 | `technical-writing` | You are writing or reviewing docs, ADRs, RFCs, or READMEs. |
 | `unslop-skills` | You want to audit and refactor an existing skill. |

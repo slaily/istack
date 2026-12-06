@@ -1,6 +1,0 @@
-# Generated agent directories
-# Source skills live in .agents/skills/; npx skills can install them here for other agents.
-.claude/
-
-# Eval workspace
-evals-workspace/
