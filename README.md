@@ -8,8 +8,11 @@ Iliyan Slavov's opinionated AI stack.
 |---|---|
 | `code-review` | You need a diff or PR reviewed. Emits structured findings, a score, and an `APPROVE` / `COMMENT` / `REQUEST_CHANGES` verdict. |
 | `define-evals` | You need eval suites and cases for a skill or ADLC workflow. |
+| `architect` | You need to design a system, module, or component from scratch across distributed systems, agentic workloads, or cloud infrastructure. |
 | `openwiki-setup` | You want to onboard a repo to OpenWiki. |
+| `framing` | You have a raw feature request or complaint and need to define the problem, outcome, and appetite. |
 | `run-evals` | You want to run an eval suite and grade the results. |
+| `shaping` | You have a framed problem and need to compare solutions and slice them for build. |
 | `sharpen` | You want a deeper version of a task, not a bigger one. Use for `/sharpen`. |
 | `swarm` | You want to fan out parallel workers and return one consolidated report. Use for `/swarm`, 'swarm this', or parallel coverage, races, gauntlets, and exploration. |
 | `technical-writing` | You are writing or reviewing docs, ADRs, RFCs, or READMEs. |
