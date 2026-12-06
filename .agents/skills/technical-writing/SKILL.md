@@ -1,6 +1,6 @@
 ---
 name: technical-writing
-description: "Use when writing or reviewing docs, RFCs, READMEs, PR descriptions, or commit messages. Trigger on /technical-writing. Enforces Diátaxis structure, Google developer style, STE rules, and Global English syntax."
+description: "Use when writing or reviewing docs, RFCs, READMEs, or technical documentation. Trigger on /technical-writing. Enforces Diátaxis structure, Google developer style, STE rules, and Global English syntax."
 disable-model-invocation: true
 ---
 
@@ -11,9 +11,10 @@ Write so a tired engineer understands on the first read.
 ## Gotchas
 
 - Apply the **unslop-skills** skill to every doc this skill touches. That skill owns the slop-pattern catalog: AI vocabulary, filler, hedging, formatting tells.
-- PR descriptions and commit messages are writing too. Every layer except Diátaxis applies to them. A PR body is a briefing that a reviewer can read in under a minute. Do not paste swarm logs, SHA lists, or metric tables. Link them.
 - Product UI strings are not documentation. Use your product's copy guidelines for those.
-- Indent code snippets with tabs. Write real paths. Make every count or tree claim true at the commit that lands it, and include the command that regenerates it.
+- Indent code snippets with tabs. Write real paths. Make every count or tree claim true in the current version, and include the command that regenerates it.
+
+## Core rules
 
 - Cut every word that does no work.
 - Use the short, everyday word: "use", not "utilize".
@@ -72,5 +73,4 @@ One document, one mode. Don't mix modes. Split and link instead.
 ## Voice and repo specifics
 
 - Apply the **unslop-skills** skill to every doc this skill touches.
-- PR descriptions and commit messages are writing too. Every layer except Diátaxis applies to them.
 - Product UI strings are not documentation. Use your product's copy guidelines for those.

@@ -1,7 +1,7 @@
 {
   "skills": {
     "technical-writing": {
-      "computedHash": "c3526f1c9484d504f54275c3025acdc3c4d0448711a7cefb2ae4a229b290b609",
+      "computedHash": "7401055c1744e6281aabf6ae781e3c97614c0884e3b5e924c44fb4a25ef23d2d",
       "installMode": "copy",
       "source": "./.agents/skills/technical-writing",
       "sourceType": "local"
