@@ -1,5 +1,11 @@
 {
   "skills": {
+    "technical-writing": {
+      "computedHash": "ac7e93b3a86d3080c8da4d7c43b8c174b4104f919e3d3dfb23a9ea5ebaeb233e",
+      "installMode": "copy",
+      "source": "./.agents/skills/technical-writing",
+      "sourceType": "local"
+    },
     "unslop-skills": {
       "computedHash": "b3ff19446e55fb425036d3421094dd76e8d375f7bf53a69d6fbe6233f8cae7e0",
       "installMode": "copy",
