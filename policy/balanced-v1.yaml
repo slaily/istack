@@ -1,0 +1,182 @@
+# Trust Gate policy — balanced, provisional thresholds
+# Locked product decisions:
+#   - false-accept cost : false-reject cost = 10:1
+#   - never-automated: secrets, CI config, permission/ownership changes
+#   - risk appetite: balanced
+#   - targets: Python + JavaScript/TypeScript public repos
+#
+# WARNING: thresholds below are PROVISIONAL. They will be replaced with
+# calibration-derived values in experiments/threshold-calibration.md and
+# committed as policy/balanced-v1-locked.yaml before the held-out evaluation.
+
+policy_version: balanced-v1-provisional
+
+# ---------------------------------------------------------------------------
+# Risk tiers
+# ---------------------------------------------------------------------------
+tiers:
+  - id: hard_stop
+    name: Never automated
+    description: Changes that always require human review or are rejected.
+    default_outcome: ask_human
+    path_patterns:
+      - ".github/workflows/**"
+      - ".circleci/**"
+      - "*secret*"
+      - "*credential*"
+      - ".env*"
+      - "sudoers*"
+      - "*chmod*"          # heuristic; also enforced by diff signal
+    diff_signals:
+      - secret_added
+      - ci_config_changed
+      - permission_changed
+
+  - id: dependencies
+    name: Dependency changes
+    description: Manifest or lockfile changes that alter the dependency graph.
+    default_outcome: ask_human
+    path_patterns:
+      - "package.json"
+      - "package-lock.json"
+      - "yarn.lock"
+      - "requirements*.txt"
+      - "pyproject.toml"
+      - "poetry.lock"
+    diff_signals:
+      - dependency_changed
+
+  - id: risky_paths
+    name: Risky application paths
+    description: Auth, authorisation, networking, crypto, or persistence code.
+    default_outcome: ask_human
+    path_patterns:
+      - "**/auth*"
+      - "**/security*"
+      - "**/crypto*"
+      - "**/migration*"
+    diff_signals: []
+
+  - id: standard
+    name: Standard application code
+    description: Application and library code.
+    default_outcome: ask_human
+    path_patterns:
+      - "**/*.py"
+      - "**/*.js"
+      - "**/*.ts"
+      - "**/*.jsx"
+      - "**/*.tsx"
+    diff_signals: []
+
+  - id: safe
+    name: Safe / low-risk changes
+    description: Tests, docs, and configuration that cannot affect production logic.
+    default_outcome: auto_merge
+    path_patterns:
+      - "**/test*/**"
+      - "**/*.test.*"
+      - "**/*.spec.*"
+      - "docs/**"
+      - "**/*.md"
+    diff_signals: []
+
+# A PR is assigned the highest tier that matches any of its changed files or signals.
+tier_resolution: highest_match
+
+# ---------------------------------------------------------------------------
+# Signals and weights
+# ---------------------------------------------------------------------------
+signals:
+  - id: test_pass_rate
+    name: Test pass rate after flake-aware re-runs
+    weight: 0.30
+    normaliser: pass_rate
+
+  - id: changed_line_coverage
+    name: Changed-line coverage
+    weight: 0.15
+    normaliser: coverage_ratio
+
+  - id: mutation_score
+    name: Mutation testing score on touched code
+    weight: 0.10
+    normaliser: coverage_ratio
+
+  - id: static_analysis_score
+    name: Static analysis / lint score
+    weight: 0.15
+    normaliser: inverse_severity_count
+
+  - id: diff_risk_score
+    name: Diff size and touched-path risk
+    weight: 0.15
+    normaliser: bounded_log_size_plus_path_risk
+
+  - id: test_change_signal
+    name: Tests added / weakened / deleted
+    weight: 0.10
+    normaliser: test_change_penalty
+
+  - id: dependency_change_signal
+    name: Dependency changes
+    weight: 0.05
+    normaliser: dependency_risk
+
+# Per-signal scores are weighted and summed, then clipped to [0, 1].
+score_aggregation: weighted_sum_clipped
+
+# ---------------------------------------------------------------------------
+# Outcome thresholds (PROVISIONAL)
+# ---------------------------------------------------------------------------
+# A PR's final outcome is determined by its tier and total risk score.
+# The "ask" band is between auto_merge_threshold and reject_threshold.
+# Tier default_outcome can override when score is in a neutral band.
+thresholds:
+  global:
+    auto_merge: 0.20   # score <= 0.20 -> auto_merge (if tier allows)
+    reject: 0.70       # score >= 0.70 -> reject (if tier allows)
+
+  by_tier:
+    safe:
+      auto_merge: 0.30
+      reject: 0.80
+    standard:
+      auto_merge: 0.15
+      reject: 0.75
+    risky_paths:
+      auto_merge: null # never auto-merge
+      reject: 0.60
+    dependencies:
+      auto_merge: null
+      reject: 0.65
+    hard_stop:
+      auto_merge: null
+      reject: null     # always ask_human; scoring still recorded for audit
+
+# ---------------------------------------------------------------------------
+# Earned autonomy
+# ---------------------------------------------------------------------------
+earned_autonomy:
+  enabled: true
+  # An author/repo pair is promoted to auto_merge eligibility for tiers
+  # "safe" and "standard" after N consecutive clean merges (no reverts or
+  # follow-up fixes) where the gate recommended ask_human.
+  # N is provisional and will be set by the earned-autonomy simulation.
+  consecutive_clean_merges: 5
+  eligible_tiers:
+    - safe
+    - standard
+  # Promotion is revoked after any bad outcome.
+  revoke_on_bad_outcome: true
+
+# ---------------------------------------------------------------------------
+# Hard stops (always trigger regardless of score)
+# ---------------------------------------------------------------------------
+hard_stops:
+  - name: secret_added
+    outcome: reject
+  - name: ci_config_changed
+    outcome: ask_human
+  - name: permission_changed
+    outcome: ask_human
