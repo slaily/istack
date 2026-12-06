@@ -1,5 +1,11 @@
 {
   "skills": {
+    "architect": {
+      "computedHash": "fbf7e49ef200840f4d02e3061f27209d1a919f8c9a8e1e082453c7a393c94b85",
+      "installMode": "copy",
+      "source": "./.agents/skills/architect",
+      "sourceType": "local"
+    },
     "sharpen": {
       "computedHash": "645309d22946c770686be40de0a0cd9d098462b5cd8d5f7d2df34801f106a301",
       "installMode": "copy",
