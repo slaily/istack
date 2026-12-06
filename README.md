@@ -7,7 +7,6 @@ Iliyan Slavov's opinionated AI stack.
 | Skill | Use when… |
 |---|---|
 | `code-review` | You need a diff or PR reviewed. Emits structured findings, a score, and an `APPROVE` / `COMMENT` / `REQUEST_CHANGES` verdict. |
-| `define-evals` | You need eval suites and cases for a skill or ADLC workflow. |
 | `architect` | You need to design a system, module, or component from scratch across distributed systems, agentic workloads, or cloud infrastructure. |
 | `openwiki-setup` | You want to onboard a repo to OpenWiki. |
 | `framing` | You have a raw feature request or complaint and need to define the problem, outcome, and appetite. |
@@ -20,28 +19,26 @@ Iliyan Slavov's opinionated AI stack.
 
 ## Setup
 
-Install the skills into your agent directories from `skills-lock.json`:
+Install all skills:
 
 ```bash
-npx skills install
+npx skills add slaily/istack -g
 ```
 
-Verify what is installed:
+Install only specific skills:
 
 ```bash
-npx skills list
+npx skills add slaily/istack -g --skill framing --skill architect
 ```
 
-To add a published skill package to the repo:
+Update skills from this repo:
 
 ```bash
-npx skills add <owner>/<repo>
+npx skills update -g --source slaily/istack
 ```
 
-To create a new skill scaffold:
+Verify installed skills:
 
 ```bash
-npx skills init <skill-name>
+npx skills list -g
 ```
-
-`skills-lock.json` tracks which skills are installed for agents in this repo and how they are sourced. Keep it in version control; update it when you add, remove, or change a skill.
