@@ -1,12 +1,16 @@
 # Operating the Company
 
-Loaded by mode `operate`: co-founder friction, hiring, culture, board, downturn, time, and "I'm drowning" requests.
+Loaded by mode `operate`: co-founder friction, board, cash, downturn, founder-to-CEO, acquisition offers and exits, founder mindset, time, and "I'm drowning" requests.
+
+For hiring, interviews, performance, team, culture, and leadership, load `team.md`.
 
 ## Contents
 
 - [Intake](#intake)
 - [Runway and efficiency math](#runway-and-efficiency-math)
 - [Frameworks](#frameworks)
+  - [Acquisition offers and exit decisions](#acquisition-offers-and-exit-decisions-synthesis)
+  - [Defense and Offense hats](#defense-and-offense-hats-start-playing-offense-nfx-2020)
 - [Diagnostic questions](#diagnostic-questions)
 - [Numbers and heuristics](#numbers-and-heuristics)
 - [Traps](#traps)
@@ -160,8 +164,37 @@ No scripts exist. Show every step of the arithmetic in the reply. State the inpu
 - Ultimate shift: see reality and still believe.
 - How to apply: Ask where the founder sits in the grief cycle. Re-estimate the timeline at 2-3x. Ask for one push-while-others-coast move.
 
-### Five mind shifts, founder to CEO [how-ceos-think-mental-models-shift-founder-to-ceo, PF 2020]
+### Defense and Offense hats [start-playing-offense, NFX 2020]
+- When to use: after the defensive cuts are done, or the founder only cuts and hibernates. Run it after the crisis frame and the 39 moves above; it extends their "Gaining ground" part. Examples are from the 2020 remote shift (dated 2020).
+- Wartime vs peacetime is not a phase. Wear both hats in the same day. Defense Hat: cut costs, lay off, extend runway, focus on not losing. Offense Hat: "with no restrictions, how do I come out of this as the winner?"
+- Playing to win in a downturn (3): take risks to widen the gap; spend on the future when few others can; spending when everyone else spends dilutes your resources.
+- Switch on purpose. Use a physical cue (the author splashed cold water on his face and wore "high-energy" clothes). Do not walk into the cost-cut meeting thinking about winning, or into the growth meeting thinking about not losing.
+- Calibrate founder time on Offense: 20% or less during the cuts; 20%, then 50% once staffing and spend are reset; about 80% one to two months after the reset.
+- The team lags the CEO. At a CEO 50-50 split, the team sits at 40-60 or 30-70; senior people sit closer to the CEO. Do not push heavy offense, especially new spend, right after a layoff.
+- Split the hats: give Defense to a co-founder, or name an "Offense Team" shielded from the painful meetings with a clean slate.
+- Offense Hat questions (11): biggest advantage; ability to grow faster now; what competitors will not do; what they will cut that you keep funding; where customers will struggle; where competitors' changes upset customers; how to take advantage; where to be 2x as aggressive; how to come out 10x better; what your raise lets you do that unfunded rivals cannot; how to run forward faster.
+- 17 offense questions (source says not exhaustive):
+  1-4. Growth spend: is marketing cheaper with better returns; is ARPU higher so you can spend more; is the audience more available for sales; can remote selling multiply meetings.
+  5. Pricing: push longer contracts for reliable cash flow.
+  6-7. Talent: can you recruit better people now; can remote hiring add quality at lower cost.
+  8-9. Product: can you open a product gap now; can you collect deeper customer feedback while customers are available.
+  10-11. Brand: can marketing open an awareness gap on slower rivals; will customers amplify you now.
+  12. Org: can you fix organizational issues while people are focused and open.
+  13. M&A: can you buy a competitor or adjacent company for customers, engineers, or product.
+  14-15. Community and free: supercharge the community; give a component free or open source to take share, convert later.
+  16. Capital: which investors, or strategics with frozen internal innovation, would fund spending now.
+  17. Employees: what would raise loyalty, and where can you help those in need.
+- Hibernation test: if all you can do is cut and wait, the idea may be too weak to survive the crisis. Consider a new idea.
+- How to apply: Ask what share of last week went to Offense and compare it with the calibration. Pick 3 of the 17 questions and name an owner for each.
+
+### Five mind shifts, founder to CEO [how-ceos-think-mental-models-shift-founder-to-ceo, PF 2020] [strong-startup-ceo, NFX pre-2019]
 - When to use: the company outgrows the founder's product-manager mode, or the founder is a bottleneck.
+- CEO as manager, a 5-stage cycle [strong-startup-ceo, NFX pre-2019]: (1) define strategy, the vector; (2) recruit the team best placed to execute it; (3) set goals and let the team run; (4) assist when the team hits trouble or drifts off course; (5) monitor and reassess strategy and team, then restart. Run it weekly in a startup, monthly in a large company.
+- CEO as leader, orbiting the cycle [strong-startup-ceo, NFX pre-2019]: people, vision, culture. Your example is the ceiling for the team on these three, not the floor.
+  - People: hire slower than you do anything else; a bad hire costs more than a failed experiment. Care visibly: make time for 1:1s; let the team speak first, because people rarely challenge a view the CEO already stated.
+  - Vision: repeat the "why" far more often than feels needed. Show each person how their role ties to it. Test it by calling employees and asking them the strategy.
+  - Culture (5 levers): encourage collaboration; push communication and transparency; fight complacency after success; promote self-awareness, so challenging the CEO is welcome; be optimistic.
+  - Daily check: Am I taking the team where it ought to go? Am I stuck in management or leading? Am I leading by example?
 1. Pick a clear North Star. Optimize value for the highest-leverage constituency. Being polarizing is fine (Trulia chose consumers over agents).
 2. Understand your multiple constituents. Write down and stack-rank each one's metrics and needs. In trade-offs, side with the most important one.
 3. Seek advice and feedback. Find straight talkers and act on what they say. Use AMAs, anonymous surveys, and 360s. Cover knowledge, mental health, and leadership (guest: Iman Abuzeid).
@@ -174,7 +207,7 @@ No scripts exist. Show every step of the arithmetic in the reply. State the inpu
 - Founder-Dictator trap: you think you are egalitarian but run central planning. Remedies: move from product manager to company manager; loosen control to gain knowledge and speed; control only strategic and mission-critical decisions; run a consistent empowerment process (the Slingshot meeting).
 - Invincibility trap: winning too much hides problems. Remedies: processes that force reality checks; celebrate wins with leaders present; regular team and customer surveys; 2-3 tough advisors.
 - Founder press is not company press. Early press, conferences, and podcasts rarely win customers or talent and can inform competitors. Never air dirty laundry.
-- Ego check on exits: Flint rejected Zillow repeatedly, then took 24 hours to ask if he believed his own B.S. (result: $3.5B merger). Decide for all shareholders.
+- Ego check on exits: moved to "Acquisition offers and exit decisions" below (step 2).
 - How to apply: Ask whether the board deck has bad news. Ask what the founder changed after the last critique.
 
 ### Pyramid of co-founder success [the-pyramid-of-cofounder-success, PF 2021]
@@ -195,82 +228,32 @@ No scripts exist. Show every step of the arithmetic in the reply. State the inpu
 - Landing spots when a role outgrows a co-founder: recruiting, key customers, new product development, culture.
 - How to apply: Score each of the 13 items red, amber, or green. Return 3 actions. Stay neutral when only one founder is in the conversation.
 
-### Interpersonal tools: good vs great leaders [good-vs-great-leaders, JC 2021] [carole-robin, JC 2021, guest: Carole Robin]
-- When to use: the founder carries everything alone, or the team stops telling the truth.
-- Start from "Why would somebody follow me?"
-- 15% rule: picture 3 zones (safety, learning, danger). Disclose about 15% beyond your comfort zone.
-- Appropriate authenticity: name the bad news, admit you lack all the answers, offer a path forward. Do not confess helplessness. Do not wave it away.
-- A bigger power gap means less truth. "In the absence of data, people make stuff up." Address pinches before they become crunches.
-- Task conflict is healthy. Relationship conflict ("I don't feel heard") is destructive. Get curious about the other person, not about who is right.
-- Feedback: be curious, invent no stories about motives, share a problem-solving purpose.
-- How to apply: Ask when the founder last shared bad news and whether it came with a path forward.
+### Acquisition offers and exit decisions [synthesis]
+- Sources: [behind-the-houzz-acquisition-of-ivymark, NFX pre-2019], plus the citation on each line.
+- When to use: the founder holds an offer, an acquirer is circling, or the founder asks "sell or keep going?".
+- Source limit: the sources give no negotiation playbook, valuation multiples, earn-out terms, or deal-failure checklist. Do not invent them. Send legal and tax questions to the company's lawyer and a tax advisor.
+- What made IvyMark worth buying, 6 lessons [behind-the-houzz-acquisition-of-ivymark, NFX pre-2019]:
+  1. Speed. Third pivot: new plan in 3 days, V1 in 3 weeks, demand tested with mockups and ads before code.
+  2. Network effects. Market-network value grew geometrically; Houzz had to buy before the valuation rose 5-10x a year. The buyer gained a network-effect type it lacked (Zillow-DotLoop is the same pattern).
+  3. Founder-market fit. Customers embraced the founders within 4 weeks: word of mouth, retention, better decisions.
+  4. Founder compatibility. Co-founders who like each other survive the pivots and financings.
+  5. Shared networks. Israel-US founder and investor ties between buyer and target helped the deal.
+  6. Great investors. Early backers supported the team through several business models and rounds.
+- Coach a founder holding an offer, in this order:
+  1. Align the founders on destination: sell for $20M, IPO, or impact [the-pyramid-of-cofounder-success, PF 2021]. Use the lowest risk tolerance among the co-founders. It is easier to push a founder to less risk than to more [good-vs-great-companies, JC 2020, guest: Selina Tobaccowala, quoting Reid Hoffman].
+  2. Run the ego check. Take 24 hours to ask whether you believe your own B.S. Decide for all shareholders. Flint rejected Zillow repeatedly, then merged for $3.5B [reality-distortion-field, PF pre-2019].
+  3. Name the buyer's clock. Ask what the buyer lacks that you have, and how fast its value compounds. A compounding network effect forces the buyer to move [behind-the-houzz-acquisition-of-ivymark, NFX pre-2019].
+  4. Run the break-even dilution question: if we raise the next round instead, what must we sell for later, after dilution, to match today's offer? What is the risk of not getting there? Ask other founders who have done this [good-vs-great-companies, JC 2020, guest: Selina Tobaccowala].
+  5. Compare with the standalone path: glide-path bucket, runway, burn multiple (this file). If the only standalone plan is to cut and hibernate, the idea may be too weak to continue [start-playing-offense, NFX 2020].
+  6. Check personal pressure. Underpaid founders accept mediocre acquisitions. A strategic secondary can relieve pressure without a sale [how-much-should-founders-get-paid, NFX 2026]. See `founder-capital.md`.
+  7. Check investor incentives. At $20M for 25%, a $100M exit returns the VC's money with zero carry [nfx-fundraising-manual, NFX 2021]. Ask any conflicted director to disclose and recuse [how-to-run-board-meetings-early-stage, NFX 2026].
+  8. Get a second bidder to the table before you negotiate. It is the main source of leverage [good-vs-great-companies, JC 2020, guest: Selina Tobaccowala].
+  9. Bring it to the board as a strategic item with your plan and reasons. Pre-wire each director 1:1 [how-to-run-board-meetings-early-stage, NFX 2026].
+- Sell when there is no true path to a higher return, for example when the next raise is large and hard and unit economics miss the investor bar [good-vs-great-companies, JC 2020, guest: Selina Tobaccowala]. Do not build the company to be acquired; it distorts daily decisions [good-vs-great-companies, JC 2020, guest: Selina Tobaccowala].
+- Build options before an offer arrives: build relationships with likely acquirers and strategic partners from the first year [good-vs-great-companies, JC 2020, guest: Selina Tobaccowala]; keep an M&A pipeline, and limit corp-dev time sinks [39-moves-survive-thrive-downturn, PF 2022]. PE buyers are a growing share of exits [new-rules-growth-profitability, PF 2020].
+- Buy side: with cash, consider an acquihire or tuck-in [39-moves-survive-thrive-downturn, PF 2022], or a competitor or adjacent company for customers, engineers, or product [start-playing-offense, NFX 2020].
+- How to apply: Ask for the offer, each founder's destination, the runway, and the board's view. Walk steps 1-9. Return sell, negotiate, or decline, with the step that decided it.
 
-### Bezos-era mechanisms and leadership DNA [the-ceo-that-jeff-bezos-called-his-teacher, JC 2021, guest: Jeff Wilke] [trillion-dollar-leadership, JC 2021, guest: Ann Hiatt]
-- When to use: the founder needs a repeatable operating system, not a one-off fix.
-- Mechanism = tool or process + adoption + periodic inspection + improvement. "Uninspected data is always wrong."
-  - Failure 1: people keep doing it after the reason is gone.
-  - Failure 2: it mutates into something with no value, and people still do it.
-- Single page of principles. Use the words in feedback, goals, and investor messages. A wiki that elaborates them means they are not crisp.
-- Single-threaded leaders for new bets. Protect them from the core business.
-- Log10 phases, n = log10(headcount): n <= 2 (100 or fewer) manage by walking around; n = 3-4 depend on others to recreate the environment; n = 5-6 project yourself through video.
-- Focus on inputs, not outputs. Keep high standards and real care together.
-- Invite dissent: Bezos used a "shadow" to poke holes. Schmidt called on the quietest non-expert. The notes contain no Bill Campbell material.
-- Leadership DNA (7): insatiably curious; shared long-term vision; risk-taker; quirky; bets on self; humble; invites dissent.
-- Trillion-dollar team traits (7): aligned values; excellence; problem solver; calm under pressure; self-motivated; trustworthy; anticipatory.
-- How to apply: Ask which recurring process has no inspection step. Ask who plays the shadow role.
-
-### World-class team: 4 signs [4-signs-world-class-team, PF 2020]
-- When to use: org planning, senior hiring, or onboarding a new executive.
-1. Plan the 18-month org chart, then fix today's burning issues. One exec role can take a year to fill. Weigh expertise vs customer needs, current people, resources, speed vs efficiency.
-2. Develop talent exceptionally. Celebrate junior wins. Give access to senior management. Hold 1:1s with emerging leaders. Support first-time managers with coaches and peers.
-3. Hire to uncompromising standards. 8 signs of an A-player:
-   1. This is their career-defining role.
-   2. Tenacious, drawn to growth, challenge, and running something.
-   3. Culture add, with diverse views.
-   4. Has seen hyper-growth. Check whether they drove it or rode it.
-   5. EQ for ambiguity and fewer resources.
-   6. Aptitude over experience.
-   7. Communicates well.
-   8. A pillar who can hire great people.
-4. Double down on onboarding. Micromanage the onboarding, delegate the role, empower the person.
-- 5 hiring failure modes: hiring for today, not 18 months out; missing an opportunistic hire; confusing V1 (0 to 1) with V2 (scale) leaders; saving money in the wrong places (use headhunters for VPs); not onboarding senior talent.
-- 60-day executive onboarding doc (30 days for small orgs; the CEO writes 5-10 pages):
-  1. Top 3-5 focus areas.
-  2. Quarterly initiatives with % time (Q1: SEO 25%, paid 15%).
-  3. Meeting sequence by week.
-  4. Lessons learned and a curated knowledge library.
-- Endorse the new leader visibly. At day 60 the hire (not the CEO) writes a 60-Day Report: a candid view of team, company, opportunity, and what to fix.
-- How to apply: Have the founder draw the 18-month chart. Label each leader V1 or V2. Draft the 4-part doc for the next senior hire.
-
-### 34 interview questions by trait [34-questions-remote-work-recruiting, JC 2020]
-- When to use: building an interview loop. Each group lists every question in compressed form.
-- Speed (1-4): fast-and-done vs slow-and-right; made the team faster; org went too fast (listen for "loved it even when it broke"); building process vs shipping to deadline.
-- Initiative (5-9): over-delivered and why; self-originated project the boss rejected; best idea and obstacles; what you will learn and who you will know in 3 years; biggest challenge in this role and approach.
-- Adaptability (10-14): "resource-constrained and ambiguous: is that what you want?"; boss changed plans fast, how it felt; fast-changing environment (listen for negative vs positive words); how you communicated a sudden change; most difficult person you worked with.
-- Intrinsic motivation (15-20): loved your work; consumed by work; creation you are proud of; last time you lost track of time; niche thing you are opinionated about; latest thing learned about yourself at work.
-- Job longevity (21-23): last jobs, lessons, why you left; what you want and lack now; how long here, and what next.
-- Past performance (24-31): highest-performing team and your role; your superpower; what coworkers admire; natural gifts vs hardest-won skills; who you learned most from; how you push limits; advice for a newcomer to your profession; what you are most proud of.
-- Talent magnetism (32-34): who would join if we hired you; a time you recruited someone; 3 most exceptional colleagues and could you recruit them.
-- Remote process: coordinate questions across interviewers; references matter more; expect longer vetting and "try before you buy".
-- Add value-derived questions: turn each value statement into a hiring question. Score values and output once competencies pass [trillion-dollar-leadership, JC 2021, guest: Ann Hiatt].
-- How to apply: Pick 2-3 traits for the role. Choose 2 questions each. Add one no-politics probe.
-
-### No-politics rule [building-strong-companies-the-no-politics-rule, JC pre-2019]
-- When to use: factions, back-channel complaints, or a drama-prone hire.
-- The basic unit of politics is saying different things to different people.
-1. Do not hire political people. Ask what they liked and disliked about past colleagues. Test attraction to drama.
-2. Expose to daylight. If A tells you something A will not tell B, have A tell B. People hold back from fear of the reaction, belief it will not help, or self-interest.
-3. Hire for "passionate beliefs loosely held". Move from "I want to be right" to "I want us to be right".
-- How to apply: Ask whether anyone tells the founder things they will not tell the person concerned.
-
-### Culture as a product [nfx-company-culture-scorecard-and-manual, PF pre-2019]
-- When to use: values are missing, borrowed, or not felt. The source is a 4-part manual with checklists and no numeric scoring grid.
-1. Find values. Workshop with 2-10 cultural carriers including all founders: brainstorm 3-12 values each (10 min), cluster (10 min), name each cluster with one word (60 min), test against 3 goals (20 min), finalize words and an acronym (10 min). 3 goals: founders like working in it; it helps the company win; it attracts and keeps world-class people. Values must be personal, story-backed, authentic, and tied to business success.
-2. Ship values. Repeat them across 17 surfaces: communal spaces, meeting rooms, website, social, job posts, interview questions, company emails, email signatures, all-hands, appendix slides, investor slides, conference slides, onboarding handbook, annual reviews, marketing, desk arrangements, business cards.
-3. Program culture through rituals in 5 areas: storytelling, products, team relationships, hiring (culture add over culture fit), onboarding (founder-led 20-minute values talk; buddy; check-ins at day, week, month, quarter).
-4. Measure and iterate. Quarterly anonymous survey. Assign an owner to reverse negative trends. Monthly CEO brown-bags. Rituals must tie to values; perks do not create culture.
-- Success amplifies culture: good becomes great, bad becomes toxic. Build culture before the crisis [leading-startups-through-uncertainty, PF 2020, guest: Stacy Brown-Philpot].
-- How to apply: Ask each value's story and ritual. Flag any perk with no value behind it.
 
 ### Entropy: 3 drift zones [entropy, PF pre-2019]
 - When to use: the company "feels slower" or culture is fading with growth.
@@ -285,15 +268,26 @@ No scripts exist. Show every step of the arithmetic in the reply. State the inpu
 - Format: monthly, later quarterly. Founders set mission and KPIs. Teams own tactics. Split: 20% check trajectory, 50% six-month plan, 30% reduce friction and blockers. Plans are public; anyone may attend; a founders' dinner afterward rebalances resources.
 - How to apply: Place the company on the grid. Draft one Slingshot agenda with the 20/50/30 split.
 
-### Board meetings: flip the meeting [how-to-run-an-early-stage-board-meeting, PF 2021]
-- When to use: preparing a board meeting or fixing a board that only gets reports.
+### Board meetings: flip the meeting [how-to-run-an-early-stage-board-meeting, PF 2021] [how-to-run-board-meetings-early-stage, NFX 2026]
+- When to use: preparing a board meeting, fixing a board that only gets reports, or a founder asking whether an early-stage company needs board meetings.
 1. Company-board fit. At seed: lead investor plus up to 2 founders. Add an independent expert after PMF.
 2. Flip the meeting: 30% updates, 70% forks in the road, strategy, competition, org. Go deep on 1-2 items.
 3. Short and frequent. Updates monthly at minimum. Seed meetings every 6-12 weeks, 1-2 hours. Pre-read 48 hours ahead: dashboard, model, org chart, 2-3 questions. Always show cash and runway with and without hitting forecast.
 4. "Only the paranoid survive." Use a going-well vs going-badly page, or traffic lights.
 5. Expose the board to the team. Rotate senior leaders into meetings.
 6. Find your business equation: the multiplicative chain of levers. Trulia B2B: active salespeople x conversion rate x average order value x retention. Track expected vs actual every meeting.
-- How to apply: Draft the agenda with the 30/70 split. Write the business equation and name the weakest lever.
+- 2026 additions [how-to-run-board-meetings-early-stage, NFX 2026]:
+  - Cap the meeting at 60-90 minutes. Run the first half fast, in this order: (1) mission and vision, to raise energy; (2) simple financials: cash, burn, runway; (3) quarterly goal reality check.
+  - Read the runway into the agenda: 18-24 months, set ambitious goals with budget and people; 12+ months, stay heads down on product and technical milestones; under 12, start raise prep (narrative, prospect list, data room) and discuss extensions or burn cuts if milestones slip; 3-6 months, red flag, fundraising is the only priority (emergency or internal rounds).
+  - Weight the quarterly goals. Equal weights tell the board you cannot prioritize. Use slide design as a forcing function: with under 4 months of runway, fundraising fills the slide. Red means change the plan, not failure.
+  - Strategic areas: 1-2 only (fundraising, product priorities, M&A offers, major legal issues, top hires, scientific advisors). Come with a plan and its reasons, not a question.
+  - Board matters: approve equity grants from a simple spreadsheet (name, role, shares, fully diluted %, vesting) and state the pool used. End with a short directors-only session; it is standard, not a bad sign.
+  - Optional: management presentations, and a social meal where the board meets the team.
+  - Prepare: with a template, prep takes a few hours at most. Send the deck a few days ahead. Handle sensitive items (founder pay raise, ESOP top-up, legal) in 1:1 calls first. No surprises.
+  - Use the board for what it sees more of: right milestones, fundraise timing, investor intros, deck feedback, storytelling help, amplification, hiring.
+  - Fiduciary duty: a VC director owes the company and all shareholders first, but the fund pays them. Name a material conflict and ask the director to disclose and recuse. The company's lawyer is not the founder's lawyer.
+  - A board meeting builds a record of plan vs actual that proves execution to the next round.
+- How to apply: Draft the agenda with the 30/70 split, inside 60-90 minutes. Weight the quarterly goals against the runway band. Write the business equation and name the weakest lever.
 
 ### High-leverage time management [time-management-for-founders, PF 2020]
 - When to use: "I'm drowning", or the calendar does not match priorities.
@@ -341,6 +335,32 @@ No scripts exist. Show every step of the arithmetic in the reply. State the inpu
   14. Biz-dev deals "because you can".
 - How to apply: Run the 14 traps as a self-assessment. Ask where the idea came from and how much luck was in the last win.
 
+### Scientist's mental models [scientific-approach-to-your-company, NFX 2024]
+- When to use: the founder judges progress linearly, cannot get people to act, or asks which constraints to fight.
+- Science is not belief. Form a hypothesis, test it, adjust or discard it. It is the best method to stop lying to yourself.
+1. Spot exponential curves early. Investor yeses, customer demand, and technology all compound. An accelerating rate matters more than today's level; investors care about the terminal value.
+2. Manage activation energy. Lower it for what you want (one-click sign-up), raise it for what you do not (hidden cancel links). The biggest hump is the "imagination barrier": make recruits, customers, and investors see the world with your company in it (walk a recruit past "their desk").
+3. Break man-made rules, never physics. First ask "is this even physically possible?" A plan that breaks physics signals dishonesty or disaster.
+4. Stand under the falling beach balls. New technologies drop money on a field. A $1B ball falls 10-50 times a year and needs you directly under it. A $10B ball rewards founders and early staff. A $100B ball falls about once every 5 years; even a glancing blow pays, so run to it.
+- How to apply: Ask for the growth rate of the founder's key curve over the last 3 periods. Ask which barrier stops the next recruit or investor from imagining the outcome.
+
+### Starting or restarting in a downturn [10x-advantage-of-starting-a-company-now, NFX 2020]
+- When to use: the founder asks whether to start, restart, or pivot during a downturn. Every example comes from the 2020 pandemic (dated 2020).
+- Incumbent weaknesses (4): assets (leases, data centers, stale deals) become liabilities; the cash cow beats new bets; layoffs free talent they cannot rehire; open-sourcing or pricing changes need many sign-offs.
+- Picking a field (4): disruption you saw before the downturn accelerates; the hardest-hit sectors reappear in new forms; serve constant emotional needs in new ways (Outdoorsy RVs instead of flights and hotels); go to second- and third-order effects, because first-order ones are crowded.
+- Easier now (5): iterating to PMF from a clean slate; getting sales meetings and trials (dated 2020: video calls); people are open to new habits; VC math still works because costs are lower; adversity builds a culture of speed and shared purpose.
+- Checklist (5): study which fields change, expecting the future sooner than experts say; build a painkiller and find PMF; test fast, customers first; use the chaos as a smokescreen while others self-select out; confirm you want this, then move fast.
+- How to apply: Ask for the first-, second-, and third-order effect behind the idea. Name which incumbent weakness the plan exploits.
+
+### Platform companies: first application and model [what-doesnt-kill-you-mutates, NFX 2022]
+- When to use: a platform or core technology (TechBio, deep tech) could serve many applications and the founder cannot choose.
+- A platform is core IP that spawns many applications. Check that it is tractable: buildable, stable, and cheap enough to make at the scale the market needs.
+- First application: listen to the market. resistanceBio's pharma partners wanted the cell lines the team thought were not cool enough. "Pharma companies want to take your money. Why aren't you letting them?"
+- Pick aligned programs: three disparate programs is the worst case; three aligned programs form a pipeline where every tool improvement helps all.
+- Business model: vertical (own products) or horizontal (partner, platform as a service). Use an adjacent market for earlier revenue and learning (Centivax: pig influenza vaccines, a $180M a year market).
+- Fundraising: about 80% of company-running skill transfers across fields. Answer 3 questions: big enough to return a fund? defensible, magical technology? the right people to execute?
+- How to apply: Ask which customer already offered to pay. Ask whether the first 3 programs share tools.
+
 ## Diagnostic questions
 
 Stage, cash, downturn
@@ -350,23 +370,31 @@ Stage, cash, downturn
 - If you double or triple your recovery estimate, what changes?
 - Which loss-making, non-strategic customers could you drop? What can you get paid up front?
 - Where can you push while competitors coast?
+- What share of last week did you spend wearing the Offense Hat? Where is your team on the same split?
+- If all you can do is cut and wait, is the idea strong enough to continue?
 
 Founder and CEO
 - What is your North Star, and which constituency does it serve?
 - Does your last board deck include the bad news?
 - Which decisions last month were neither strategic nor mission-critical?
+- If I call a junior employee today, can they state the strategy and their part in it?
+- Which key curve is accelerating, and over how many periods?
 
 Co-founders
 - Do you hold 1:1s and performance reviews with each other?
 - What does each founder want: sell for $20M, IPO, or impact? Have you said it aloud?
 - Is the friction task conflict or relationship conflict?
 
-Team, hiring, culture
-- Draw your 18-month org chart. Which roles are missing?
-- Which leaders are V1 and which are V2?
-- Did your last senior hire get a written 60-day plan and write a 60-Day Report?
-- Is anyone telling you things they will not tell the person concerned?
-- Can every employee name the values and a ritual for each?
+Exits and offers
+- What does the buyer lack that you have, and how fast is its value compounding?
+- What is your standalone path: runway, burn multiple, and next milestone?
+- Is personal financial pressure pushing you toward this sale?
+- Which director has a conflict on this deal, and has it been disclosed?
+
+Board
+- How long was your last board meeting, and what share went to updates?
+- How are this quarter's goals weighted, and does the weighting match your runway band?
+- For each strategic item, what is your plan and why? Which items need 1:1 calls before the meeting?
 
 Time, focus, advice
 - What are this year's 2-3 key hires and 2-3 key decisions?
@@ -390,19 +418,25 @@ Time, focus, advice
 | Recovery estimate multiplier | 2-3x | [psychology-winning-founders-downturns, JC 2020] | stable |
 | PE share of startup exits | 4% (2008), 11% (2019) | [new-rules-growth-profitability, PF 2020] | dated 2019 |
 | Goal miss | 95% of goal = missed | [39-moves-survive-thrive-downturn, PF 2022] | stable |
-| Org planning horizon | 18 months; one exec role can take 1 year | [4-signs-world-class-team, PF 2020] | stable |
-| Key leaders installed | Before about 100 people; Dunbar 150 | [4-signs-world-class-team, PF 2020] | stable |
 | Command-and-control breaks | About 50 people | [slingshots, PF pre-2019] | stable |
-| Exec onboarding | 60 days (30 small org), 5-10 page doc, 3-5 focus areas | [4-signs-world-class-team, PF 2020] | stable |
-| Disclosure | About 15% beyond comfort zone | [good-vs-great-leaders, JC 2021] | stable |
-| Log10 phases | Know everyone at 100 or fewer | [the-ceo-that-jeff-bezos-called-his-teacher, JC 2021, guest: Jeff Wilke] | stable |
 | Board split | 30% updates / 70% strategy | [how-to-run-an-early-stage-board-meeting, PF 2021] | stable |
 | Board cadence (seed) | Every 6-12 weeks, 1-2 hours; pre-read 48h | [how-to-run-an-early-stage-board-meeting, PF 2021] | stable |
+| Board meeting length | 60-90 minutes maximum | [how-to-run-board-meetings-early-stage, NFX 2026] | stable |
+| Board runway bands | 18-24 ambitious; 12+ heads down; under 12 raise prep; 3-6 red flag | [how-to-run-board-meetings-early-stage, NFX 2026] | stable |
+| Board strategic areas | 1-2 per meeting | [how-to-run-board-meetings-early-stage, NFX 2026] | stable |
+| Board prep time | A few hours at most, with a template | [how-to-run-board-meetings-early-stage, NFX 2026] | dated 2026 |
 | Advisor rings | About 6 quarterly, about 15 specialists | [guide-founder-advice, JC 2020] | stable |
 | Big-decision threshold | Decide at about 70% information | [guide-founder-advice, JC 2020] | stable |
 | Value of a year | 2-3 hires + 2-3 decisions = 95% | [time-management-for-founders, PF 2020] | stable |
 | Thinking time | 30-60 min a day | [psychology-of-focus, JC 2020, guest: Nir Eyal] | stable |
 | Second-time success rates (HBS) | 21% first; 30% prior success; 22% prior failure | [second-time-founders-manual, JC 2020] | dated 2020 |
+| Founder time on Offense after cuts | 20% or less during cuts; 20% then 50% after reset; about 80% one to two months after reset | [start-playing-offense, NFX 2020] | stable |
+| Team Offense lag | CEO at 50-50, team at 40-60 or 30-70 | [start-playing-offense, NFX 2020] | stable |
+| CEO management cycle cadence | Weekly in a startup; monthly in a large company | [strong-startup-ceo, NFX pre-2019] | stable |
+| Startup vs standard leadership difficulty | 10x tougher | [strong-startup-ceo, NFX pre-2019] | stable |
+| Acquirer urgency (IvyMark) | Valuation set to rise 5-10x a year from network effects | [behind-the-houzz-acquisition-of-ivymark, NFX pre-2019] | dated pre-2019 |
+| Beach-ball frequency | $1B: 10-50 a year; $100B: about once every 5 years | [scientific-approach-to-your-company, NFX 2024] | dated 2024 |
+| Skills that transfer across fields | About 80% of company-running skills | [what-doesnt-kill-you-mutates, NFX 2022] | stable |
 
 ## Traps
 
@@ -417,17 +451,22 @@ Time, focus, advice
 | Invincibility | Rejecting offers by reflex | Forced reality checks, surveys, 2-3 tough advisors | [reality-distortion-field, PF pre-2019] |
 | Stereotypical-CEO act | Founder imitates a role | Be authentic. Keep impeccable agreements | [how-ceos-think-mental-models-shift-founder-to-ceo, PF 2020] |
 | Delegating your superpower | Founder off key accounts | Keep key customers and product reviews | [how-ceos-think-mental-models-shift-founder-to-ceo, PF 2020] |
-| Carrying everything alone | Always "crushing it" | Ask for help. Use appropriate authenticity | [good-vs-great-leaders, JC 2021] |
 | Co-founders skip 1:1s | "We talk all day anyway" | Start 1:1s and reviews from day one | [the-pyramid-of-cofounder-success, PF 2021] |
 | Unspoken exit goals | Surprise at an acquisition offer | Impact-money matrix conversation | [the-pyramid-of-cofounder-success, PF 2021] |
-| Hiring for today | Org chart only covers now | Hire for 18 months out | [4-signs-world-class-team, PF 2020] |
-| "You're in charge" onboarding | No written plan for new exec | 60-day doc, endorsement, 60-Day Report | [4-signs-world-class-team, PF 2020] |
-| Politics | Different stories to different people | Expose to daylight | [building-strong-companies-the-no-politics-rule, JC pre-2019] |
-| Uninspected mechanisms | Process outlived its reason | Add a periodic inspection | [the-ceo-that-jeff-bezos-called-his-teacher, JC 2021, guest: Jeff Wilke] |
-| Perks as culture | Yoga and cookies, no values | Tie every ritual to a value | [nfx-company-culture-scorecard-and-manual, PF pre-2019] |
 | Board victory lap | 90% updates | Flip to 30/70. Send pre-reads | [how-to-run-an-early-stage-board-meeting, PF 2021] |
+| Equal-weight goals | Fundraising looks like any milestone with 4 months of runway | Size each goal on the slide by its priority | [how-to-run-board-meetings-early-stage, NFX 2026] |
+| Asking the board to decide | Strategic item framed as "what should we do?" | Bring a plan and its reasons | [how-to-run-board-meetings-early-stage, NFX 2026] |
+| Board surprises | Sensitive item first raised in the room | Send the deck days ahead; pre-wire 1:1 | [how-to-run-board-meetings-early-stage, NFX 2026] |
+| Unnamed director conflict | A vote helps the fund, not common holders | Ask the director to disclose and recuse | [how-to-run-board-meetings-early-stage, NFX 2026] |
 | To-do-list life | Only reactive work | Timebox. Book thinking time | [psychology-of-focus, JC 2020, guest: Nir Eyal] |
 | Advice paralysis | Waiting for certainty | "13 ways, 11 work". Decide at 70% | [guide-founder-advice, JC 2020] |
+| Defense only | Cuts done, no growth meeting on the calendar | Wear the Offense Hat daily; raise the share after the reset | [start-playing-offense, NFX 2020] |
+| Offense right after a layoff | New spend announced the week of cuts | Let the team recover; shift them gradually | [start-playing-offense, NFX 2020] |
+| Management rabbit hole | Founder runs the cycle, skips people, vision, culture | Ask the 3 daily questions; repeat the "why" | [strong-startup-ceo, NFX pre-2019] |
+| Stating your view first | Team never challenges the CEO | Let the team speak first | [strong-startup-ceo, NFX pre-2019] |
+| Linear thinking | Founder dismisses a small but accelerating curve | Track the growth rate, not the level | [scientific-approach-to-your-company, NFX 2024] |
+| Three disparate programs | Platform team spread over unrelated applications | Pick aligned programs that share tools | [what-doesnt-kill-you-mutates, NFX 2022] |
+| Selling under pressure | Founder in personal debt weighs a mediocre offer | Fix founder pay or use a strategic secondary first | [how-much-should-founders-get-paid, NFX 2026] |
 
 ## Tensions
 
@@ -445,6 +484,8 @@ Time, focus, advice
 
 **Conviction vs consensus.** You are your own #1 advisor, yet if all advisors agree "the math is against you" [guide-founder-advice, JC 2020] vs contrarian-and-right is the prize [how-contrarians-think-with-keith-rabois, JC 2021, guest: Keith Rabois]. When each applies: defy unanimous advice only with a specific, stated reason. Advice against your values is probably bad.
 
-**Hiring for motivation vs craft.** Values and motivation over competencies [trillion-dollar-leadership, JC 2021, guest: Ann Hiatt] vs promote the best practitioner to lead each discipline [how-contrarians-think-with-keith-rabois, JC 2021, guest: Keith Rabois]. When each applies: screen competency first, then score motivation and values. Use the craft rule for functional leads.
+**Board meeting length and cadence.** Seed meetings every 6-12 weeks, 1-2 hours, updates monthly [how-to-run-an-early-stage-board-meeting, PF 2021] vs never over 60-90 minutes, and a monthly meeting or a 5-hour quarterly marathon is a bad board [how-to-run-board-meetings-early-stage, NFX 2026]. When each applies: send written updates monthly. Hold the meeting itself every 6-12 weeks and keep it within 60-90 minutes.
 
-**Remote vs in-person.** Adapt to remote [28-moves-survive-thrive-downturn, PF 2020] vs remote suits clear PMF, and finding PMF needs in-person time [39-moves-survive-thrive-downturn, PF 2022]. When each applies: pre-PMF or re-finding PMF, meet in person. Post-PMF execution can be remote.
+**Downturn psychology: win or not lose.** Shift from playing to win to playing not to lose; go to the hospital, not the finish line [psychology-winning-founders-downturns, JC 2020] vs play to win, wear the Offense Hat daily, because defense alone rarely builds an iconic company [start-playing-offense, NFX 2020]. When each applies: in the first weeks after the shock, play not to lose. Once the reset is done, shift most founder time to Offense.
+
+**Sell or hold out.** Reconsider offers you reject by reflex, and decide for all shareholders [reality-distortion-field, PF pre-2019] vs VCs need large exits, and second-time founders who hold out for the large outcome are prized [nfx-fundraising-manual, NFX 2021] [how-much-should-founders-get-paid, NFX 2026]. When each applies: hold out when the standalone path compounds faster than the offer prices in. Sell when steps 1-7 of the exit framework show no better standalone path.

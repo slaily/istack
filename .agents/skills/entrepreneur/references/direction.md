@@ -229,11 +229,39 @@ Mode `idea` loads this file to judge whether an idea is worth building, whether 
   4. AI is the Product: fragile unless it solves a huge existing problem simply. Most AI leapfrogging happens here.
   5. AI-First: impossible without generative AI. NFX's favorite level: non-consensus, limited competition.
 - AI leapfrogging: industries that skipped cloud and SaaS (legal, health, education, construction) jump straight to AI.
-- Disruptive vs sustaining [startups-vs-incumbents-ai, PF 2024]. Disruption test: (1) unlocks something previously impossible; (2) hard to copy. Be honest: pretending to be something you are not is "the biggest mistake".
-  - If disruptive: go where speed matters most (lagging industries: govtech, healthcare, legal, construction, education); be 100x better; exploit business-model conflicts (billable hours, per-seat revenue); unbundle bloated incumbent features; create a new UX; mine unstructured data as a wedge, not a moat.
-  - If sustaining: work alongside giants (PayPal on eBay), or find industries that expand into infinite niches (chess after Deep Blue). Predict how the work will change to fit the tool before incumbents do.
+- Disruptive vs sustaining: see the incumbent threat check below.
 - 100x, not 10x: remove large sections of customer opex and make tasks or roles obsolete [verticalization-of-everything, PF 2024]. Legal AI gave 10x workflow gains vs 1.5x for legacy legal tech [legal-and-ai, JC 2023].
 - How to apply: Place the idea on the waves and levels. Run the disruption test. Push toward Wave 2–3 and Level 4–5.
+
+### Incumbent threat check [false-positive-incumbent, NFX 2025; startups-vs-incumbents-ai, PF 2024]
+
+- When to use: the founder asks "An incumbent or Big Tech will copy us. What do we do?", or a heavily funded rival looks unbeatable.
+- Step 1. Test whether the incumbent is real. Many AI leaders are false-positive incumbents: incumbent-like revenue on an early-stage risk profile [false-positive-incumbent, NFX 2025].
+- Signs of a false positive [false-positive-incumbent, NFX 2025]:
+  1. FOMO buying. Enterprises buy AI under pressure to adopt, not on proven ROI.
+  2. "Stripper pole" revenue ramps. Growth comes from heavy discounts, subsidized acquisition, near-free "land" deals, or AI pilots.
+  3. Kingmaker capital. Multi-stage funds write huge checks to anoint a winner before it has won.
+  4. Flat accounts. Customers do not expand usage or tie the product to their roadmap; a general tool such as ChatGPT may replace it.
+- Under capital pressure, false-positive moats invert: network effects become user bribes, data advantages become cash-burning collection programs, switching costs become switching incentives (Groupon).
+- The bullshit test, 5 checks. A real incumbent passes; a false positive fails [false-positive-incumbent, NFX 2025]:
+  1. Siege test. Would it survive 24 months with no new funding?
+  2. Customer behavior. Would customers pay more over time, or do they stay only for low prices?
+  3. Technology depreciation curve. Do its tech advantages compound, or does it rely on execution speed that rivals can copy?
+  4. Competitive response. Did rivals change pricing or target customers when it entered? Or does it win only in greenfield, house-money markets?
+  5. Margins. Is there a path to margin expansion? A model wrapper whose costs grow with each customer is "selling $1.50 for $1".
+- Exception: frontier labs fail the test but are "too big to fail". Belief network effects make funding them a geopolitical imperative. Treat a lab as a real threat and run the thin-wrapper test above.
+- Step 2. If the incumbent is real, classify the startup honestly as disruptive or sustaining [startups-vs-incumbents-ai, PF 2024]. Disruption test: (1) unlocks something previously impossible; (2) hard to copy. Pretending to be something you are not is "the biggest mistake".
+  - If disruptive: go where speed matters most (lagging industries: govtech, healthcare, legal, construction, education); be 100x better; exploit business-model conflicts (billable hours, per-seat revenue); unbundle bloated incumbent features; create a new UX; mine unstructured data as a wedge, not a moat.
+  - If sustaining: work alongside giants (PayPal on eBay), or find industries that expand into infinite niches (chess after Deep Blue). Predict how the work will change to fit the tool before incumbents do.
+- Step 3. Play for the second-mover win. First to market is not best to market: Google was not the first search engine; Ramp's cost-control model gained while a better-funded Brex lost its startup base in the 2022–2023 funding drought [false-positive-incumbent, NFX 2025]. Do the inverse of the bullshit test:
+  1. Retention curves over "AI tourism". Measure usage depth in daily workflows, not ARR.
+  2. Differentiable value props. Solve real workflow problems, not AI showcases; build defensibility over time.
+  3. Value creation over value capture. Heavy discounting trains you to build a commodity product. Prefer fewer customers who value you over many who see you as interchangeable.
+  4. A visible path to margin expansion, even if unit economics are not healthy today.
+  5. No optimizing for the next fundraise. Treat the raise as a byproduct of the goals.
+- Where NFX says the test may be wrong (4): subsidized growth sometimes builds real moats (Amazon, Netflix); the rival may be creating a market, not taking one; near-zero software costs may change unit economics; cheap capital may persist.
+- Related: incumbents copy or block momentum (consumer window above); incumbents partner with labs (verticalization below); counter-positioning in `defensibility.md`.
+- How to apply: Name the rival. Mark each of the 5 checks pass, fail, or unknown. If it fails, plan the second-mover path in step 3. If it passes, run step 2 and pick disruptive or sustaining tactics.
 
 ### Verticalization approaches [verticalization-of-everything, PF 2024; ai-wrapper-dead-verticalization-startups, PF 2026]
 
@@ -347,6 +375,10 @@ AI ideas
 - Do you sell a tool to the people who do the work, or sell the outcome and replace the work?
 - What is your system of record, and what system of action does it become?
 
+Incumbents
+- Which incumbent worries you? Would it survive 24 months unfunded, would its customers pay more over time, and are its margins expanding?
+- Are your own customers expanding usage, or still running pilots on discounts?
+
 Pivot
 - Is your current speed proof enough to commit the next 10 years?
 - If you were fired as CEO, what three changes would your successor make?
@@ -390,6 +422,8 @@ Pivot
 | Ecosystem multiplier | 3x–7x | [where-to-build-your-next-startup, JC 2020] | stable |
 | Bay Area share of AI rounds | Over 70% of 2024 AI rounds | [where-you-build, NFX 2025] | dated 2024 |
 | Networked seed investor | Doubles Series A odds | [where-you-build, NFX 2025] | dated 2025 |
+| Siege test horizon | 24 months with no new funding | [false-positive-incumbent, NFX 2025] | stable |
+| AI revenue ramps | Decades of incumbent growth in under 12 months; $100M ARR in two months | [false-positive-incumbent, NFX 2025] | dated 2025 |
 | Late second product | If it takes 5–7 years, it probably never happens | [unusual-signs-billion-dollar-companies, JC 2020, guest: Elad Gil] | stable |
 
 ## Traps
@@ -416,13 +450,17 @@ Pivot
 | 1.5x pitch | Value is "faster, more efficient" | Be 100x better; eliminate opex and roles | [startups-vs-incumbents-ai, PF 2024] |
 | Staying a copilot feature | Paid for time saved; incumbent can bundle it | Own a control point; ship an autopilot; charge for value | [ai-revolution-proptech, PF 2023] |
 | Retrofitting AI into legacy workflows | Customers must change systems never built for AI | Rebuild the business around automation | [ai-wrapper-dead-verticalization-startups, PF 2026] |
+| Fearing a false-positive incumbent | Founder treats a hype-funded rival as unbeatable | Run the 5-check bullshit test; plan the second-mover path | [false-positive-incumbent, NFX 2025] |
+| Fundraising theater | Growth bought with discounts, free lands, or pilots to hit the next round | Optimize retention, value creation, and a margin path | [false-positive-incumbent, NFX 2025] |
 | Software-led rollup | Buying legacy firms to install software | Sell to companies already seeking change | [verticalization-of-everything, PF 2024] |
 | Escalating commitment | Founder defends a losing course | Run the fired-CEO exercise and 10–12 worlds | [anti-patterns-of-10x-thinking, PF 2021, guest: Adam Grant] |
 | Cost-driven location | Choosing a city or remote setup to save money | Play to win; go where the network is | [where-to-build-your-next-startup, JC 2020] |
 
 ## Tensions
 
-**Being first vs following.** Fast followers usually win [anti-patterns-of-10x-thinking, PF 2021, guest: Adam Grant] vs first or last doesn't matter, only distance from critical mass [why-startup-timing-is-everything, PF pre-2019]. When each applies: both reject being early without critical mass. Advise entering at stages 3–4 or as the second mover in fast water.
+**Being first vs following.** Fast followers usually win [anti-patterns-of-10x-thinking, PF 2021, guest: Adam Grant] vs first or last doesn't matter, only distance from critical mass [why-startup-timing-is-everything, PF pre-2019]. When each applies: both reject being early without critical mass. Advise entering at stages 3–4 or as the second mover in fast water. First to market is not best to market [false-positive-incumbent, NFX 2025].
+
+**Speed vs bought growth.** Move fast; incumbents react in months [consumer-is-back, JC 2025] vs capital and cheap early growth are not a moat [false-positive-incumbent, NFX 2025]. When each applies: move fast on product and learning; do not buy growth with discounts or kingmaker capital.
 
 **Non-technology trends.** NFX avoids demographic and preference trends [technology-windows, JC 2024] vs economic impetus and cultural acceptance count as equal timing preconditions [why-startup-timing-is-everything, PF pre-2019]. When each applies: use technology as the trigger and the other two to judge timing.
 

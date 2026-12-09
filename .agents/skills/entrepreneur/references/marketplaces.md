@@ -216,6 +216,17 @@ Loaded by `moat` and `gtm` modes only when the founder's business is a marketpla
 - Success comes down to two things: driving liquidity and reducing disintermediation.
 - How to apply: place the founder on the spectrum, then pick model and focus side from tenure and turnover.
 
+### New marketplaces in crowded spaces: 3 steps [new-marketplaces-where-others-see-crowds-ateam, NFX 2022]
+- When to use: the founder's category already has dominant marketplaces (labor, delivery, transit). Incumbents can hide an unserved supply segment, a locked demand mindset, or an asymptote.
+- Two ways to unlock latent supply: technology and automation [labor-marketplaces, PF 2020], or redefine the unit of supply. Fiverr turned freelancers into a SKU catalog; A.Team turned individuals into teams.
+- Asymptote signal: each new member adds little value for others, and supply can differentiate only by charging less. One-off solo gig work does this.
+1. Find holes on the supply side. Who is not served, and is the gap emotional, financial, a working mode unnatural to the industry, or unexciting work? Find supply that should participate but chooses not to, and ask what would bring it in.
+2. Find holes on the demand side. Sell a new product to the same demand before you look for new demand. How does demand value the existing supply? Can you change that? Which executive holds a different mindset (sell to CEOs and product leaders for talent, not to the CFO for cost)? What would demand want that is not available now?
+3. Find one actionable, unifying concept that fixes both sides: the core unit of work (teams). On supply it raised each person's value and formed dense subnetworks, which removed the asymptote. On demand it moved contract work from cost-cutting to solving bigger problems faster.
+- Validation signal: the energy is visible without marketing acrobatics. A concept that needs propping up is the wrong one.
+- Cultural shifts are tailwinds, not the core insight.
+- How to apply: run the step 1 and step 2 questions per side. Ask for the unifying concept and how it changes the value curve on each side.
+
 ### Fintech-enabled marketplaces [fintech-enabled-marketplaces, PF pre-2019; new-operating-manual-fintech-enabled-marketplaces, PF 2022]
 - When to use: money already flows through the marketplace, or financing friction blocks supply or demand.
 - Phase ladder (each step improves experience and raises take rate):
@@ -349,6 +360,7 @@ Business model and verticals
 28. Labor: are skills standardized and attributable? Do tenure and turnover call for staffing or recruiting? [labor-marketplaces, PF 2020]
 29. AI: can agents become supply? How hard is your supply to unlock against a race to the bottom? [ai-first-marketplace, PF 2023]
 30. Is there a demand shock in your category, and what supply innovation meets it? [demand-shocks, PF 2021]
+31. Crowded category: which supply chooses not to join the incumbents, and why? Which buyer inside demand sees that supply differently? [new-marketplaces-where-others-see-crowds-ateam, NFX 2022]
 
 ## Numbers and heuristics
 
@@ -379,6 +391,7 @@ Business model and verticals
 | Poshmark brake when ops broke | Marketing cut 80–90% | [iconic-marketplace-poshmark-story, JC pre-2019, guest: Manish Chandra] | dated pre-2019 |
 | Thumbtack: word of mouth share of category GMV | 90–95%+ | [billion-dollar-marketplace-thumbtack, PF 2019, guest: Marco Zappacosta] | dated 2019 |
 | Zillow iBuying exposure | ~5,000 homes/quarter; 1% valuation error loses thousands per home | [new-operating-manual-fintech-enabled-marketplaces, PF 2022] | dated 2022 |
+| Team-based supply example | 20 engineers rebuilt a client's software in 45 days | [new-marketplaces-where-others-see-crowds-ateam, NFX 2022] | dated 2022 |
 | Network effects share of tech value created | ~70% | [reid-hoffman-network-effects-interview-james-currier, JC pre-2019] | dated pre-2019 |
 
 ## Traps
@@ -408,6 +421,8 @@ Business model and verticals
 | Faking marketplace activity | Bots or personas posing as users | Aggregate real data; apply the WSJ test | [19-marketplace-tactics-for-overcoming-the-chicken-or-egg-problem, JC pre-2019] |
 | Exclusivity as the growth engine | Waitlist hype, no liquidity | Use exclusivity only as bootstrap framing | [19-marketplace-tactics-for-overcoming-the-chicken-or-egg-problem, JC pre-2019] |
 | Assuming two-sided means network effect | Both sides multi-home freely | Check single- vs multi-homing and the value curve | [the-four-types-of-defensibility, JC 2021, guest: Scott Cook] |
+| Seeing only crowds | "Upwork and Fiverr already do this" ends the analysis | Look for unserved supply, a locked demand mindset, or an asymptote | [new-marketplaces-where-others-see-crowds-ateam, NFX 2022] |
+| Price-only supply differentiation | Supply competes on the same low-lift tasks by charging less | Redefine the unit of supply so each new member adds value | [new-marketplaces-where-others-see-crowds-ateam, NFX 2022] |
 | Spending on commodity tech others will offer | Capital into rideshare-style autonomy | Invest in the customer relationship and stronger network effects | [lyft-uber-battle-ridesharing-dominance, PF pre-2019] |
 
 ## Tensions
@@ -433,5 +448,7 @@ Business model and verticals
 **Fintech: build vs partner.** "The money is in the money"; move up the ladder [fintech-enabled-marketplaces, PF pre-2019] vs after Zillow Offers, partner unless you have finance DNA, and do not overstate cross-sell [new-operating-manual-fintech-enabled-marketplaces, PF 2022]. When each applies: build when the fintech service is core to unlocking supply and you can underwrite risk; partner otherwise.
 
 **Multi-tenanting severity.** The bigger network wins despite multi-tenanting [network-effects-bible, JC pre-2019] vs if participants play the field there is no durable advantage [the-four-types-of-defensibility, JC 2021, guest: Scott Cook]. When each applies: Cook's view holds for asymptotic markets such as rideshare; the bible's view holds where value keeps rising with scale.
+
+**Fixing an asymptote.** Add adjacent features with stronger network effects [lyft-uber-battle-ridesharing-dominance, PF pre-2019] vs redefine the unit of supply so members form dense subnetworks [new-marketplaces-where-others-see-crowds-ateam, NFX 2022]. When each applies: add features when supply is homogeneous (drivers); redefine the unit when supply is heterogeneous and can combine (knowledge workers into teams).
 
 **Incumbent vulnerability to platform shifts.** Startups build liquidity faster than incumbents adapt [demand-shocks, PF 2021] vs incumbents are far more aware in the AI shift than in mobile [ai-first-marketplace, PF 2023]. When each applies: attack head-on during a demand shock with new supply; in AI, go orthogonal and niche.

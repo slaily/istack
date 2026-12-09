@@ -214,7 +214,21 @@ Loaded by mode `gtm` ("How do we price, sell, launch, or name it?"): NFX framewo
   - Data: mine company data for trend stories.
 - Funding news works because money changing hands is verifiable and confers status. Revenue claims are unverifiable and rarely covered.
 - PR firm readiness: (1) a real story and (2) at least $5M raised. For a single story, use a consultant or your fund.
-- How to apply: ask for the 1–2 goals and the 3 words per audience first. Refuse tactic planning until both exist.
+- 2026 announcement playbook [nfx-playbooks-startup-pr, NFX 2026]:
+  - Start with the story you want to own, not the outlet you want.
+  - Timing: first PR is the moment you leave stealth. First impressions are hard to change. Lock the words you want to own as the tagline, and get the website and social presence ready first.
+  - Coverage depends on factors you do not control: news cycle, vertical heat, fast-moving water, amount raised, competitors. Top-tier funding coverage clusters at Series A (see numbers).
+  - Until then, target the tech and trade outlets customers read. A press release, an investor blog post and a social push can carry news with no press.
+  - Control the clock: early news rarely leaks, so hold milestones and stack two into one headline. Pairs: funding + product launch; stealth exit + named customers; key hire + regulatory milestone.
+  - Tell the bigger story: the problem, why it matters to the reader, and why this week. Seso's "bridge agricultural labor shortage" headline beat "launch HR + visa platform" and landed Forbes.
+  - Run every announcement the same way:
+    1. Decide DIY or agency. An agency fits several big announcements ahead.
+    2. Write a PR plan at least 2 months out answering 7 questions: news, date, goals, key message, audience, media strategy, marketing and social amplification.
+    3. Write the press release: the official statement, in your words.
+    4. Pick named media targets, if the news interests press.
+    5. Prepare owned content: company blog post, investor blog post, email to your list. On the day, posts from the company, founders, key employees and investors.
+  - Good PR plants a permanent signpost that candidates, customers and investors find for years.
+- How to apply: ask for the 1–2 goals and the 3 words per audience first. Refuse tactic planning until both exist. Then ask which two milestones the next announcement stacks.
 
 ### Why people share: baseline, equation, 8 clusters [why-people-share, JC 2021]
 - When to use: designing invite flows, share features, onboarding, or copy.
@@ -318,6 +332,7 @@ Loaded by mode `gtm` ("How do we price, sell, launch, or name it?"): NFX framewo
 - What are your 3 words for each audience? Which valuation comps do they attach you to?
 - Who are the 300 power nodes in your market? Which bigger node can you punch up against?
 - Have you written your launch article yet?
+- Which two milestones will your next announcement stack? Is the headline about your feature or about the problem in the world?
 
 **Sharing and growth loops**
 - Which of the 8 sharing motivations does each share action trigger? What is its friction?
@@ -363,6 +378,10 @@ Loaded by mode `gtm` ("How do we price, sell, launch, or name it?"): NFX framewo
 | Journalists vs power nodes | about 7 vs about 300 | [building-startup-attention-flywheel, JC 2023] | stable |
 | Software stories with true innovation | about 1 in 10 | [building-startup-attention-flywheel, JC 2023] | dated 2023 |
 | PR firm threshold | a real story plus at least $5M raised | [building-startup-attention-flywheel, JC 2023] | stable |
+| TechCrunch funding coverage by round (25 stories) | Pre-seed 0%, Seed 16%, Series A 56%, Series B 28% | [nfx-playbooks-startup-pr, NFX 2026] | dated 2026 |
+| Max delay to announce a funding round | 12 months | [nfx-playbooks-startup-pr, NFX 2026] | stable |
+| PR plan lead time | at least 2 months | [nfx-playbooks-startup-pr, NFX 2026] | stable |
+| PR agency cost | about $15,000/month, 4-month minimum | [nfx-playbooks-startup-pr, NFX 2026] | dated 2026 |
 | Thought-leadership skill gain | 0 to 5, or 5 to 8; natural 10s are rare | [building-startup-attention-flywheel, JC 2023] | stable |
 | Novelty content hit rate | about 50 pieces per hit; hit lasts days or weeks | [why-people-share, JC 2021] | stable |
 | Pithy utility language | can 10x word of mouth | [why-people-share, JC 2021] | stable |
@@ -402,6 +421,8 @@ Loaded by mode `gtm` ("How do we price, sell, launch, or name it?"): NFX framewo
 | "Stories per month" as a PR goal | Coverage count is the target | Tie PR to customer or fundraising goals | [building-startup-attention-flywheel, JC 2023] |
 | Fundraising-speak everywhere | Same pitch to journalists and customers | 3 words tailored per audience | [building-startup-attention-flywheel, JC 2023] |
 | Pitching only journalists | Media list is the whole plan | Map 300 power nodes and punch up | [building-startup-attention-flywheel, JC 2023] |
+| Outlet-first PR | "Can you get me into TechCrunch?" at Seed | Pick the story to own; target trade outlets and owned channels | [nfx-playbooks-startup-pr, NFX 2026] |
+| Announcing milestones one by one | Separate small announcements months apart | Hold news and stack two milestones into one headline | [nfx-playbooks-startup-pr, NFX 2026] |
 | Pitching revenue numbers to press | Press release leads with ARR | Use funding news or I-T-D angles | [building-startup-attention-flywheel, JC 2023] |
 | Mediocre AI-written content | Generic posts | Uncomfortable, from-the-heart thought leadership | [building-startup-attention-flywheel, JC 2023] |
 | Self-congratulatory copy | Copy says "we" more than "you" | Write about the user's self-interest | [why-people-share, JC 2021] |
@@ -420,7 +441,9 @@ Loaded by mode `gtm` ("How do we price, sell, launch, or name it?"): NFX framewo
 
 **Launch vs onboard.** "Do not launch. Onboard." [superhuman-product-frameworks, PF 2020] vs write the launch article 8–9 months early and plan coverage [building-startup-attention-flywheel, JC 2023]. When each applies: onboard first when the bug surface is high; do a traditional launch when you urgently need capital, candidates, or customers.
 
-**Value of press.** Most early press is a waste and PR does not help recruiting [reality-distortion-field, PF pre-2019]; cut PR in downturns [28-moves-survive-thrive-downturn, PF 2020] vs attention compounds by preferential attachment [building-startup-attention-flywheel, JC 2023]. When each applies: skip PR without a real story and $5M+ raised; invest when attention goals map to customers or the next raise.
+**Value of press.** Most early press is a waste and PR does not help recruiting [reality-distortion-field, PF pre-2019]; cut PR in downturns [28-moves-survive-thrive-downturn, PF 2020] vs attention compounds by preferential attachment [building-startup-attention-flywheel, JC 2023]. When each applies: skip PR without a real story and $5M+ raised; invest when attention goals map to customers or the next raise. A 2026 middle path: announce at stealth exit through trade outlets, owned posts and investors, with no agency [nfx-playbooks-startup-pr, NFX 2026].
+
+**When to hire PR help.** PR firm only with a real story and at least $5M raised [building-startup-attention-flywheel, JC 2023] vs an agency fits when several big announcements are coming [nfx-playbooks-startup-pr, NFX 2026]. When each applies: require both the funding bar and an announcement pipeline that covers the 4-month minimum.
 
 **Scarcity.** Early scarcity and status games drive networks to scale [status-games, JC 2020] vs few products have enough status at launch for scarcity tactics [why-people-share, JC 2021]. When each applies: use scarcity on discounts or tickets until the product has status; use status scarcity once a proof of work exists.
 

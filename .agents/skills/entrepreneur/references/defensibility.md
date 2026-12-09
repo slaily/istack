@@ -3,6 +3,7 @@
 Mode `moat` loads this file to answer "What's our defensibility?" and "Do we have network effects?"
 
 For the marketplace scorecard and cold-start tactics, load `marketplaces.md`.
+For "an incumbent or Big Tech will copy us", run the incumbent threat check in `direction.md`.
 
 ## Contents
 
@@ -115,7 +116,23 @@ Social ("usually the hardest to deploy for long-term defensibility")
 - Scale (Q10–Q14): Does unit cost fall with volume? Do you get better supplier terms? Can you be lowest-price at equal margin? Can you outspend on marketing? Can you outspend on R&D?
 - Brand (Q15–Q19): Are there psychological switching costs? Is there out-group pressure? Is there a perceived premium over an identical offer? Is there social proof? Do randomly selected target-market people know you?
 - Embedding (Q20–Q23): Are you integrated into daily operations? What is net revenue retention? Are you the database of record? What is the cross-sell or expansion rate?
-- IP (Q24–Q26): Are patents filed or possible? Do prior employers have claims? Are there university or government strings? The notes frame this pillar as "Do you have defensible magic?"
+- IP (Q24–Q26): Are patents filed or possible? Do prior employers have claims? Are there university or government strings? The notes frame this pillar as "Do you have defensible magic?"; the source of that phrase uses it more widely (next bullet).
+- Defensible magic, 41 questions [whats-your-defensible-magic, NFX 2021]: in this source, "defensible magic" means the whole defensibility answer, not IP alone. Q1–Q34 walk the 16-type map, Q35–Q40 the 7 Powers, Q41 reinforcement order. Most duplicate the questions above. Ask only these new ones:
+  - Critical mass: does the network on top of the product produce more value than the product itself and than competing products?
+  - Asymptote: at what network size do new users stop benefiting existing users?
+  - Same-side vs cross-side: does value rise, fall, or stay flat when users join the same side? When users join the other side?
+  - Asymmetry: which side is harder to acquire? Within a side, are the highest-value nodes the hardest to get?
+  - Chicken-or-egg: what standalone value can one side get before the other side exists?
+  - Disintermediation: which tools, reputation, insurance, compliance, or leads keep users transacting on the network?
+  - Market network: does it enhance a professional network that already exists offline, for a complex service? Does it present providers as differentiated individuals, not commodities?
+  - Platform: does the sales method matter more for growth than it would for a marketplace?
+  - Expertise: do switching costs compound with the collective effort the whole industry would need to learn a new standard?
+  - Clustering: can users form clusters, so value scales as 2^n (Reed's Law) rather than n (Sarnoff's Law) or n^2 (Metcalfe's Law)?
+  - Belief: are there social consequences for not believing in the product?
+  - Tribal: is there a believable reason for inclusion, and a period when members worry they won't get in?
+  - Bandwagon: at what point does the network get so mainstream that early adopters leave?
+  - Retention: is the network growing in usage, or only in size? How often do users return?
+- Design stance [whats-your-defensible-magic, NFX 2021]: do not start the company until you have designed in at least one defensibility. Then ask how each new feature adds value to the other users.
 - How to apply: rate each pillar strong, partial, or none from the answers. Report the weakest pillar and the cheapest next layer.
 
 ### Competitive advantages vs defensibilities [defensibility-most-value-for-founders, JC pre-2019]
@@ -325,7 +342,10 @@ Nodes and community
 
 Non-network-effect paths
 
-26. If no network effect fits, which of the 7 Powers can you earn? Can you counter-position against an incumbent's model?
+26. Which side or node type is hardest to acquire, and what keeps it transacting on the network?
+27. Can users form clusters (groups, channels, teams) inside the network?
+28. How does each feature on the roadmap add value to other users, not only to the user who uses it?
+29. If no network effect fits, which of the 7 Powers can you earn? Can you counter-position against an incumbent's model?
 
 ## Numbers and heuristics
 
@@ -348,6 +368,8 @@ Non-network-effect paths
 | Facebook network effects at peak | 6 of 13 types plus all 3 other defensibilities | [network-effects-facebook, JC pre-2019] | dated pre-2019 |
 | Tries before Groups and Marketplace worked | About 4 each | [network-effects-facebook, JC pre-2019] | stable |
 | Series stage where network effects matter in AI | Series A to B/C | [ai-defensibility, PF 2025] | dated 2025 |
+| Top-10 market-cap companies that are deeply defensible | All 10 | [whats-your-defensible-magic, NFX 2021] | dated 2021 |
+| Network value by structure | n (Sarnoff), n^2 (Metcalfe), 2^n with clusters (Reed) | [whats-your-defensible-magic, NFX 2021] | stable |
 | Network-effect type count | 16 (13 → 14 in 2020 → 15 in 2020 → 16 in 2022) | [network-effects-manual, JC 2021] | stable |
 
 ## Traps
@@ -372,6 +394,8 @@ Non-network-effect paths
 | Operational excellence called power | "We execute better" is the moat | Treat it as the path to power; it is copyable | [seven-powers, JC 2021, guest: Hamilton Helmer] |
 | Staying in the bailey | Copycats appear, no motte work started | Switch at PMF or when copied | [ai-defensibility, PF 2025] |
 | Pricing as a moat | Outcome pricing cited as defensibility | Use pricing to attack; build a separate moat | [ai-pricing-innovation, PF 2025] |
+| Single-player features | New features add value only to the user who uses them | Design each feature to add value to other users | [whats-your-defensible-magic, NFX 2021] |
+| Equal-sides acquisition plan | Both sides budgeted alike; high-value nodes not targeted | Name the harder side and its high-value nodes; plan acquisition around them | [whats-your-defensible-magic, NFX 2021] |
 | Strategic investor alienates rivals | One insurer invests; the others leave | Map investors as tribes before taking capital | [15th-network-effect-tribal, JC 2020] |
 
 ## Tensions

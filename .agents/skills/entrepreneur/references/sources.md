@@ -2,13 +2,19 @@
 
 Load this file to cite a claim or to check its date. Cite as `[slug, AUTHOR YEAR]`. URL: `https://www.nfx.com/post/<slug>`.
 
-Authors: JC = James Currier. PF = Pete Flint. NFX = NFX team or guest (video library, Speed Masterclass readings).
+Authors: JC = James Currier. PF = Pete Flint. NFX = other NFX authors or guests (video library, Speed Masterclass readings, early-stage pieces).
 
 Dates of `2019-07-25` are a site-migration date. The real publish date is earlier.
 
 | Slug | Author | Date | Title |
 |---|---|---|---|
+| `performance-management-for-startups` | NFX | 2026-10-30 | The 3-Hour System For Measuring Goals and Performance |
+| `self-funding-nfx` | NFX | 2026-09-25 | The Road Not Taken: Self-Funding NFX |
 | `speed-masterclass-is-live` | NFX | 2026-09-15 | The Speed Masterclass is Live |
+| `interview-questions-playbook` | NFX | 2026-09-14 | The NFX Playbooks: Interview Questions That Predict Startup Performance |
+| `nfx-playbooks-startup-pr` | NFX | 2026-08-30 | The NFX Playbooks: Startup PR |
+| `how-much-should-founders-get-paid` | NFX | 2026-08-24 | How Much Should Founders Get Paid? |
+| `how-to-run-board-meetings-early-stage` | NFX | 2026-07-29 | A Board Meeting That Doesn’t Suck |
 | `ai-first-company-structure-mission-pods` | NFX | 2026-07-14 | How The Fastest AI-First Companies Really Work |
 | `upgraded-gtm-playbook` | PF | 2026-07-10 | The Upgraded Go-to-Market Playbook |
 | `ai-wrapper-dead-verticalization-startups` | PF | 2026-07-08 | The AI Wrapper is Dead: 3 Approaches to Verticalization for Early-Stage Startups |
@@ -23,19 +29,25 @@ Dates of `2019-07-25` are a site-migration date. The real publish date is earlie
 | `hidden-structure-startups` | PF | 2025-12-03 | The Hidden Structure Behind Today’s Fastest Startups |
 | `ai-pricing-innovation` | PF | 2025-09-03 | Pricing the AI Workforce: From Pilots to Real Revenue |
 | `fundraising-seasons` | NFX | 2025-08-25 | The Seasons of Fundraising |
+| `false-positive-incumbent` | NFX | 2025-07-16 | The False-Positive Incumbent |
 | `ai-defensibility` | PF | 2025-07-09 | How AI Companies Will Build Real Defensibility |
 | `speed-and-ai` | JC | 2025-06-05 | How to Move Fast |
 | `where-you-build` | NFX | 2025-04-24 | The Network Effects of Where You Build |
 | `the-3-person-unicorn-startup` | JC | 2025-04-09 | The 3-Person Unicorn Startup |
+| `onboarding-ai-agents` | NFX | 2025-02-25 | What It Really Takes To Make AI Agents Work |
 | `venture-capital-3` | JC | 2025-02-06 | How “Venture Capital 3.0” Impacts Founders in the AI Age |
 | `consumer-is-back` | JC | 2025-01-15 | Consumer is Back – And Why It’s Been So Hard Since 2014 |
 | `stackable-business-models` | PF | 2025-01-08 | Stackable Business Models in the Age of AI |
 | `how-vcs-see-you` | NFX | 2024-12-17 | The “Intangible” Game: How VCs See You |
 | `technology-windows` | JC | 2024-12-11 | Technology Windows: The Unseen Force Driving Your Startup |
+| `an-ode-to-launch` | NFX | 2024-12-04 | An Ode to Launch |
 | `verticalization-of-everything` | PF | 2024-09-18 | The Verticalization of Everything |
 | `killer-wedge-mini-series` | PF | 2024-09-05 | The Killer Wedge Mini-Series |
 | `finding-your-killer-wedge` | PF | 2024-07-18 | 12 Killer Wedges for Your Company’s Growth |
+| `how-vcs-become-assholes` | NFX | 2024-06-11 | How VCs Become Assholes |
 | `hidden-patterns-of-startup-ideas-gsb-talk` | JC | 2024-05-09 | Hidden Patterns of Great Startup Ideas (Live from GSB) |
+| `scientific-approach-to-your-company` | NFX | 2024-04-18 | A Scientific Approach To Your Company (And Your Life) |
+| `wartime-ceo-leadership-principles` | NFX | 2024-04-11 | The Wartime CEO: 9 Leadership Principles for Strong Startups |
 | `ai-workforce-is-here` | PF | 2024-04-10 | The AI Workforce is Here: The Rise of a New Labor Market |
 | `startup-advantage-ai-gsb-talk` | PF | 2024-03-07 | The Startup Advantage in AI |
 | `why-nfx-invested-rec` | JC | 2024-03-06 | Why NFX Invested in Rec: Modernizing Your Local Parks & Rec Experience |
@@ -55,24 +67,32 @@ Dates of `2019-07-25` are a site-migration date. The real publish date is earlie
 | `ai-underground-documentary` | NFX | 2023-05-25 | The Rise of the AI Underground |
 | `finding-white-hot-center` | JC | 2023-05-18 | Finding the White Hot Center |
 | `why-nfx-invested-in-aligned` | JC | 2023-05-16 | Why NFX Invested in Aligned: The Sales Room Network Helping Companies Close Deals 3x Faster |
+| `ai-startup-litmus-test` | NFX | 2023-05-11 | The AI Startup Litmus Test |
+| `investor-updates-tough-times` | NFX | 2023-04-06 | Investor Updates in Tough Times: A Guide for Founders |
 | `founders-roadmap-idea-to-ipo` | PF | 2023-03-06 | From Idea to IPO: A Behind-the-Scenes Retrospective on Building Trulia |
 | `3-waves-generative-ai-startups` | JC | 2023-02-24 | 3 Waves of Successful Generative AI Startups |
+| `product-led-growth-principles-triple-whale` | NFX | 2023-02-02 | The 3 Phases of Product-Led Growth: The Triple Whale Method |
+| `systems-of-elite-ceos` | NFX | 2023-01-26 | The Systems of Elite CEOs: Setting the Stage for Billion-Dollar Growth |
 | `building-startup-attention-flywheel` | JC | 2023-01-20 | Building Your Startup’s Attention Flywheel |
 | `meet-2023-nfx-mba-fellows` | PF | 2022-12-22 | Meet the 2023 NFX MBA Fellows |
 | `nfx-mba-fellows-program` | PF | 2022-12-22 | The NFX MBA Fellows Program:  Student Founders, Don’t Wait for Graduation |
+| `what-doesnt-kill-you-mutates` | NFX | 2022-12-22 | What Doesn’t Kill You, Mutates And Tries Again |
 | `generative-ai-tech-5-layers` | JC | 2022-12-07 | Generative AI Market Map and 5-Layer Tech Stack |
 | `generative-ai-tech-market-map` | JC | 2022-12-07 | NFX’s Generative Tech Open Source Market Map |
 | `lifecycle-of-uncomfortable-tech` | JC | 2022-11-29 | The Lifecycle of Uncomfortable Tech |
 | `why-nfx-invested-in-cherry` | JC | 2022-11-07 | Why NFX Invested in Cherry: The Fintech Startup Automating B2B Payments |
+| `product-market-fit` | NFX | 2022-10-27 | What is Product-Market Fit? |
 | `generative-tech` | JC | 2022-10-21 | Generative AI Begins |
 | `why-nfx-invested-in-fidu` | JC | 2022-10-05 | Why NFX Invested in fidu: The Operating System for Schools in Latin America |
 | `real-estate-3-proptech-the-ownership-revolution` | PF | 2022-09-21 | Real Estate 3.0 – The Ownership Revolution |
 | `find-the-fast-moving-water` | JC | 2022-08-31 | Find The Fast Moving Water |
 | `why-nfx-invested-in-shopcircle` | PF | 2022-06-27 | Why NFX Invested in Shop Circle: The One-Stop-Shop for E-Commerce Software |
+| `founder-vc-relationship` | NFX | 2022-06-22 | Uplevel Your Founder-VC Relationship |
 | `16th-network-effect-hub-and-spoke` | JC | 2022-06-08 | Introducing Network Effect #16: Hub-and-Spoke |
 | `why-nfx-invested-in-clubbi` | PF | 2022-06-03 | Why NFX Invested in Clubbi: The Startup Digitizing Grocery Stores in LatAm |
 | `biotech-to-techbio` | NFX | 2022-06-01 | From Biotech to TechBio |
 | `39-moves-survive-thrive-downturn` | PF | 2022-05-17 | 39 Moves to Survive (& Thrive) in a Downturn: 2022 Edition |
+| `new-marketplaces-where-others-see-crowds-ateam` | NFX | 2022-05-17 | See New Marketplaces Where Others See Crowds: The Inside Story of A.Team |
 | `nfx-playbook-for-naming-your-company-part-1` | JC | 2022-05-11 | NFX Playbook for Naming Your Company – Part 1 |
 | `why-nfx-invested-in-termscout` | JC | 2022-05-04 | Why NFX Invested in TermScout: The LegalTech Contracts Network |
 | `why-nfx-invested-in-lev` | PF | 2022-05-04 | Why NFX Invested in Lev: The Startup Rebuilding Commercial Real Estate Financing |
@@ -99,9 +119,12 @@ Dates of `2019-07-25` are a site-migration date. The real publish date is earlie
 | `network-bonding-theory` | JC | 2021-12-15 | Network Bonding Theory: Grow Your Startup By Making It A Network |
 | `new-story-charity-bitcoin-based-mortgages-3d-printed-homes` | PF | 2021-12-13 | “Crazy Until It’s Not”: New Story Charity’s Bitcoin-Based Mortgages, NFTs and 3D-Printed Homes |
 | `how-to-run-an-early-stage-board-meeting` | PF | 2021-12-08 | How To Run An Early-Stage Board Meeting |
+| `whats-your-defensible-magic` | NFX | 2021-11-22 | What Is Your Defensible Magic? |
 | `the-inside-story-of-nextdoor` | PF | 2021-11-18 | The Inside Story of Nextdoor: What Community Means Now |
 | `confidence-networks-latin-america` | JC | 2021-11-09 | Building Confidence Networks In Latin America |
 | `3-reasons-why-moov` | JC | 2021-11-08 | Why NFX Invested in Moov: The Platform for Buying and Selling Used Manufacturing Equipment |
+| `7-mental-shifts-for-hiring-now` | NFX | 2021-10-27 | 7 Mental Shifts For Hiring Now |
+| `community-first-company-building` | NFX | 2021-10-20 | Building A “Community-First” Company |
 | `network-effects-bitcoin` | JC | 2021-10-13 | Bitcoin Killed The King & Now Network Effects Will Determine Its Future |
 | `student-founders` | PF | 2021-09-22 | Why Google, Facebook, & Microsoft Were Born On College Campuses |
 | `demand-shocks` | PF | 2021-09-15 | Demand Shocks Open A New Marketplace Era |
@@ -109,6 +132,7 @@ Dates of `2019-07-25` are a site-migration date. The real publish date is earlie
 | `mammoth-pre-seed-to-biotech-unicorn` | JC | 2021-09-08 | A Mammoth Becomes A Unicorn: Inside a Scientist-Founder’s Journey from Pre-Seed to Series D |
 | `exponential-age` | JC | 2021-09-01 | A Founder’s Exponential Toolset: Wright’s Law, Moore’s Law, & More |
 | `keep-them-coming-back` | NFX | 2021-08-25 | Keep Them Coming Back: 23 Habit-Making Insights for Product-Minded Founders |
+| `nine-ideation-frameworks` | NFX | 2021-08-12 | 9 Ideation Frameworks of Top Founders |
 | `disruptive-marketplaces` | JC | 2021-08-04 | Unlocking “Disruptive Power” For Your Marketplace |
 | `trillion-dollar-leadership` | JC | 2021-07-21 | Trillion-Dollar Leadership: An Inside Look at Jeff Bezos & Eric Schmidt |
 | `scott-duke-kominers` | JC | 2021-07-19 | Making Markets with Prof. Scott Duke Kominers (HBS) & James Currier |
@@ -126,12 +150,17 @@ Dates of `2019-07-25` are a site-migration date. The real publish date is earlie
 | `mental-models-part-two` | NFX | 2021-06-16 | Startups Are The Ultimate “Mental Game” – Part II |
 | `mental-models-part-one` | NFX | 2021-06-14 | Startups Are The Ultimate “Mental Game” — Part I |
 | `jon-levin` | PF | 2021-06-09 | Major Opportunities for Young Founders with Jon Levin, Dean of Stanford GSB |
+| `traction-tactics` | NFX | 2021-06-07 | “Traction Tactics” Behind Square, PayPal, Waze, Twilio & More |
+| `the-insider-story-of-waze` | NFX | 2021-06-01 | The Insider Story of Waze |
 | `marketplace-expansion-framework` | PF | 2021-05-26 | Growth Frameworks For Your Marketplace |
 | `startup-speed-as-a-public-good` | PF | 2021-05-24 | Startup Speed As A Public Good |
 | `rise-of-reality-entrepreneurs` | JC | 2021-05-19 | The Rise of “Reality Entrepreneurs” |
 | `li-jin-passion-attention-economy` | JC | 2021-05-17 | The Passion Economy and Its Hidden Currency |
+| `patterns-of-uncommonly-successful-teams` | NFX | 2021-05-12 | The 6 Patterns Of Uncommonly Successful Teams |
 | `new-world-of-going-public` | PF | 2021-05-11 | The New World Of “Going Public” — Pros & Cons of IPO v. SPAC v. Direct Listing |
+| `term-sheet-examples` | NFX | 2021-05-06 | Valuation Cap |
 | `outsider-to-spac-in-six-years` | PF | 2021-05-05 | From Outsider to $5B SPAC in 6 Years |
+| `10-places-to-find-product-market-fit` | NFX | 2021-05-01 | 10 Places to Find Product-Market Fit |
 | `nine-habits-of-ultra-fast-iterations` | NFX | 2021-04-30 | The 9 Habits of Ultra-Fast Iterations |
 | `seven-powers` | JC | 2021-04-28 | The 7 Powers Known to Tesla, Pixar, Netflix, Apple & Twilio |
 | `hippo-idea-ipo` | PF | 2021-04-26 | Hippo: From Idea to IPO with CEO Assaf Wand & Pete Flint |
@@ -143,6 +172,7 @@ Dates of `2019-07-25` are a site-migration date. The real publish date is earlie
 | `the-ceos-we-need-now` | JC | 2021-04-14 | The CEOs We Need Now |
 | `the-pyramid-of-cofounder-success` | PF | 2021-04-09 | The Pyramid of Co-Founder Success |
 | `the-four-types-of-defensibility` | JC | 2021-04-06 | The 4 Types Of Defensibility |
+| `the-infinite-conflict-of-hiring` | NFX | 2021-03-29 | The Infinite Conflict of Hiring |
 | `good-vs-great-leaders` | JC | 2021-03-22 | Good vs. Great Leaders |
 | `the-insider-story-of-twilio` | PF | 2021-03-12 | The Insider Story of Twilio |
 | `paradox-of-genius` | JC | 2021-03-11 | The Paradox of Genius: Why Long-Term Thinking Wins |
@@ -156,13 +186,16 @@ Dates of `2019-07-25` are a site-migration date. The real publish date is earlie
 | `founders-list-psychology-growth` | JC | 2021-01-28 | The Founders’ List: James Currier (General Partner at NFX) on “The Psychology of Startup Growth” |
 | `the-hidden-world-of-pricing` | PF | 2021-01-22 | The Hidden World of Pricing: Uber, Trulia, Etsy, Superhuman & More |
 | `the-non-obvious-guide-to-fundraising` | NFX | 2021-01-18 | The Non-Obvious Guide to Fundraising |
+| `nfx-fundraising-manual` | NFX | 2021-01-13 | NFX Fundraising Manual |
 | `jeff-lawson-ask-your-developer` | PF | 2021-01-11 | Jeff Lawson on Ask Your Developer, with Pete Flint |
 | `your-startup-life-post-pandemic` | PF | 2021-01-08 | Your Startup Life, Post-Pandemic |
 | `erik-torenberg-podcast` | JC | 2020-12-21 | Erik Torenberg & James Currier on being Citizens of the Internet |
+| `fiverr-road-to-growth` | NFX | 2020-12-16 | Fiverr’s Road to 797% Growth: The Decision Frameworks Behind Their Success |
 | `kevin-kelly-nfx-podcast` | JC | 2020-12-15 | “Don’t Just Be the Best, Be the Only” with Kevin Kelly & James Currier |
 | `where-to-build-your-next-startup` | JC | 2020-12-14 | Where To Build Your Startup |
 | `3-reasons-why-nfx-invested-in-codi` | JC | 2020-12-08 | Why NFX Invested in Codi: The Platform for Flexible Workspaces |
 | `4-signs-world-class-team` | PF | 2020-12-07 | 4 Signs You’re Building A World-Class Team |
+| `irrational-truths-behind-user-behavior` | NFX | 2020-11-30 | The Irrational Truths of User Behavior, with Dan Ariely |
 | `unusual-signs-billion-dollar-companies` | JC | 2020-11-23 | The Unusual Signs of a Billion Dollar Company, with Elad Gil |
 | `hidden-patterns-startup-failure` | JC | 2020-11-16 | The Hidden Patterns of Startup Failure |
 | `new-growth-mindset-sean-ellis` | JC | 2020-11-16 | The New Growth Mindset with Sean Ellis & James Currier |
@@ -176,11 +209,14 @@ Dates of `2019-07-25` are a site-migration date. The real publish date is earlie
 | `chris-anderson-simulation` | JC | 2020-10-14 | The Golden Age of Simulation with Chris Anderson & James Currier |
 | `announcing-scouts-and-angels` | NFX | 2020-10-08 | Announcing Scouts & Angels – The Investing Network (Signal 4.0) |
 | `viral-effects-vs-network-effects` | JC | 2020-10-02 | Viral Effects Are Not Network Effects |
+| `new-mindset-product-market-fit` | NFX | 2020-09-28 | The New Mindset for Product-Market Fit |
 | `good-vs-great-companies` | JC | 2020-09-18 | Good vs. Great Companies: The Unseen Truths of Breakout Success |
 | `founders-list-win-in-downturns` | JC | 2020-09-17 | The Founders’ List: James Currier (Managing Partner at NFX) on “The Psychology of Founders Who Win in Downturns” |
 | `time-management-for-founders` | PF | 2020-09-11 | High Leverage Time Management |
 | `40-questions-to-ask-vcs` | JC | 2020-09-04 | The Winning Psychology of Top Founders in Fundraising Meetings |
+| `10x-advantage-of-starting-a-company-now` | NFX | 2020-08-27 | The 10x Advantage of Starting a Company Right Now |
 | `media-marketplaces` | JC | 2020-08-17 | Media Marketplaces and the Future of Digital Media |
+| `how-vcs-judge-your-startup-on-zoom` | NFX | 2020-08-07 | How VCs Judge Your Startup (on Zoom): 15+ Tactics Behind Successful Fundraises |
 | `why-your-work-matters` | JC | 2020-07-31 | Why Your Work Matters: Darwin, Machines, & the Future We’re Building |
 | `how-ceos-think-mental-models-shift-founder-to-ceo` | PF | 2020-07-20 | How CEOs Think: 5 Mental Models to Shift from Founder to CEO |
 | `product-thinking-slack-twitter-april-underwood` | PF | 2020-07-09 | The Product Thinking That Built Slack & Twitter, with April Underwood |
@@ -193,6 +229,7 @@ Dates of `2019-07-25` are a site-migration date. The real publish date is earlie
 | `insider-story-houseparty` | JC | 2020-05-19 | The Insider Story of Houseparty |
 | `next-social-era` | JC | 2020-05-11 | The Next Social Era is Here: Why Now Is the Time for Social Products Again |
 | `whiteboard-founders-guide-taking-advice` | JC | 2020-05-10 | Whiteboard Breakdown: A Founder’s Guide to Taking Advice |
+| `start-playing-offense` | NFX | 2020-05-01 | It’s Time to Start Playing Offense |
 | `learning-organizations-survive` | NFX | 2020-04-26 | Why Startups that Survive are “Learning Organizations” |
 | `whiteboard-what-are-network-effects` | JC | 2020-04-25 | Whiteboard Breakdown: What Are Network Effects? |
 | `whiteboard-strong-startup-ceo` | NFX | 2020-04-25 | Whiteboard Breakdown: What Makes A Strong Startup CEO |
@@ -214,6 +251,7 @@ Dates of `2019-07-25` are a site-migration date. The real publish date is earlie
 | `3-reasons-why-nfx-investing-modus` | PF | 2019-11-01 | Why NFX Is Investing In Modus: The Company Automating the Home-Closing Process |
 | `3-reasons-why-nfx-invested-in-lets-do-this` | PF | 2019-11-01 | Why NFX Invested In Let’s Do This: The World’s Largest Online Marketplace for Endurance Events |
 | `hypercompetitive-markets` | PF | 2019-11-01 | How to Manage Hypercompetitive Markets |
+| `how-vcs-decide-to-take-a-first-meeting-12-reasons` | NFX | 2019-11-01 | How VCs decide to take a first meeting (12 reasons) |
 | `hidden-patterns-great-startup-ideas` | JC | 2019-08-03 | The Hidden Patterns of Great Startup Ideas |
 | `network-effects-bible` | JC | 2019-07-25 | The Network Effects Bible (Updated 2024) |
 | `iconic-marketplace-poshmark-story` | JC | 2019-07-25 | What It Takes to Build an Iconic Marketplace: The Poshmark Story |
@@ -255,3 +293,6 @@ Dates of `2019-07-25` are a site-migration date. The real publish date is earlie
 | `slingshots` | PF | 2019-07-25 | The Physics of Startups: Using Slingshots to Defy Gravity |
 | `how-vcs-see-your-kpis` | NFX | 2019-07-25 | How VCs See Your KPIs |
 | `how-vcs-think-investing-decisions` | NFX | 2019-07-25 | How VCs Think: The Psychology That Drives Investing Decisions |
+| `8-top-skills-founders-startup-fundraising` | NFX | 2019-07-25 | How VCs Negotiate: 8 Skills Top Founders Master for Startup Fundraising |
+| `strong-startup-ceo` | NFX | 2019-07-25 | What Makes a Strong Startup CEO |
+| `behind-the-houzz-acquisition-of-ivymark` | NFX | 2019-07-25 | Behind the Houzz Acquisition of IvyMark: 6 Lessons for Founders |
