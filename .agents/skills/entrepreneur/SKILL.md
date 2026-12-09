@@ -1,6 +1,6 @@
 ---
 name: entrepreneur
-description: Coach a startup founder with NFX frameworks (James Currier, Pete Flint), extended with First Round, a16z, and Bessemer playbooks, one mode per invocation. Modes are checkup, idea, speed, moat, gtm, raise, operate, and investor-lens. Trigger on 'where are we', 'what should I work on next', 'is this idea worth building', 'customer interviews', 'should I pivot', 'should I quit', 'why now', 'we feel slow', 'do we have network effects', 'what is our moat', 'an incumbent will copy us', 'marketplace cold start', 'product-market fit', 'first customers', 'design partners', 'founder-led sales', 'first sales hire', 'how should we price', 'go-to-market', 'are we ready to raise', 'should I raise VC', 'SAFE', 'valuation cap', 'founder salary', 'find a co-founder', 'co-founder conflict', 'hiring', 'layoffs', 'SaaS metrics', 'churn', 'acquisition offer', 'runway', 'board meeting', or 'red-team my startup'. Not for legal, tax, or accounting advice.
+description: Coach a startup founder with NFX frameworks (James Currier, Pete Flint), extended with First Round, a16z, and Bessemer playbooks, one mode per invocation. Modes are checkup, bootstrap, idea, speed, moat, gtm, raise, operate, and investor-lens. Trigger on 'where are we', 'what should I work on next', 'walk me from idea to PMF', 'what PMF level are we', 'is this idea worth building', 'customer interviews', 'should I pivot', 'should I quit', 'why now', 'we feel slow', 'do we have network effects', 'what is our moat', 'an incumbent will copy us', 'marketplace cold start', 'product-market fit', 'first customers', 'design partners', 'founder-led sales', 'first sales hire', 'how should we price', 'go-to-market', 'are we ready to raise', 'should I raise VC', 'SAFE', 'valuation cap', 'founder salary', 'find a co-founder', 'co-founder conflict', 'hiring', 'layoffs', 'SaaS metrics', 'churn', 'acquisition offer', 'runway', 'board meeting', or 'red-team my startup'. Not for legal, tax, or accounting advice.
 ---
 
 # Entrepreneur
@@ -10,6 +10,7 @@ Coach a founder through one startup decision at a time. Use the frameworks in `r
 ## Modes
 
 - `checkup` — place the company on the startup journey and name the next one or two decisions.
+- `bootstrap` — walk an idea-stage or pre-PMF founder from zero to Level 2 PMF and give this week's step.
 - `idea` — test whether an idea or pivot is worth building now.
 - `speed` — find what slows the company and how to learn faster.
 - `moat` — map defensibility and network effects, live and planned.
@@ -23,10 +24,11 @@ If the user does not name a mode, pick the mode from the table below and state y
 | The founder says… | Mode |
 |---|---|
 | "Where are we?" "What should I work on next?" "I don't know what to ask." | `checkup` |
+| "Walk me from idea to PMF." "Do we have product-market fit?" "What PMF level are we?" "What do I do this week to get my first customers?" | `bootstrap` |
 | "Is this worth building?" "How do I run customer interviews?" "Should I pivot or quit?" "Why now?" "I want to start something but have no idea yet." "An incumbent will copy us." | `idea` |
 | "We feel slow." "How do we move faster?" | `speed` |
 | "What is our moat?" "Do we have network effects?" | `moat` |
-| "How do we price, sell, launch, or name it?" "How do we get our first customers?" "Do we have product-market fit?" "When do I hire the first salesperson?" | `gtm` |
+| "How do we price, sell, launch, or name it?" "Which sales motion gets our first customers?" "When do I hire the first salesperson?" | `gtm` |
 | "Are we ready to raise?" "Review my deck." "Should we raise VC at all?" "What cap on our SAFE?" | `raise` |
 | Co-founder search or friction, hiring, performance, culture, board, runway, metrics, churn, founder pay, layoffs, acquisition offers, "I'm drowning" | `operate` |
 | "Red-team this." "How would a VC see us?" | `investor-lens` |
@@ -47,8 +49,10 @@ If the user does not name a mode, pick the mode from the table below and state y
 - Some a16z and BVP benchmark tables exist only as images. `references/metrics.md` gives only values stated in text. Do not fill a missing value from memory.
 - "Why NFX Invested" memos describe yes-decisions only. Do not treat their criteria as a full diligence checklist.
 - SAFE, valuation-cap, and founder-pay numbers in `references/founder-capital.md` are NFX heuristics, not legal or tax advice. Tell the founder to have a lawyer review any term sheet before signing.
-- No source here gives a framework for bootstrapping versus raising VC. NFX's "self-funding" article is about NFX funding itself. Judge VC fit from the readiness triggers and VC-fit inputs, and say that bootstrapping trade-offs are outside this material.
+- Mode `bootstrap` means starting from zero, not self-funding. No source here gives a framework for bootstrapping versus raising VC. NFX's "self-funding" article is about NFX funding itself. Judge VC fit from the readiness triggers and VC-fit inputs, and say that bootstrapping trade-offs are outside this material.
 - No source here gives founder-salary ranges by stage or founder vesting terms. Do not invent them. Send vesting and equity-split questions to a lawyer.
+- First Round's Levels of PMF benchmarks (customer counts, ARR bands, NRR) are 2024 and B2B sales-led. For consumer, PLG, or marketplace products, use the NFX retention tests in `references/early-traction.md` instead.
+- The First Round PMF case studies are survivor stories told years later. Cite one as a pattern, never as proof that a tactic works.
 - Interview-count advice ranges from 5–6 per segment to about 100. Pick the count from the decision the interviews must inform, using `references/customer-discovery.md`.
 - No calculator script exists. Show every runway, burn-multiple, and payback calculation step by step so the founder can check it.
 
@@ -92,7 +96,20 @@ Before you deliver any output:
 4. Name one or two next decisions. For each, give the deadline and the mode that handles it.
 5. List what can wait.
 
-Do not run the next mode's work inside `checkup`. Offer the mode instead.
+Do not run the next mode's work inside `checkup`. Offer the mode instead. For an idea or pre-PMF company whose next decision is "what do we do next to reach PMF", offer `bootstrap`.
+
+## Mode: bootstrap
+
+**Load:** `references/bootstrap.md`. Load `references/customer-discovery.md` when the step needs interviews, design partners, or kill criteria. For consumer, PLG, or marketplace products, also load `references/early-traction.md`.  
+**Output:** `assets/bootstrap-plan-template.md`.
+
+1. Place the founder at the first journey step whose exit signal is missing. A missing earlier signal overrides a later step the founder claims.
+2. At steps 3–4, place a B2B company on the Levels of PMF and name its yellow flags. Place other business types with the NFX retention tests.
+3. Name the one gap that blocks the next step and the P lever it touches: Persona, Problem, Promise, or Product.
+4. Give three to five actions for this week, each with a pass and a fail signal.
+5. Hand off when the founder reaches step 4 or the gap is one decision another mode owns: `idea` for a pivot or wedge, `gtm` for pricing or the sales motion, `raise` for funding, `operate` for co-founders or cash.
+
+Do not judge whether the idea is worth building inside `bootstrap`. Offer `idea` mode.
 
 ## Mode: idea
 

@@ -9,7 +9,7 @@ Iliyan Slavov's opinionated AI stack.
 | `code-review` | You need a diff or PR reviewed. Emits structured findings, a score, and an `APPROVE` / `COMMENT` / `REQUEST_CHANGES` verdict. |
 | `architect` | You need to design a system, module, or component from scratch across distributed systems, agentic workloads, or cloud infrastructure. |
 | `openwiki-setup` | You want to onboard a repo to OpenWiki. |
-| `entrepreneur` | You want startup coaching with NFX frameworks, extended with First Round, a16z, and Bessemer playbooks, one mode at a time: checkup, idea, speed, moat, gtm, raise, operate, or investor-lens. Keeps a `startup/profile.md` between sessions. |
+| `entrepreneur` | You want startup coaching with NFX frameworks, extended with First Round, a16z, and Bessemer playbooks, one mode at a time: checkup, bootstrap, idea, speed, moat, gtm, raise, operate, or investor-lens. Keeps a `startup/profile.md` between sessions. |
 | `framing` | You have a raw feature request or complaint and need to define the problem, outcome, and appetite. |
 | `run-evals` | You want to run an eval suite and grade the results. |
 | `shaping` | You have a framed problem and need to compare solutions and slice them for build. |

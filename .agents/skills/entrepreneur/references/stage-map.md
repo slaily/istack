@@ -30,13 +30,13 @@ Acquisition is not product-market fit. Cheap sign-ups with poor engagement place
 
 - What matters: idea quality multiplies everything after it [hidden-patterns-great-startup-ideas, JC 2019]. Timing, fast-moving water, one miracle, founder-market fit.
 - Usual decisions: build or drop; which wedge; whether to pivot an existing idea.
-- Route: `idea`. Load `early-traction.md` for founders without an idea yet (ideation frameworks).
+- Route: `idea` to judge one idea. `bootstrap` for the step-by-step path from idea to first customers. Load `early-traction.md` for founders without an idea yet (ideation frameworks).
 
 ### Pre-product-market fit
 
 - What matters: find the white-hot center and retention before growth. Growth on a leaky bucket is pointless [new-rules-growth-profitability, PF 2020].
 - Usual decisions: who the first customers are; how to test product-market fit; how fast the team learns; whether to raise pre-seed or seed.
-- Route: `gtm` for first customers and product-market fit tests. `speed` when learning cycles are slow. `raise` for pre-seed and seed. Pre-seed raises on team and idea; seed needs one marquee customer with a repeatable process [3-reasons-why-nfx-invested-in-candex, JC 2021].
+- Route: `bootstrap` for first customers and product-market fit tests. `gtm` for pricing and the sales motion. `speed` when learning cycles are slow. `raise` for pre-seed and seed. Pre-seed raises on team and idea; seed needs one marquee customer with a repeatable process [3-reasons-why-nfx-invested-in-candex, JC 2021].
 
 ### Post-product-market fit (Seed–A)
 

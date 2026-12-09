@@ -10,6 +10,7 @@ Authors and URLs:
 | PF | Pete Flint (NFX) | `https://www.nfx.com/post/<slug>` |
 | NFX | Other NFX authors or guests (video library, Speed Masterclass readings, early-stage pieces) | `https://www.nfx.com/post/<slug>` |
 | FR | First Round Review | `https://review.firstround.com/<slug>` |
+| FRC | First Round Capital site (not the Review) | `https://www.firstround.com/<slug>` |
 | A16Z | Andreessen Horowitz | `https://a16z.com/<slug>` |
 | BVP | Bessemer Venture Partners Atlas | `https://www.bvp.com/atlas/<slug>` |
 
@@ -306,11 +307,19 @@ NFX dates of `2019-07-25` are a site-migration date. The real publish date is ea
 | `strong-startup-ceo` | NFX | 2019-07-25 | What Makes a Strong Startup CEO |
 | `behind-the-houzz-acquisition-of-ivymark` | NFX | 2019-07-25 | Behind the Houzz Acquisition of IvyMark: 6 Lessons for Founders |
 | `20-lessons-from-20-different-paths-to-product-market-fit-advice-for-founders-from-founders` | FR | 2024-05-07 | 20 Lessons From 20 Different Paths to Product-Market Fit — Advice for Founders, From Founders |
+| `25-hard-questions-every-founder-should-ask-themselves` | FR | 2024-12-10 | 25 Hard Questions Every Founder Should Ask Themselves |
+| `8-product-hurdles-every-founder-must-clear-this-pm-turned-founder-shares-his-playbooks` | FR | 2021-08-26 | 8 Product Hurdles Every Founder Must Clear — This PM-Turned-Founder Shares His Playbooks |
+| `a-research-toolkit-for-the-discovery-phase` | FR | 2025-10-02 | Go Deep to Build Fast: A Research Thinking Toolkit to Speed Up the Discovery Phase |
 | `a-ux-research-crash-course-for-founders-customer-discovery-tips-from-zoom-zapier-and-dropbox` | FR | 2021-09-02 | A UX Research Crash Course for Founders — Customer Discovery Tips from Zoom, Zapier & Dropbox |
 | `advice-for-the-pre-product-market-fit-days-this-founders-playbook-for-pivoting-with-purpose` | FR | 2021-09-09 | Advice for the Pre-Product-Market Fit Days — This Founder’s Playbook for Pivoting with Purpose |
+| `airtables-path-to-product-market-fit-lessons-for-building-horizontal-products` | FR | 2022-12-06 | Airtable’s Path to Product-Market Fit — Lessons for Building Horizontal Products |
 | `building-your-best-sales-deck-starts-here` | FR | 2015-09-29 | Building Your Best Sales Deck Starts Here |
+| `clays-path-to-product-market-fit` | FR | 2024-06-27 | Clay’s Path to Product-Market Fit — A 7-Year ‘Overnight Success’ |
 | `dont-leave-money-on-the-table-with-this-crash-course-in-pricing` | FR | 2015-01-28 | Don't Leave Money on the Table with This Crash Course in Pricing |
+| `finding-language-market-fit-how-to-make-customers-feel-like-youve-read-their-minds` | FR | 2021-11-08 | Finding Language/Market Fit: How to Make Customers Feel Like You’ve Read Their Minds |
 | `five-practices-to-strengthen-your-co-founder-relationship` | FR | 2025-10-14 | Renew Your Co-Founder Vows — and Other Tactics for Strengthening the Most Important Relationship in Your Startup |
+| `founder-led-growth-playbook` | FR | 2025-04-15 | You’re Not Ready for a Head of Growth: Run This Founder-Led Growth Playbook Instead |
+| `founders-guide-building-customer-success` | FR | 2025-07-10 | The Founder’s Guide to Building a V1 of Customer Success |
 | `gongs-path-to-product-market-fit` | FR | 2024-08-22 | Gong’s Path to Product-Market Fit — Why This $7B Company Still Works With Design Partners |
 | `grit-or-quit-tactical-advice-for-founders-facing-tough-company-building-decisions` | FR | 2022-10-11 | Grit or Quit? Tactical Advice for Founders Facing Tough Company Building Decisions |
 | `guidelines-path-to-product-market-fit` | FR | 2026-03-24 | Guideline's Path to Product-Market Fit — The Early Decisions That Powered Its Acquisition by Gusto |
@@ -321,10 +330,16 @@ NFX dates of `2019-07-25` are a site-migration date. The real publish date is ea
 | `how-to-measure-product-market-fit` | FR | 2024-09-30 | How to Measure Product-Market Fit |
 | `how-to-test-a-business-idea-essential-tools-for-validating-before-you-launch` | FR | 2024-09-30 | How to Test A Business Idea: Essential Tools for Validating Before You Launch |
 | `kubecosts-path-to-product-market-fit-how-the-co-founders-validated-their-idea-with-100-customer-conversations` | FR | 2023-04-25 | Kubecost’s Path to Product-Market Fit — How the Co-Founders Validated Their Idea with 100 Customer Conversations |
+| `linears-path-to-product-market-fit` | FR | 2025-07-29 | Linear’s Path to Product-Market Fit — Quality and Craft > Speed and Scale |
 | `looking-for-love-in-all-the-wrong-places-how-to-find-a-co-founder` | FR | 2015-01-27 | Looking for Love in All The Wrong Places - How to Find a Co-founder |
+| `mercurys-path-to-product-market-fit` | FR | 2025-10-28 | Mercury’s Path to Product-Market Fit — Do the Hard Part First |
 | `mine-your-network-for-early-stage-hiring-gold` | FR | 2015-01-29 | The Best Hires Are Right Under Your Nose - Use This System to Never Miss Them Again |
+| `navigating-new-waters-10-tips-for-first-time-founder-success` | FR | 2024-04-01 | Navigating New Waters: 10 Tips for First-Time Founder Success |
 | `non-obvious-signs-of-early-startup-traction-and-how-to-spot-them` | FR | 2024-09-12 | Non-Obvious Signs of Early Startup Traction — And How to Spot Them |
+| `preparing-for-anxiety-of-becoming-a-founder` | FR | 2025-05-13 | Thinking About Taking the Founder Leap? Here’s How to Prep for the Emotional Gauntlet |
 | `pricing-lessons-from-working-with-30-seed-and-series-a-b2b-startups` | FR | 2018-04-30 | Pricing Lessons from Working with 30+ Seed and Series A B2B Startups |
+| `replits-path-to-product-market-fit` | FR | 2024-10-08 | Replit’s Path to Product-Market Fit — The $1 Billion Side Project |
+| `retools-path-to-product-market-fit-lessons-for-getting-to-100-happy-customers-faster` | FR | 2023-01-24 | Retool’s Path to Product-Market Fit — Lessons for Getting to 100 Happy Customers, Faster |
 | `servals-path-to-product-market-fit` | FR | 2026-03-10 | Serval's Path to Product-Market Fit — Win Enterprise Buyers by Treating Them Like Consumers |
 | `sierra-design-partnership` | FR | 2025-09-23 | The Hard Way Pays Off: Inside Sierra’s Design Partner Strategy |
 | `small-habits-co-founders-can-hang-on-to-as-they-build-the-plane-while-flying-it` | FR | 2023-01-18 | Small Habits Co-Founders Can Hang On to as They Build the Plane While Flying It |
@@ -337,9 +352,14 @@ NFX dates of `2019-07-25` are a site-migration date. The real publish date is ea
 | `the-right-way-to-grant-equity-to-your-employees` | FR | 2015-02-06 | The Right Way to Grant Equity to Your Employees |
 | `the-three-frameworks-you-need-to-kick-start-sales` | FR | 2016-06-14 | The Three Frameworks You Need to Kick-start Sales |
 | `to-build-an-amazing-sales-team-start-here-first` | FR | 2015-02-27 | To Build An Amazing Sales Team, Start Here First |
+| `to-learn-a-new-market-start-by-building-your-product` | FR | 2025-08-26 | To Learn a New Market, Start by Building Your Product — Tactics From a Twitter PM Turned Healthcare Founder |
 | `unconventional-tactics-for-validating-your-startup-idea` | FR | 2025-09-09 | Is Your Startup Idea Any Good? Borrow These Validation Tactics from the Founders of Linear, Mercury and More |
+| `vantas-path-to-product-market-fit` | FR | 2023-08-29 | Vanta’s Path to Product-Market Fit — Solve the Customer’s Problem, Then Write Code |
+| `vercels-path-to-product-market-fit` | FR | 2024-02-08 | Vercel’s Path to Product-Market Fit — From Open-Source Project to Billion-Dollar Business |
+| `webflows-path-to-product-market-fit-lessons-on-creating-a-market-with-rigorous-customer-empathy` | FR | 2023-03-28 | Webflow’s Path to Product-Market Fit — Lessons on Creating a Market with Rigorous Customer Empathy |
 | `what-early-stage-founders-should-know-about-comp-the-rules-to-break-and-a-few-you-should-actually-follow` | FR | 2025-10-22 | What Early Stage Founders Should Know About Comp: The Rules To Break (And A Few You Should Actually Follow) |
 | `what-startups-get-wrong-about-enterprise-lindsey-scrase-coo-checkr` | FR | 2026-07-30 | What startups get wrong about enterprise / Lindsey Scrase (COO, Checkr) |
+| `levels` | FRC | 2024-04-08 | Levels of PMF |
 | `12-things-about-product-market-fit` | A16Z | 2017-02-18 | 12 Things About Product-Market Fit |
 | `16-startup-metrics` | A16Z | 2015-08-21 | 16 Startup Metrics |
 | `ai-retention-benchmarks` | A16Z | 2025-09-10 | Retention Is All You Need |
