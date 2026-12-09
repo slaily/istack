@@ -1,10 +1,19 @@
 # Sources
 
-Load this file to cite a claim or to check its date. Cite as `[slug, AUTHOR YEAR]`. URL: `https://www.nfx.com/post/<slug>`.
+Load this file to cite a claim or to check its date. Cite as `[slug, AUTHOR YEAR]`.
 
-Authors: JC = James Currier. PF = Pete Flint. NFX = other NFX authors or guests (video library, Speed Masterclass readings, early-stage pieces).
+Authors and URLs:
 
-Dates of `2019-07-25` are a site-migration date. The real publish date is earlier.
+| Code | Who | URL |
+|---|---|---|
+| JC | James Currier (NFX) | `https://www.nfx.com/post/<slug>` |
+| PF | Pete Flint (NFX) | `https://www.nfx.com/post/<slug>` |
+| NFX | Other NFX authors or guests (video library, Speed Masterclass readings, early-stage pieces) | `https://www.nfx.com/post/<slug>` |
+| FR | First Round Review | `https://review.firstround.com/<slug>` |
+| A16Z | Andreessen Horowitz | `https://a16z.com/<slug>` |
+| BVP | Bessemer Venture Partners Atlas | `https://www.bvp.com/atlas/<slug>` |
+
+NFX dates of `2019-07-25` are a site-migration date. The real publish date is earlier.
 
 | Slug | Author | Date | Title |
 |---|---|---|---|
@@ -296,3 +305,84 @@ Dates of `2019-07-25` are a site-migration date. The real publish date is earlie
 | `8-top-skills-founders-startup-fundraising` | NFX | 2019-07-25 | How VCs Negotiate: 8 Skills Top Founders Master for Startup Fundraising |
 | `strong-startup-ceo` | NFX | 2019-07-25 | What Makes a Strong Startup CEO |
 | `behind-the-houzz-acquisition-of-ivymark` | NFX | 2019-07-25 | Behind the Houzz Acquisition of IvyMark: 6 Lessons for Founders |
+| `20-lessons-from-20-different-paths-to-product-market-fit-advice-for-founders-from-founders` | FR | 2024-05-07 | 20 Lessons From 20 Different Paths to Product-Market Fit — Advice for Founders, From Founders |
+| `a-ux-research-crash-course-for-founders-customer-discovery-tips-from-zoom-zapier-and-dropbox` | FR | 2021-09-02 | A UX Research Crash Course for Founders — Customer Discovery Tips from Zoom, Zapier & Dropbox |
+| `advice-for-the-pre-product-market-fit-days-this-founders-playbook-for-pivoting-with-purpose` | FR | 2021-09-09 | Advice for the Pre-Product-Market Fit Days — This Founder’s Playbook for Pivoting with Purpose |
+| `building-your-best-sales-deck-starts-here` | FR | 2015-09-29 | Building Your Best Sales Deck Starts Here |
+| `dont-leave-money-on-the-table-with-this-crash-course-in-pricing` | FR | 2015-01-28 | Don't Leave Money on the Table with This Crash Course in Pricing |
+| `five-practices-to-strengthen-your-co-founder-relationship` | FR | 2025-10-14 | Renew Your Co-Founder Vows — and Other Tactics for Strengthening the Most Important Relationship in Your Startup |
+| `gongs-path-to-product-market-fit` | FR | 2024-08-22 | Gong’s Path to Product-Market Fit — Why This $7B Company Still Works With Design Partners |
+| `grit-or-quit-tactical-advice-for-founders-facing-tough-company-building-decisions` | FR | 2022-10-11 | Grit or Quit? Tactical Advice for Founders Facing Tough Company Building Decisions |
+| `guidelines-path-to-product-market-fit` | FR | 2026-03-24 | Guideline's Path to Product-Market Fit — The Early Decisions That Powered Its Acquisition by Gusto |
+| `here-are-the-scripts-for-sales-success-emails-calls-and-demos-that-close-deals` | FR | 2015-12-01 | Here are the Scripts for Sales Success — Emails, Calls and Demos That Close Deals |
+| `how-superhuman-built-an-engine-to-find-product-market-fit` | FR | 2018-11-13 | How Superhuman Built an Engine to Find Product Market Fit |
+| `how-to-fix-the-co-founder-fights-youre-sick-of-having-lessons-from-couples-therapist-esther-perel` | FR | 2019-12-02 | How to Fix the Co-Founder Fights You’re Sick of Having — Lessons from Couples Therapist Esther Perel |
+| `how-to-know-if-your-ideas-the-right-one-a-founders-guide-for-successful-early-stage-customer-discovery` | FR | 2024-03-05 | How to Know if Your Idea’s the Right One — A Founder’s Guide for Successful Early-Stage Customer Discovery |
+| `how-to-measure-product-market-fit` | FR | 2024-09-30 | How to Measure Product-Market Fit |
+| `how-to-test-a-business-idea-essential-tools-for-validating-before-you-launch` | FR | 2024-09-30 | How to Test A Business Idea: Essential Tools for Validating Before You Launch |
+| `kubecosts-path-to-product-market-fit-how-the-co-founders-validated-their-idea-with-100-customer-conversations` | FR | 2023-04-25 | Kubecost’s Path to Product-Market Fit — How the Co-Founders Validated Their Idea with 100 Customer Conversations |
+| `looking-for-love-in-all-the-wrong-places-how-to-find-a-co-founder` | FR | 2015-01-27 | Looking for Love in All The Wrong Places - How to Find a Co-founder |
+| `mine-your-network-for-early-stage-hiring-gold` | FR | 2015-01-29 | The Best Hires Are Right Under Your Nose - Use This System to Never Miss Them Again |
+| `non-obvious-signs-of-early-startup-traction-and-how-to-spot-them` | FR | 2024-09-12 | Non-Obvious Signs of Early Startup Traction — And How to Spot Them |
+| `pricing-lessons-from-working-with-30-seed-and-series-a-b2b-startups` | FR | 2018-04-30 | Pricing Lessons from Working with 30+ Seed and Series A B2B Startups |
+| `servals-path-to-product-market-fit` | FR | 2026-03-10 | Serval's Path to Product-Market Fit — Win Enterprise Buyers by Treating Them Like Consumers |
+| `sierra-design-partnership` | FR | 2025-09-23 | The Hard Way Pays Off: Inside Sierra’s Design Partner Strategy |
+| `small-habits-co-founders-can-hang-on-to-as-they-build-the-plane-while-flying-it` | FR | 2023-01-18 | Small Habits Co-Founders Can Hang On to as They Build the Plane While Flying It |
+| `start-up-on-the-right-foot-build-a-customer-advisory-board` | FR | 2017-05-18 | Start Up on the Right Foot — Build a Customer Advisory Board |
+| `the-anatomy-of-the-perfect-sales-hiring-process` | FR | 2015-03-31 | The Anatomy of the Perfect Sales Hiring Process |
+| `the-founder-dating-playbook-heres-the-process-i-used-to-find-my-co-founder` | FR | 2019-09-30 | The Founder Dating Playbook – Here’s the Process I Used to Find My Co-Founder |
+| `the-minimum-viable-testing-process-for-evaluating-startup-ideas` | FR | 2021-09-14 | The Minimum Viable Testing Process for Evaluating Startup Ideas |
+| `the-most-surefire-way-ive-found-to-win-enterprise-deals` | FR | 2016-09-13 | The Most Surefire Way I’ve Found to Win Enterprise Deals |
+| `the-pivot-to-product-market-fit` | FR | 2025-04-06 | The Pivot to Product-Market Fit: How Plaid, Clay, Lattice & Other Startups Broke Out |
+| `the-right-way-to-grant-equity-to-your-employees` | FR | 2015-02-06 | The Right Way to Grant Equity to Your Employees |
+| `the-three-frameworks-you-need-to-kick-start-sales` | FR | 2016-06-14 | The Three Frameworks You Need to Kick-start Sales |
+| `to-build-an-amazing-sales-team-start-here-first` | FR | 2015-02-27 | To Build An Amazing Sales Team, Start Here First |
+| `unconventional-tactics-for-validating-your-startup-idea` | FR | 2025-09-09 | Is Your Startup Idea Any Good? Borrow These Validation Tactics from the Founders of Linear, Mercury and More |
+| `what-early-stage-founders-should-know-about-comp-the-rules-to-break-and-a-few-you-should-actually-follow` | FR | 2025-10-22 | What Early Stage Founders Should Know About Comp: The Rules To Break (And A Few You Should Actually Follow) |
+| `what-startups-get-wrong-about-enterprise-lindsey-scrase-coo-checkr` | FR | 2026-07-30 | What startups get wrong about enterprise / Lindsey Scrase (COO, Checkr) |
+| `12-things-about-product-market-fit` | A16Z | 2017-02-18 | 12 Things About Product-Market Fit |
+| `16-startup-metrics` | A16Z | 2015-08-21 | 16 Startup Metrics |
+| `ai-retention-benchmarks` | A16Z | 2025-09-10 | Retention Is All You Need |
+| `bottom-up-pricing-packaging-let-the-user-journey-be-your-guide` | A16Z | 2021-03-11 | Bottom Up Pricing & Packaging: Let the User Journey Be Your Guide |
+| `bringing-in-an-external-ceo` | A16Z | 2020-03-06 | Bringing in an External CEO |
+| `customer-success-is-broken-heres-how-to-fix-it` | A16Z | 2023-07-11 | Customer Success Is Broken. Here's How to Fix It. |
+| `go-to-market-boot-camp-for-startups-field-sales` | A16Z | 2017-01-03 | Go-to-Market Boot Camp for Startups: Field Sales |
+| `how-founders-should-think-about-cash-management` | A16Z | 2022-12-16 | How Founders Should Think About Cash Management |
+| `how-to-hire-a-strong-founding-team` | A16Z | 2025-08-28 | How to Hire A Strong Founding Team |
+| `lighthouse-or-landgrab-how-to-pick-your-ai-sales-strategy` | A16Z | 2026-07-27 | Lighthouse or Landgrab? How to Pick Your AI Sales Strategy |
+| `market-annealing-getting-to-10m-arr-in-very-early-markets` | A16Z | 2023-01-11 | Market Annealing: Getting to $10M ARR in Very Early Markets |
+| `peacetime-ceo-wartime-ceo` | A16Z | 2011-04-14 | Peacetime CEO/Wartime CEO |
+| `planning-and-managing-layoffs` | A16Z | 2020-03-31 | Planning and Managing Layoffs |
+| `selling-to-smbs-a-founders-playbook` | A16Z | 2022-12-13 | Selling to SMBs |
+| `the-16-commandments-of-raising-equity-in-a-challenging-market` | A16Z | 2023-05-02 | The 16 Commandments of Raising Equity in a Challenging Market |
+| `the-cinderella-glass-slipper-effect-retention-rules-in-the-ai-era` | A16Z | 2025-12-08 | The Cinderella “Glass Slipper” Effect: Retention Rules in the AI Era |
+| `the-first-principles-of-executive-hiring` | A16Z | 2023-06-14 | The First Principles of Executive Hiring |
+| `the-first-step-to-replanning-in-a-downturn` | A16Z | 2023-02-28 | The First Step to Replanning in a Downturn |
+| `the-hard-things-about-scaling-executive-hiring` | A16Z | 2023-06-14 | The Hard Things About Scaling: Executive Hiring |
+| `the-hiring-process` | A16Z | 2023-06-14 | The Hiring Process |
+| `the-price-isnt-right-3-pricing-and-packaging-pitfalls-to-avoid` | A16Z | 2023-02-01 | The Price Isn’t Right: 3 Pricing and Packaging Pitfalls to Avoid |
+| `upside-down-hiring` | A16Z | 2026-12-02 | Upside Down Hiring |
+| `usage-based-pricing-rule-of-thumb` | A16Z | 2023-11-01 | Usage-Based Pricing Is Popular, But Is It Right For You? Our Rule of Thumb |
+| `whats-the-most-difficult-ceo-skill-managing-your-own-psychology` | A16Z | 2011-03-31 | What’s The Most Difficult CEO Skill? Managing Your Own Psychology |
+| `why-do-investors-care-so-much-about-ltvcac` | A16Z | 2023-08-22 | Why Do Investors Care So Much About LTV:CAC? |
+| `10-product-led-growth-principles` | BVP | 2022-03-08 | 10 product-led growth principles |
+| `a-b2b-founders-guide-to-generating-demand-from-scratch` | BVP | 2025-10-13 | A B2B founder’s guide to generating demand from scratch |
+| `a-brainstorming-framework-for-aspiring-founders` | BVP | 2022-09-19 | A brainstorming framework for aspiring founders |
+| `a-ceo-s-tactical-guide-to-driving-profitable-growth` | BVP | 2023-03-30 | A CEO’s tactical guide to driving profitable growth |
+| `cfo-playbook-mastering-metrics-and-managing-boards-for-saas-finance-success` | BVP | 2024-10-09 | CFO Playbook: Mastering metrics and managing boards for SaaS finance success |
+| `cloud-computing-metrics` | BVP | 2012-10-02 | The five accounting metrics for cloud companies |
+| `design-partners-the-pre-launch-edge-most-ai-founders-ignore` | BVP | 2026-05-06 | Design partners: The pre-launch edge most AI founders ignore |
+| `driving-seven-figure-enterprise-deals-how-recall-ais-amanda-zhu-went-from-founder-led-sales-to-building-out-gtm` | BVP | 2026-04-03 | Driving seven-figure deals: How Recall.ai’s Amanda Zhu went from founder-led sales to building out GTM |
+| `forecasting-101` | BVP | 2023-05-26 | Forecasting 101 |
+| `gnome-or-godzilla-b2b-saas-archetypes-to-help-you-pick-the-right-price-model` | BVP | 2021-05-10 | Gnome or Godzilla? B2B SaaS archetypes to help you pick the right price model |
+| `how-cfos-build-a-just-right-budget` | BVP | 2023-01-20 | How CFOs build a Goldilocks "just-right" budget |
+| `how-to-segment-your-customer-base-for-more-precise-pricing-and-packaging` | BVP | 2021-05-10 | How to segment your customer base for more precise pricing and packaging |
+| `introducing-enterprise-sales-to-a-product-led-growth-organization` | BVP | 2022-02-14 | Introducing enterprise sales to a product-led growth organization |
+| `linear-volumetric-or-bundling-which-type-of-usage-based-pricing-is-right-for-you` | BVP | 2023-01-18 | Linear, volumetric, or bundling: Which type of usage-based pricing is right for you? |
+| `mastering-product-market-fit-a-detailed-playbook-for-ai-founders` | BVP | 2025-07-29 | Mastering product-market fit: A detailed playbook for AI founders |
+| `scaling-from-1-to-10-million-arr` | BVP | 2022-04-14 | Scaling from $1 to $10 million ARR |
+| `ten-lessons-from-a-decade-of-vertical-software-investing` | BVP | 2022-07-18 | Ten lessons from a decade of vertical software investing |
+| `the-ai-pricing-and-monetization-playbook` | BVP | 2026-02-10 | The AI pricing and monetization playbook |
+| `the-founders-playbook-for-scaling-to-1-million-arr` | BVP | 2025-02-11 | The founder’s playbook for scaling to $1 million ARR |
+| `the-four-ironclad-laws-of-b2b-saas-pricing-that-can-boost-your-revenue-up-to-32` | BVP | 2021-05-10 | The four ironclad laws of B2B SaaS pricing that can boost your revenue up to 32% |
+| `understanding-churn-and-building-an-action-plan-to-fix-the-proverbial-leaky-bucket` | BVP | 2023-08-29 | Understanding churn and building an action plan to fix the proverbial “leaky bucket” |

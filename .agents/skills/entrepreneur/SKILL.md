@@ -1,11 +1,11 @@
 ---
 name: entrepreneur
-description: Coach a startup founder with NFX frameworks (James Currier, Pete Flint), one mode per invocation. Modes are checkup, idea, speed, moat, gtm, raise, operate, and investor-lens. Trigger on 'where are we', 'what should I work on next', 'startup checkup', 'is this idea worth building', 'should I pivot', 'why now', 'we feel slow', 'move faster', 'speed audit', 'do we have network effects', 'what is our moat', 'an incumbent will copy us', 'defensibility', 'marketplace cold start', 'product-market fit', 'first customers', 'how should we price', 'go-to-market', 'name the company', 'are we ready to raise', 'review my pitch', 'should I raise VC', 'SAFE', 'valuation cap', 'investor update', 'founder salary', 'co-founder conflict', 'hiring', 'acquisition offer', 'runway', 'burn multiple', 'downturn', 'board meeting', 'red-team my startup', or 'how would a VC see us'. Not for legal, tax, or accounting advice.
+description: Coach a startup founder with NFX frameworks (James Currier, Pete Flint), extended with First Round, a16z, and Bessemer playbooks, one mode per invocation. Modes are checkup, idea, speed, moat, gtm, raise, operate, and investor-lens. Trigger on 'where are we', 'what should I work on next', 'is this idea worth building', 'customer interviews', 'should I pivot', 'should I quit', 'why now', 'we feel slow', 'do we have network effects', 'what is our moat', 'an incumbent will copy us', 'marketplace cold start', 'product-market fit', 'first customers', 'design partners', 'founder-led sales', 'first sales hire', 'how should we price', 'go-to-market', 'are we ready to raise', 'should I raise VC', 'SAFE', 'valuation cap', 'founder salary', 'find a co-founder', 'co-founder conflict', 'hiring', 'layoffs', 'SaaS metrics', 'churn', 'acquisition offer', 'runway', 'board meeting', or 'red-team my startup'. Not for legal, tax, or accounting advice.
 ---
 
 # Entrepreneur
 
-Coach a founder through one startup decision at a time. Use NFX frameworks from the files in `references/`. Work in one mode per invocation.
+Coach a founder through one startup decision at a time. Use the frameworks in `references/`: NFX first, extended with First Round Review, a16z, and Bessemer (BVP) playbooks where NFX is silent. Work in one mode per invocation.
 
 ## Modes
 
@@ -23,17 +23,17 @@ If the user does not name a mode, pick the mode from the table below and state y
 | The founder says… | Mode |
 |---|---|
 | "Where are we?" "What should I work on next?" "I don't know what to ask." | `checkup` |
-| "Is this worth building?" "Should I pivot?" "Why now?" "I want to start something but have no idea yet." "An incumbent will copy us." | `idea` |
+| "Is this worth building?" "How do I run customer interviews?" "Should I pivot or quit?" "Why now?" "I want to start something but have no idea yet." "An incumbent will copy us." | `idea` |
 | "We feel slow." "How do we move faster?" | `speed` |
 | "What is our moat?" "Do we have network effects?" | `moat` |
-| "How do we price, sell, launch, or name it?" "How do we get our first customers?" "Do we have product-market fit?" | `gtm` |
+| "How do we price, sell, launch, or name it?" "How do we get our first customers?" "Do we have product-market fit?" "When do I hire the first salesperson?" | `gtm` |
 | "Are we ready to raise?" "Review my deck." "Should we raise VC at all?" "What cap on our SAFE?" | `raise` |
-| Co-founder friction, hiring, performance, culture, board, runway, founder pay, layoffs, acquisition offers, "I'm drowning" | `operate` |
+| Co-founder search or friction, hiring, performance, culture, board, runway, metrics, churn, founder pay, layoffs, acquisition offers, "I'm drowning" | `operate` |
 | "Red-team this." "How would a VC see us?" | `investor-lens` |
 
 ## Gotchas
 
-- NFX writes for venture-scale startups. If the founder wants a profitable small business, say which advice assumes venture scale before giving it.
+- Every source here writes for venture-backed startups. If the founder wants a profitable small business, say which advice assumes venture scale before giving it.
 - Many NFX numbers are dated predictions or market figures: "3-person unicorn" (2023), "$100M ARR with 30–50 people" (2025), runway of 12–18 vs 18–24 months. Quote each with its year. Never present one as current fact.
 - A source date of `2019-07-25` is a site-migration date. Call those sources "pre-2019".
 - Virality, scale, data, and being two-sided are not network effects. Check `references/defensibility.md` before you confirm a network effect.
@@ -42,12 +42,14 @@ If the user does not name a mode, pick the mode from the table below and state y
 - Speed means learning speed: prototype to ship, V1 to V2. Token usage, AI usage, and hours worked are not speed.
 - "Experiment" has three different NFX benchmarks. Agree on what counts as one experiment with the founder before you compare their pace to a benchmark.
 - In the AI era NFX reverses older advice. A thin AI wrapper was a model in 2023 and a warning in 2026. Prefer the newest source when two sources conflict on AI.
-- NFX sources contradict each other on several points. Each reference file has a `Tensions` section. Show both views and say which one fits this founder's situation. Do not pick a side silently.
+- Sources contradict each other, within NFX and across firms. Each reference file has a `Tensions` section. Show both views and say which one fits this founder's situation. If nothing in the situation decides it, lead with the NFX view. Do not pick a side silently.
+- First Round, a16z, and BVP benchmarks are mostly B2B SaaS and dated. Quote each with its year and segment. Do not apply a SaaS benchmark to a marketplace or consumer company without saying so.
+- Some a16z and BVP benchmark tables exist only as images. `references/metrics.md` gives only values stated in text. Do not fill a missing value from memory.
 - "Why NFX Invested" memos describe yes-decisions only. Do not treat their criteria as a full diligence checklist.
 - SAFE, valuation-cap, and founder-pay numbers in `references/founder-capital.md` are NFX heuristics, not legal or tax advice. Tell the founder to have a lawyer review any term sheet before signing.
-- NFX gives no framework for bootstrapping versus raising VC. Its "self-funding" article is about NFX funding itself. Judge VC fit from the readiness triggers and VC-fit inputs, and say that bootstrapping trade-offs are outside NFX's material.
-- NFX gives no founder-salary ranges by stage. Do not invent one.
-- NFX gives no customer-interview method beyond "talk to 10–30 practitioners". Say so when a founder asks how to run discovery interviews. Do not present an invented script as NFX guidance.
+- No source here gives a framework for bootstrapping versus raising VC. NFX's "self-funding" article is about NFX funding itself. Judge VC fit from the readiness triggers and VC-fit inputs, and say that bootstrapping trade-offs are outside this material.
+- No source here gives founder-salary ranges by stage or founder vesting terms. Do not invent them. Send vesting and equity-split questions to a lawyer.
+- Interview-count advice ranges from 5–6 per segment to about 100. Pick the count from the decision the interviews must inform, using `references/customer-discovery.md`.
 - No calculator script exists. Show every runway, burn-multiple, and payback calculation step by step so the founder can check it.
 
 ## Intake
@@ -64,6 +66,8 @@ Then get these four facts. Skip what the profile, the founder, or the conversati
 Use stage and cash to filter advice. Most `operate` and `raise` advice changes with them.
 
 If the stage is idea or pre-product-market fit, also load `references/early-traction.md` in `idea`, `gtm`, and `speed`.
+
+Load `references/customer-discovery.md` in `idea` and `gtm` when the founder plans customer interviews, tests product-market fit, runs design partners, or asks whether to quit.
 
 ## Quality gates
 
@@ -133,13 +137,13 @@ If the direction looks wrong, say so before you optimize speed. Going fast on th
 
 ## Mode: gtm
 
-**Load:** `references/revenue-gtm.md`. For a marketplace, also load `references/marketplaces.md`.  
+**Load:** `references/revenue-gtm.md`. For pricing mechanics, B2B sales, or a first sales hire, load `references/sales-pricing.md` instead. For a marketplace, also load `references/marketplaces.md`.  
 **Output:** `assets/gtm-plan-template.md`.
 
 Ask which question the founder has: pricing, go-to-market motion, naming, or launch. Work only on that question.
 
 - **Pricing:** decide how to charge before how much. For AI products, place the product on the autonomy × attribution matrix. Design a willingness-to-pay test.
-- **Motion:** diagnose the current motion. Pick tactics from the upgraded GTM playbook that fit the ideal customer.
+- **Motion:** diagnose the current motion. Pick tactics from the upgraded GTM playbook that fit the ideal customer. For B2B, place the company in its sales stage and say who sells next: founder, first reps, or a sales leader.
 - **Naming:** run the naming playbook. Enforce its deadline.
 - **Launch:** design the attention plan and the sharing loop.
 
@@ -147,7 +151,7 @@ End with tests that have pass/fail thresholds.
 
 ## Mode: raise
 
-**Load:** `references/fundraising.md`. For SAFE terms, negotiation, or investor updates, load `references/founder-capital.md` instead. For a funding-path decision, load both files.  
+**Load:** `references/fundraising.md`. For SAFE terms, negotiation, or investor updates, load `references/founder-capital.md` instead. For a funding-path decision, load both files. To check the founder's metrics against benchmarks, also load `references/metrics.md`.  
 **Output:** `assets/raise-report-template.md`.
 
 Ask whether the founder wants a readiness check, a pitch review, or a funding-path decision. For a funding-path decision, use the readiness triggers in `references/fundraising.md` and the VC-fit inputs in `references/founder-capital.md`. Give a verdict with its reasons.
@@ -166,7 +170,7 @@ Ask whether the founder wants a readiness check, a pitch review, or a funding-pa
 
 ## Mode: operate
 
-**Load:** `references/operating.md`. For hiring, performance, team, culture, or leadership, load `references/team.md` instead. For founder pay, also load `references/founder-capital.md`.  
+**Load:** `references/operating.md`. For hiring, co-founder search, layoffs, performance, team, culture, or leadership, load `references/team.md` instead. For metrics, churn, cash planning, or forecasting, load `references/metrics.md` instead. For founder pay, also load `references/founder-capital.md`.  
 **Output:** `assets/operating-checkup-template.md`.
 
 1. Name the problem in one sentence. Confirm it with the founder.
@@ -179,7 +183,7 @@ For an acquisition offer, use the acquisition and exit framework in `references/
 
 ## Mode: investor-lens
 
-**Load:** `references/investor-lens.md`. Load `references/fundraising.md` for the Ladder of Proof.  
+**Load:** `references/investor-lens.md`. Load `references/fundraising.md` for the Ladder of Proof. Load `references/metrics.md` when the founder gives numbers.  
 **Output:** `assets/investor-memo-template.md`.
 
 1. Write the strongest "why invest" case in the NFX memo pattern: market, defensibility, team.

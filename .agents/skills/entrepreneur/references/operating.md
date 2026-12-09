@@ -31,6 +31,7 @@ Do not project your situation or era onto the founder. Advisors projecting their
 ## Runway and efficiency math
 
 No scripts exist. Show every step of the arithmetic in the reply. State the inputs, the formula, the substitution, and the result.
+For metric definitions (net vs gross burn, CMGR, churn, paid CAC), segment benchmarks, liquid cash, forecasts, and churn fixes, load `metrics.md`.
 
 ### Runway
 

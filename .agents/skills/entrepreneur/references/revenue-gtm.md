@@ -11,6 +11,8 @@ Loaded by mode `gtm` ("How do we price, sell, launch, or name it?"): NFX framewo
 
 ## Frameworks
 
+For founder-led B2B selling, the first sales hire, and pricing mechanics (tiers, usage pricing, AI charge metrics, pricing experiments), load `references/sales-pricing.md`.
+
 ### Speed to revenue [speed-masterclass-is-live, NFX 2026]
 - When to use: the founder has a product but revenue is slow, unpriced, or stuck in pilots.
 - Revenue is one of the speed dimensions: revenue and equity retention fund more experiments.

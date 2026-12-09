@@ -35,7 +35,7 @@ Related files: idea quality, timing, wedges, white-hot center and the AI-wrapper
   2. What type of people would most benefit from the product?
   3. What is the main benefit you receive?
   4. How can we improve the product for you?
-- Track the "very disappointed" share over time on a graph. Build for the people who answer "very disappointed". The source gives no threshold beyond "most responses".
+- Track the "very disappointed" share over time on a graph. Build for the people who answer "very disappointed". For the 40% threshold, survey rules and interview method, see `customer-discovery.md`.
 - Take-away test: "If this was taken from me, would my life be worse?" No means no real PMF [10-places-to-find-product-market-fit, NFX 2021].
 - Strongest PMF: users refuse to give it up. Companies tried to ban early Slack for security reasons; employees forced them to accommodate it.
 - Acquisition is not PMF. Real PMF shows in both acquisition and retention. Cheap sign-ups with poor engagement mean no PMF.

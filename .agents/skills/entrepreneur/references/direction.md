@@ -319,6 +319,7 @@ Mode `idea` loads this file to judge whether an idea is worth building, whether 
 - Build a challenge network, not only a support network. Treat VCs as coaches.
 - Goldilocks swings [the-goldilocks-zone, JC 2021]: the right answer is rarely in the middle. Try one extreme, then the other; don't micro-adjust.
 - Pair with fast-water signs, network gravity (team size), the white-hot-center search, and runway as pivots left.
+- For kill criteria (states and dates), base rates, expected-value quitting and the four Ps pivot levers, see `customer-discovery.md`.
 - How to apply: Run the fired-CEO prompt and the 10–12 worlds. Classify the pivot on the Bezos 2x2. Recommend pivot or stay with evidence.
 
 ### Where to build: network of location [where-to-build-your-next-startup, JC 2020; where-you-build, NFX 2025]

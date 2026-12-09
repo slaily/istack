@@ -1,6 +1,6 @@
 # Team, Hiring, and Leadership
 
-Loaded by mode `operate` for hiring, interviews, performance, team building, culture, leadership, and onboarding AI agents into the team. Load `operating.md` for cash, downturn, co-founders, board, and founder time.
+Loaded by mode `operate` for co-founder search and co-founder health, hiring, executive hiring, employee equity and comp, layoff execution, interviews, performance, culture, leadership, CEO psychology, and onboarding AI agents into the team. Load `operating.md` for cash, downturn strategy, the co-founder pyramid, board, and founder time.
 
 ## Contents
 
@@ -11,6 +11,56 @@ Loaded by mode `operate` for hiring, interviews, performance, team building, cul
 - [Tensions](#tensions)
 
 ## Frameworks
+
+### Co-founder search: gap analysis and dating first [looking-for-love-in-all-the-wrong-places-how-to-find-a-co-founder, FR 2015, guest: Steve Blank]
+- When to use: the founder looks for a co-founder, or asks whether a candidate is a co-founder or an early employee.
+- Gap analysis: on the Business Model Canvas, fill Key Activities, then Key Resources. The gap between what you need and what you bring is the co-founder profile (mobile app: hacker, designer, hustler). Never outsource an activity integral to the company's DNA; contractors can cover the rest. An all non-technical tech team is "like opening a restaurant without a chef".
+- Plan to the first milestone only (revenue goal, user count, regulatory approval). A world-class VP of sales is rarely a first-six-months need. Two filters: (1) "Do I have a company without this person?" (2) "Can this person keep giving?" Re-run the Canvas with a lost segment or a new channel. Check that the candidate still fits.
+- Date first: a hack weekend or another intense, decision-heavy period, then a provisional working period of at least 30 days on agreed terms (for example, both keep the code). Probe how they fight and resolve conflict, how hard they work, insightful or dogmatic.
+- Co-founders need not be friends, and probably should not be. Sweet spot: 2-4 founders. Blank estimates a third to a half of startups melt down over team dynamics before funding.
+- Founder traits: intense focus in chaos, decisions on little data, relentlessness, agility, curiosity. Big-company candidates face culture shock: startups search for a business model; corporations execute one. Pitch to the candidate's motive: Blank lost an engineer with a money-and-scale pitch; his co-founder won him the next day with the unsolved technical problem.
+- How to apply: Have the founder fill Key Activities and Key Resources and name the gap. Ask both filters about each candidate. Set trial dates.
+
+### Founder dating playbook: 5 steps [the-founder-dating-playbook-heres-the-process-i-used-to-find-my-co-founder, FR 2019, guest: Gloria Lin]
+- When to use: the founder searches for a co-founder with or without an idea, or plans to team up with someone they already know.
+- Take 3-6 months, as for an executive hire. Personal runway is the stopping point. Lin dated six candidates over a year and worked four months with her co-founder before committing.
+1. Find candidates: tell your network, ask for intros, join founder communities and events. With close friends, go in eyes open: Wasserman found social ties stable for six months, riskier later.
+2. Surface a quick no in coffee chats. Look for misalignment on areas of interest, broad roles, and bootstrap vs raise.
+3. Prototype an idea together, timeboxed to about two weeks. Consumer: ship the cheapest MVP in a week or two. Enterprise: interview customers. Most breakups happen here; set a clear go/no-go date.
+4. Answer the 50-question questionnaire separately (2-3 hours), then discuss in person over 3-5 sessions, a section or two each (6-10+ hours). Sections: how you operate, roles, corporate structure and funding, personal motivation, team culture, co-founder relationship.
+5. Commit or part ways.
+- Areas-of-responsibility exercise: each founder rates skill 1-10 per area (as IC and as leader) and passion from none to high. Cluster areas by rank. Break ties by passion. Confirm the CEO, CTO, and COO areas.
+- Non-negotiables: three at most. Sort traits into table stakes, must-haves, and flex areas. Must-have test: "When I'm not in the room am I going to agree with their judgment calls?"
+- Sample questions: worst interpersonal conflict and how you handled it; hours per week, ideal vs hell; how your role changes after PMF and at scale; how much to raise; founder equity and employee-pool philosophy; what if we find PMF but nobody is excited; how to handle a startup divorce or an N+1 co-founder. Share values; differ in strengths.
+- How to apply: Ask which step the founder is on. Have each founder list three non-negotiables. Run the areas-of-responsibility exercise.
+
+### Co-founder health: diamond, 3 Rs, and 5 practices [five-practices-to-strengthen-your-co-founder-relationship, FR 2025, guest: Rachel Lockett] [small-habits-co-founders-can-hang-on-to-as-they-build-the-plane-while-flying-it, FR 2023, guest: Manu Sharma and Brian Rieger]
+- When to use: co-founders drift after the honeymoon, or a role, pay, or equity question strains the pair. For the 13-item score, use the Pyramid of co-founder success in `operating.md`.
+- Diamond: vision and strategy (top), each founder's growth (middle), the relationship (bottom). Neglect one and the diamond cracks. Revisit vision yearly and top goals quarterly. Breakdown sign: the pair cannot give or receive hard feedback. No arguments means unsaid resentment.
+- 3 Rs of friction (from *The Power of 2*):
+  1. Role: a founder hides that the role no longer fits. Test: does the work energize you more than 50% of the time?
+  2. Rules: comp, equity split, and commitment expectations. Write them down. Recalibrate as the company changes.
+  3. Relationship: a negative loop such as criticize-defend. Name the loop as the enemy, not each other.
+- 5 practices:
+  1. Write co-founder vows: best case for the company; how you treat each other; how you decide; how you handle feedback and conflict; how you check in. Review quarterly.
+  2. Get outside support early: coach, board member, peer founders, therapy. Do not wait for a crisis.
+  3. Use Nonviolent Communication: Observation, Feeling, Need, Request.
+  4. Hold co-founder dates: weekly 1:1 of about 45 minutes; quarterly in person, 2+ hours outside work; yearly 3-4-hour strategy session.
+  5. Normalize role evolution: are we each in the best seat now; what are we growing toward; what support do we need?
+- Labelbox habits (Sharma, Rieger): state decision rights and why each founder owns each area. Do not split equity on the first months of work; leave room to revisit. Share one executive coach and meet jointly once a month. Debate in private; show the exec team one message; one accountable person per outcome (RACI).
+- Friday ritual: several hours together, structured questions first (observations, top priorities, biggest challenge; opportunities, market shifts, partner and customer input), then open talk. Shared core values let each founder decide alone.
+- How to apply: Score the three diamond facets red, amber, or green. Ask for the dates of the last 1:1 and the last in-person meetup. Ask each founder the 50% energy test.
+
+### Co-founder fights: find the hidden issue [how-to-fix-the-co-founder-fights-youre-sick-of-having-lessons-from-couples-therapist-esther-perel, FR 2019, guest: Esther Perel]
+- When to use: the same fight recurs, or one founder seems to overreact.
+- Listen to how they fight, not what they fight about. Each founder brings a "relationship resume" from past work and family. 3 signs of a hidden issue: the same old fight; a reaction bigger than the event; topics both avoid.
+- 3 hidden-issue categories (from Howard Markman), each with its defuse move:
+  1. Power and control: who decides, whose priorities win, who needs whom. Its language is blame and defense. Defuse: name the dynamic from your own experience ("I feel sidelined"). Drop "I feel that you...".
+  2. Care and closeness: "Do you have my back?" Exclusion, fear of being edged out. Ask: what hurts more, that they did it or that they did it without you? Defuse: acknowledge, validate, empathize; own it ("I know I do this").
+  3. Respect and recognition: credit taking, one founder in all the press, only criticism. Defuse: the credit taker resets and says "we".
+- 6 fight rules: (1) list what your co-founder does well, daily, for a week; (2) one issue per fight, no kitchen sink; (3) give them the circumstantial excuses you give yourself; (4) know your styles: fight, flight, freeze, pursuer, distancer; (5) drop "you always" and "you never"; (6) people listen about 10 seconds before they rebut: keep it short, pause, ask them to reflect it back.
+- Before asking for change: thank them for what they take off your plate. Find where your behavior feeds theirs.
+- How to apply: Ask for the last fight. Classify it into one category. Pick one fight rule for the next disagreement.
 
 ### World-class team: 4 signs [4-signs-world-class-team, PF 2020]
 - When to use: org planning, senior hiring, or onboarding a new executive.
@@ -35,6 +85,19 @@ Loaded by mode `operate` for hiring, interviews, performance, team building, cul
 - Endorse the new leader visibly. At day 60 the hire (not the CEO) writes a 60-Day Report: a candid view of team, company, opportunity, and what to fix.
 - For the speed-vs-quality balance in each hire, use the 7 rules below.
 - How to apply: Have the founder draw the 18-month chart. Label each leader V1 or V2. Draft the 4-part doc for the next senior hire.
+
+### Executive hiring: first principles [the-first-principles-of-executive-hiring, A16Z 2023] [the-hiring-process, A16Z 2023] [the-hard-things-about-scaling-executive-hiring, A16Z 2023, guest: Ali Ghodsi] [upside-down-hiring, A16Z 2026] [bringing-in-an-external-ceo, A16Z 2020]
+- When to use: after PMF, the founder hires a VP or C-level leader, replaces one, or weighs an external CEO.
+- Searches average 130 days. Run at most 2 executive searches at a time. The CEO leads each search: nobody knows or sells the company better. Hire for the next 12-18 months ("horses for courses"), not for a revenue or round milestone. Report exec-team health to the board at least yearly.
+- Before searching, talk to people who held the role at admired companies. Then write a MOC (mission, outcomes, competencies): an internal doc tying 12-18-month outcomes to numbers and projects.
+- Process: 3-4 interviewers, each assigned one thing to assess; the CEO meets each candidate 2-3 times first; discuss comp from the first screen; the board meets 2-3 finalists. Run a working session with finalists: outcomes = resources + time. Assess 5 competencies: beacon for talent; critical thinking; motivation; EQ and self-awareness; influence.
+- References run through the whole process: 6-9 (2 managers, 2 reports, 2 peers, plus external), 20-30 minutes each, plus trusted backchannels. Answer one bad reference with more calls, not a verdict.
+- Hire someone who did the job at your scale and "had the ball". Ask whether they can write the playbook, not only run it; ask the 5 whys. Sales and marketing need knowledge of other companies; do not hand them to an inexperienced insider.
+- Onboard: daily contact for about 30 days to give context; one first win in 2-4 weeks; wins in the first 100 days predict success. Add only one new thing to their plate.
+- Outgrown leader: you ask others whether they are right; you give more ideas than you get; the team stopped following. Keeping a leader past their level is among the worst things you can do. Move a Super IC back to IC work only if you are not lying to yourself. Letting go: open with "It's not working, how is it going?", not a list of faults. Own your part. Be generous with package and references. A mis-hire costs 1.5-2 years.
+- Person-first alternative [upside-down-hiring, A16Z 2026]: for value-creation roles at a company that attracts elite talent, start from a person, not a spec. Ask "who is the best person you've ever worked with in X?", track them, and make a role when they become available. Speed is why it works. Most companies cannot attract this talent.
+- External CEO [bringing-in-an-external-ceo, A16Z 2020]: a product founder committed long term should hold the title, especially pre-PMF. At the product-to-sales shift, ask: which title attracts the best talent; which title lets them lead; can the founder still drive strategy? A part-time interim CEO lacks accountability; the founder should take the interim role.
+- How to apply: Ask for the MOC and the 12-18-month priorities. Count open executive searches. Name the new hire's first win.
 
 ### The infinite conflict of hiring: 7 rules [the-infinite-conflict-of-hiring, NFX 2021]
 - When to use: the founder asks "how fast should we hire?", a role has been open for months, or a recent hire is not working.
@@ -66,6 +129,33 @@ Loaded by mode `operate` for hiring, interviews, performance, team building, cul
 7. Hiring globally: plan hubs, payroll and tax complexity, and local unknowns (language, holidays).
 - Constant: hire for attitude or DNA, then train for skill. The founder defines the DNA.
 - How to apply: Ask for the written remote policy and whether it applies to everyone. Ask whether hiring runs in batches or continuously.
+
+### Early hiring pipeline [how-to-hire-a-strong-founding-team, A16Z 2025] [mine-your-network-for-early-stage-hiring-gold, FR 2015, guest: Peter Kazanjy]
+- When to use: the first 10-20 hires, or a thin pipeline. Extends rule 4 (mine your network) of the 7 rules above.
+- Ask two questions: who did you need yesterday, and who will you wish you had a year from now? Work back from 12-24-month milestones. Start relationships now for niche roles.
+- Sourcing channels: first-degree network; warm second-degree intros with forwardable blurbs; an internal recruiter (often worth it at 5+ hires a year); external recruiters for niche roles; creative channels (X, alumni of strong-but-struggling companies, niche communities, university clubs, GitHub contributors, conference speakers, podcast guests).
+- Network-mining session, about 30 minutes per employee: walk their first-degree LinkedIn and Facebook lists name by name. Ask only "Would you be proud to have this person as a co-worker?" Ignore whether they are looking. Expect 5-10% flagged. Outreach sequence: (1) first email naming the referrer, with job links; (2) follow-up; (3) if interested, written screening questions; (4) if not, ask them to forward the role. Warn staff before you send. Repeat quarterly or twice a year.
+- Run a fast and hard process. Front-load the challenge: by the onsite, be 80% sure you will offer. Late rejections mean soft early screens. Many losses are about timing, not pay. Check references after the onsite, to close and onboard: toughest situation; response to feedback; best environment; what a future manager should know; would you hire them again? Look for patterns. Learn each candidate's main motivator: mission, technology, career growth, team, or compensation.
+- Set role scope and growth path up front; senior leaders may later come in above early hires. One month in, ask each hire: "Is this job what you expected?" For a role you do not understand, ask experts: best people they know; what makes someone exceptional early; how to evaluate it; must-have now vs later; common early mistakes; green and red flags. Founding engineers join because they believe in the founder, feel valued, and see the long game.
+- How to apply: Ask for the 12-month hiring list and the names tracked for each role. Schedule one mining session per employee.
+
+### Employee equity and early comp [the-right-way-to-grant-equity-to-your-employees, FR 2015, guest: Andy Rachleff] [what-early-stage-founders-should-know-about-comp-the-rules-to-break-and-a-few-you-should-actually-follow, FR 2025]
+- When to use: building offers, an option-pool plan, refresh grants, or a comp philosophy.
+- Wealthfront Equity Plan (Rachleff): create a pool each year for 4 grant types:
+  1. New hire: market level.
+  2. Promotion: top up to today's new-hire grant for the new role.
+  3. Outstanding performance: once a year, top 10-20% of non-executives, 50% of today's new-hire grant.
+  4. Evergreen: every employee, from the 2.5-year anniversary, 25% of today's new-hire grant each year. This avoids the vesting cliff that makes people look around.
+- Cost: about 3.5-5% annual dilution with no executive hires, 0.5-1% more than less generous plans. Grant options for accomplishment, not for finished milestones or in place of cash bonuses.
+- Comp rules from the 2025 panel (named per line):
+  - Keep the first ten hires at or under 10% of the total equity pool; even 1% each is aggressive (Kaitlyn Knopp).
+  - Do not pay top of market because you raised big. Leave room to reward results; let equity grow total comp (Qasar Younis).
+  - Raise pay off-cycle for top performers; do not wait for review season (Varun Anand). Do not copy big-tech formulas (Knopp).
+  - Write a comp philosophy by 10-15 people: values in comp; equity vs cash; transparency; target percentile; top-performer rewards; fair, simple, defensible; scalable (Knopp).
+  - Define 3-4 levels: L1 0-3 years; L2 4-7 years; L3 8-12 years; L4 10-15+ years (principal or early functional leader). Benchmark against market data and pick a percentile, for example the 50th. Try contract-to-hire; senior people accept 10-hour-a-week contracts (Knopp).
+  - Explain comp openly (all-hands, a comp channel, new-hire sessions), or you will discuss comp all the time (Colleen McCreary). Pay feelings are relative (Molly Graham).
+  - Tune by function. Sales (Jason Lemkin's plan, via Graham): a base that pays for itself; about 20-22% commission instead of the standard 10-11% once about 80%+ of reps hit target; higher commission on cash-upfront deals; pay on cash received. CS: base plus bonus on renewal, expansion, or adoption KPIs (Stephanie Berner). PMs: outcome-tied incentives, mostly equity (Tyler Hogge).
+- How to apply: Ask for the written comp philosophy and level grid. Ask when the first employees reach 2.5 years and what grant they get then.
 
 ### Interview questions by trait [34-questions-remote-work-recruiting, JC 2020] [interview-questions-playbook, NFX 2026]
 - When to use: building an interview loop. Each group lists every question in compressed form.
@@ -178,7 +268,31 @@ Loaded by mode `operate` for hiring, interviews, performance, team building, cul
 7. Find the Goldilocks Zone: the context-specific answer, not the middle. Balance 4 pairs: short term vs long term; "take the time you need" vs "back to business"; worst case vs best case; realism vs optimism.
 8. Practice optimism in good times so you can reach it under stress.
 9. The company is a community. Take responsibility for families and society, at all times.
+- Peacetime vs wartime CEO [peacetime-ceo-wartime-ceo, A16Z 2011]: peacetime is a large lead in a growing market; wartime is an imminent existential threat (competition, macro, market, supply chain). Wartime inverts peacetime management: violate protocol to win, care about any detail that threatens the mission, skip consensus, tolerate no deviation from plan, build an HR team that can run layoffs. One CEO can learn both styles, but it is hard. Horowitz's command style differs from NFX's people-first principle 1; see Tensions.
 - How to apply: Ask for the communication cadence since the crisis began. Ask which priorities were dropped. Check that a continuity plan names each disruption vector.
+
+### Layoffs: execution playbook [planning-and-managing-layoffs, A16Z 2020]
+- When to use: the cut is decided and the founder plans the mechanics and the words. For whether and how deep to cut, use "Layoffs: once, deep, early" in `operating.md`. Decide by role, not by person. Involve employment counsel and HR. Get board approval with counsel present.
+- Plan:
+  - Consider a furlough of 3 to 12 months first: salary (and maybe vesting) stops, benefits continue. If you cut in the last third of the month and health cover ends at month end, set the last day to the 1st of next month. Pay cash, not paternalistic benefit extensions.
+  - Set severance by tenure, not seniority. Common model: 2-4 weeks per year of service, capped at 4 or 8 weeks. Under 2 or over 8 weeks is outside the norm.
+  - Cut once, and deep enough to get through the crisis. Make notification day the last working day for most roles; allow exceptions for handover roles. Let leavers keep using the laptop for the job search if the risk is acceptable.
+  - Have counsel check visas, adverse impact on protected groups, Cal and Federal WARN, and releases for severance. Bring in the comms lead near the end.
+- Deliver:
+  - The CEO owns the message. Notify each person privately and fast; train any leader who helps. Put two company people on each call, ideally one from HR. Avoid telltale invites; use a new meeting link per call.
+  - Script and rehearse. Say it twice ("we are eliminating your role", "you are being laid off"), then wait.
+  - Logistics questions: send the exit-package document. Other questions: listen, repeat the talking points, give no false hope, name no one else affected. Offer to be a reference. Send Employee Assistance Program resources.
+  - Then email the stay team and hold an all-hands the same day or the next morning.
+- Fail grades: making it about you ("hard day for me"); jokes; "you will be fine"; blaming the virus, market, or board; asking "Are you okay?"; no legal or HR check for impact on protected groups; no scripted plan for the day.
+- Pay cuts: 10-20% cuts barely move burn unless headcount is in the hundreds, and people start looking within 2-3 pay periods. Cut pay as a symbol for founders, executives, and high earners. Exclude ICs and lower earners.
+- How to apply: Check the severance formula, benefits end date, and legal review. Draft the notification script with the founder and rehearse it once.
+
+### CEO psychology [whats-the-most-difficult-ceo-skill-managing-your-own-psychology, A16Z 2011]
+- When to use: the founder feels bad while doing the job, feels alone with a decision, or wants to quit. For downturn mind shifts, use `operating.md`.
+- Every CEO learns the job by doing it; graded on a curve, the mean would be 22 out of 100, and every mistake is the founder-CEO's fault. Two mistakes: take things too personally (terrorize the team, or feel sick) or not personally enough (Pollyanna; nothing gets fixed). Aim for "urgent yet not insane": separate an issue's importance from how you feel about it.
+- The job is lonely. Do not marry either the positive or the dark narrative. Every company has 2-5 "We're F#%ked, It's Over" (WFIO) moments; they feel worse than they are.
+- 3 techniques: make friends who survived similar decisions; write your logic down; focus on the road, not the wall. Great CEOs explain their success the same way: "I didn't quit."
+- How to apply: Ask which mistake the founder leans toward. Have the founder write a one-page memo on the decision that weighs most.
 
 ### 6 patterns of uncommonly successful teams [patterns-of-uncommonly-successful-teams, NFX 2021]
 - When to use: a team self-assessment, or a founder asking what winning teams share. The source draws on two companies that IPO'd the same day (Similarweb, Global-e).
@@ -238,6 +352,20 @@ AI agents
 - What unwritten context would a new hire learn in month one that your agents never received?
 - Who reviews each agent's work log, and can they see why each step happened?
 
+Co-founders
+- Without this person, do you have a company? Can they keep growing with it?
+- Did you work together on a real project or trial before you committed?
+- What are each founder's three non-negotiables, and do you each energize in your role more than half the time?
+- When did you last hold a co-founder 1:1 and an in-person meetup outside work?
+- What was your last fight about: power, closeness, or recognition?
+
+Early hiring, equity, layoffs, executives
+- Who will you wish you had a year from now, and whom are you already tracking for it?
+- Did each recent hire say at one month that the job matched expectations?
+- What share of the equity pool went to your first ten hires? What do employees get at 2.5 years?
+- Is severance set by tenure, and has each notifier rehearsed the script?
+- Is there a MOC for the open executive role, and how many executive searches run now?
+
 ## Numbers and heuristics
 
 | Heuristic | Value | Source | Status |
@@ -262,6 +390,19 @@ AI agents
 | Disclosure | About 15% beyond comfort zone | [good-vs-great-leaders, JC 2021] | stable |
 | Log10 phases | Know everyone at 100 or fewer | [the-ceo-that-jeff-bezos-called-his-teacher, JC 2021, guest: Jeff Wilke] | stable |
 | AI priority vs readiness (McKinsey, 100 orgs above $50M) | 63% high priority; 91% unprepared | [onboarding-ai-agents, NFX 2025] | dated 2025 |
+| Founding team size | 2-4; trial of a hack weekend, then 30+ days | [looking-for-love-in-all-the-wrong-places-how-to-find-a-co-founder, FR 2015, guest: Steve Blank] | stable |
+| Co-founder search | 3-6 months; about 2-week prototype per candidate; 3 non-negotiables max | [the-founder-dating-playbook-heres-the-process-i-used-to-find-my-co-founder, FR 2019, guest: Gloria Lin] | stable |
+| Startups failing from co-founder conflict (oft-cited figure) | 65% | [how-to-fix-the-co-founder-fights-youre-sick-of-having-lessons-from-couples-therapist-esther-perel, FR 2019, guest: Esther Perel] | dated 2019 |
+| Co-founder time | Weekly 45-minute 1:1; quarterly 2+ hours in person; yearly 3-4 hours | [five-practices-to-strengthen-your-co-founder-relationship, FR 2025, guest: Rachel Lockett] | stable |
+| Network mining; referral bonus | About 30 minutes per employee, 5-10% of contacts flagged; bonus $1,000-2,000 non-engineering, more for engineers | [mine-your-network-for-early-stage-hiring-gold, FR 2015, guest: Peter Kazanjy] | dated 2015 |
+| Offer confidence at onsite | 80% | [how-to-hire-a-strong-founding-team, A16Z 2025] | stable |
+| First ten hires' equity | At most 10% of the total pool combined | [what-early-stage-founders-should-know-about-comp-the-rules-to-break-and-a-few-you-should-actually-follow, FR 2025, guest: Kaitlyn Knopp] | stable |
+| Refresh grants | Performance: top 10-20%, 50% of new-hire grant; evergreen from 2.5 years, 25% a year | [the-right-way-to-grant-equity-to-your-employees, FR 2015, guest: Andy Rachleff] | stable |
+| Equity plan dilution | 3.5-5% a year; public tech pools grow 4-5% a year | [the-right-way-to-grant-equity-to-your-employees, FR 2015, guest: Andy Rachleff] | dated 2015 |
+| Severance | 2-4 weeks per year of service, cap 4 or 8 weeks | [planning-and-managing-layoffs, A16Z 2020] | dated 2020 |
+| Executive search | 130 days on average; at most 2 at once; 3-4 interviewers; 6-9 references | [the-first-principles-of-executive-hiring, A16Z 2023] [the-hiring-process, A16Z 2023] | dated 2023 |
+| New executive | First win in 2-4 weeks; mis-hire costs 1.5-2 years | [the-hard-things-about-scaling-executive-hiring, A16Z 2023, guest: Ali Ghodsi] | stable |
+| WFIO moments per company | 2-5 | [whats-the-most-difficult-ceo-skill-managing-your-own-psychology, A16Z 2011] | stable |
 
 ## Traps
 
@@ -288,6 +429,16 @@ AI agents
 | Crisis silence | Updates stop after week one | Set a communication routine and keep it | [wartime-ceo-leadership-principles, NFX 2024] |
 | Black-box agent | No one can say why the agent took an action | Log each step and its reason; assign a reviewer | [onboarding-ai-agents, NFX 2025] |
 | Rules-only agent onboarding | Agent gets a prompt, not the company's context | Feed unwritten norms, documents, and feedback over time | [onboarding-ai-agents, NFX 2025] |
+| Co-founder for a later need | Recruiting a VP of sales as co-founder before launch | Fill only the gaps for the first milestone | [looking-for-love-in-all-the-wrong-places-how-to-find-a-co-founder, FR 2015, guest: Steve Blank] |
+| Shotgun marriage | Runway forces a fast pick | Start early; prototype together; run the questionnaire | [the-founder-dating-playbook-heres-the-process-i-used-to-find-my-co-founder, FR 2019, guest: Gloria Lin] |
+| Early equity grab | "I built the app, so I take 60%" | Weigh the long-term arc; leave room to revisit | [small-habits-co-founders-can-hang-on-to-as-they-build-the-plane-while-flying-it, FR 2023, guest: Manu Sharma and Brian Rieger] |
+| Relationship on autopilot | "We never fight"; no time together since the team grew | Co-founder dates; outside support before a crisis | [five-practices-to-strengthen-your-co-founder-relationship, FR 2025, guest: Rachel Lockett] |
+| Kitchen-sink fight | Lateness turns into "you never pull your weight" | One issue per fight | [how-to-fix-the-co-founder-fights-youre-sick-of-having-lessons-from-couples-therapist-esther-perel, FR 2019, guest: Esther Perel] |
+| Cliff without refresh | Early employees near year 4 with no new grants | Evergreen grants from 2.5 years | [the-right-way-to-grant-equity-to-your-employees, FR 2015, guest: Andy Rachleff] |
+| Unclear role scope | Early hire leaves; founder calls it "culture fit" | Set scope and growth path; ask at one month | [how-to-hire-a-strong-founding-team, A16Z 2025] |
+| Layoff about you | "This was a hard day for me" | Own the decision; keep the focus on them | [planning-and-managing-layoffs, A16Z 2020] |
+| Copy-paste executive | New hire runs the last company's playbook | Daily context for 30 days; one first win | [the-hard-things-about-scaling-executive-hiring, A16Z 2023, guest: Ali Ghodsi] |
+| Part-time interim CEO | No one accountable for decisions | Founder takes the interim role; hire operators below | [bringing-in-an-external-ceo, A16Z 2020] |
 
 ## Tensions
 
@@ -304,3 +455,15 @@ AI agents
 **Flexibility vs one policy.** Give maximum flexibility so people put safety first [wartime-ceo-leadership-principles, NFX 2024] vs same policy for everyone and no special flexibility at this stage [7-mental-shifts-for-hiring-now, NFX 2021, guest: Eynat Guez]. When each applies: in a crisis that threatens safety, flex for everyone. In normal operations, keep one policy.
 
 **Remote vs in-person.** Adapt to remote [28-moves-survive-thrive-downturn, PF 2020] vs remote suits clear PMF, and finding PMF needs in-person time [39-moves-survive-thrive-downturn, PF 2022]. When each applies: pre-PMF or re-finding PMF, meet in person. Post-PMF execution can be remote. Guez adds a middle path: build location hubs instead of scattering individuals [7-mental-shifts-for-hiring-now, NFX 2021, guest: Eynat Guez].
+
+**Co-founder friendship vs complementary skills.** Co-founders who like each other survive the pivots and financings [behind-the-houzz-acquisition-of-ivymark, NFX pre-2019] vs co-founders need not be friends, and probably should not be; fill the skill gap [looking-for-love-in-all-the-wrong-places-how-to-find-a-co-founder, FR 2015, guest: Steve Blank], and friend ties grow riskier after six months [the-founder-dating-playbook-heres-the-process-i-used-to-find-my-co-founder, FR 2019, guest: Gloria Lin]. When each applies: require the skill gap first, then test the relationship under pressure in a trial. A long friendship can work with explicit roles and rituals [small-habits-co-founders-can-hang-on-to-as-they-build-the-plane-while-flying-it, FR 2023, guest: Manu Sharma and Brian Rieger].
+
+**Pay cuts vs layoffs.** Try furloughs or voluntary pay cuts before a RIF [the-great-reset-reid-hoffman, JC 2020, guest: Reid Hoffman] vs pay cuts barely reduce burn below hundreds of employees and push people to leave [planning-and-managing-layoffs, A16Z 2020]. When each applies: with hundreds of staff, a broad cut can save roles. In a small team, cut leaders' pay as a symbol, furlough or lay off once, and protect IC pay.
+
+**Job description vs North Star.** Write the job description first, with open questions settled and the pay range set [the-infinite-conflict-of-hiring, NFX 2021], and a MOC for executives [the-hiring-process, A16Z 2023] vs skip job descriptions and write a North Star plus a 30-day plan [advice-for-the-pre-product-market-fit-days-this-founders-playbook-for-pivoting-with-purpose, FR 2021, guest: Tara Viswanathan], or start from a person, not a spec [upside-down-hiring, A16Z 2026]. When each applies: write the description or MOC for defined roles and executives. Pre-PMF, when 90 days cannot be forecast, use a North Star and 30-day plan. Go person-first only for exceptional talent you can attract.
+
+**Process speed vs hire confidence.** Wait a month for 90% confidence on key roles [the-infinite-conflict-of-hiring, NFX 2021] vs fast processes win; many losses are about timing [how-to-hire-a-strong-founding-team, A16Z 2025], and speed is why person-first hiring works [upside-down-hiring, A16Z 2026]. When each applies: keep the bar and the confidence threshold. Remove delay from scheduling, decisions, references, and the close.
+
+**Wartime care vs command.** Take care of employees first and give maximum flexibility [wartime-ceo-leadership-principles, NFX 2024] vs the wartime CEO tolerates no deviation and skips consensus [peacetime-ceo-wartime-ceo, A16Z 2011]. When each applies: care for people's safety and livelihood first. Then run strategy and execution with wartime discipline.
+
+**Develop vs replace leaders.** Develop talent exceptionally, with coaching for first-time managers [4-signs-world-class-team, PF 2020] vs mentoring a leader the company has outgrown wastes their time and yours [the-first-principles-of-executive-hiring, A16Z 2023]. When each applies: develop emerging leaders and new managers. Replace or level executives the company has outgrown.
