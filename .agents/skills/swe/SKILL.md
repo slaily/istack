@@ -22,7 +22,7 @@ Write clean code and tests that check behavior.
 - [ ] Explore the project first: `AGENTS.md`, `go.mod`, linter config, test config, and the code around the change. Where the repo's conventions conflict with this skill, follow the repo.
 - [ ] Load the references the task needs (below).
 - [ ] Do the task.
-- [ ] Validate (below). Fix and rerun until everything passes.
+- [ ] Run the repo's lint and test commands. Fix and rerun until they pass.
 - [ ] Report what changed, which checks ran, and which did not.
 
 ## Load references
@@ -39,14 +39,3 @@ Write clean code and tests that check behavior.
 | `simulation` | The risk is ordering, concurrency, retries, or faults across components. | `references/simulation.md` |
 
 Use the kind the user names. Otherwise use `unit`, and suggest `integration` or `simulation` when unit tests cannot reach the risk.
-
-## Validate
-
-Prefer the repo's own commands from its `Makefile`, `justfile`, `Taskfile`, or CI config. For Go without them:
-
-- Always: `gofmt -l .` (expect no output), `go vet ./...`, and `golangci-lint` as `references/go.md` describes, if installed.
-- Unit: `go test -race ./...`
-- Integration: `go test -race -tags integration ./...`
-- Simulation: `go test -race -run Sim ./...`, then a long seed run.
-
-For other languages, use the repo's lint and test commands.
