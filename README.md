@@ -7,7 +7,7 @@ Iliyan Slavov's opinionated AI stack.
 | Skill | Use when… |
 |---|---|
 | `code-review` | You need a diff or PR reviewed. Emits structured findings, a score, and an `APPROVE` / `COMMENT` / `REQUEST_CHANGES` verdict. |
-| `swe` | You want Go or Python written, tested, or refactored to a clean-code standard, one mode at a time: write, refactor, unit (default for tests), integration, or simulation. Tests use stubs and fakes, never mocks; simulation adds deterministic fault injection in the TigerBeetle and Antithesis style. |
+| `swe` | You want Go or Python written, tested, or refactored to a clean-code standard, one mode at a time: write, refactor, or test (unit by default, integration, or simulation). Tests use stubs and fakes, never mocks; simulation adds deterministic fault injection in the TigerBeetle and Antithesis style. |
 | `architect` | You need to design a system, module, or component from scratch across distributed systems, agentic workloads, or cloud infrastructure. |
 | `openwiki-setup` | You want to onboard a repo to OpenWiki. |
 | `entrepreneur` | You want startup coaching with NFX frameworks, extended with First Round, a16z, and Bessemer playbooks, one mode at a time: checkup, bootstrap, idea, speed, moat, gtm, raise, operate, or investor-lens. Keeps a `startup/profile.md` between sessions. |
