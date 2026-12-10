@@ -7,7 +7,7 @@ Iliyan Slavov's opinionated AI stack.
 | Skill | Use when… |
 |---|---|
 | `code-review` | You need a diff or PR reviewed. Emits structured findings, a score, and an `APPROVE` / `COMMENT` / `REQUEST_CHANGES` verdict. |
-| `swe` | You want code written, tested, or refactored to a clean-code standard with Go idioms; tests are unit by default, integration, or simulation, with stubs and fakes, never mocks. Copy `.agents/skills/swe/assets/agents-snippet.md` into your repo's `AGENTS.md` so the critical rules apply even when the skill is not loaded. |
+| `swe` | You want code written, tested, or refactored to a clean-code standard with Go idioms; tests are unit by default, integration, or simulation, with stubs and fakes, never mocks. |
 | `architect` | You need to design a system, module, or component from scratch across distributed systems, agentic workloads, or cloud infrastructure. |
 | `openwiki-setup` | You want to onboard a repo to OpenWiki. |
 | `entrepreneur` | You want startup coaching with NFX frameworks, extended with First Round, a16z, and Bessemer playbooks, one mode at a time: checkup, bootstrap, idea, speed, moat, gtm, raise, operate, or investor-lens. Keeps a `startup/profile.md` between sessions. |
