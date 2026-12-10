@@ -1,6 +1,6 @@
 # Simulation tests
 
-Load when a test targets ordering, concurrency, retries, or faults across components. Deterministic simulation testing (DST) runs the real code against simulated time, randomness, network, and storage. A seed drives every choice, so any failure replays exactly. Tool names for each language live in `go.md` and `python.md`.
+Load when a test targets ordering, concurrency, retries, or faults across components. Deterministic simulation testing (DST) runs the real code against simulated time, randomness, network, and storage. A seed drives every choice, so any failure replays exactly. Go tool names live in `go.md`.
 
 ## When to use
 

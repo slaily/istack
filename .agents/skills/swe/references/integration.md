@@ -1,6 +1,6 @@
 # Integration tests
 
-Load when a test needs a real database, queue, server, or filesystem. Integration tests still follow `testing.md`: no mocks, one behavior per test, outcome assertions. Tool names for each language live in `go.md` and `python.md`.
+Load when a test needs a real database, queue, server, or filesystem. Integration tests still follow `testing.md`: no mocks, one behavior per test, outcome assertions. Go tool names live in `go.md`.
 
 ## Narrow by default
 
@@ -63,4 +63,4 @@ A double of another service can drift from the real service without any test fai
 
 ## Keep them apart from unit tests
 
-Integration tests run in a separate command from the default unit run. Use the repo's existing separation if it has one. Otherwise use the language default from `go.md` or `python.md`.
+Integration tests run in a separate command from the default unit run. Use the repo's existing separation if it has one. Otherwise use the language's standard mechanism (for Go, see `go.md`).

@@ -1,6 +1,6 @@
 # Testing
 
-Language-agnostic rules for every test kind. Tool names for each language live in `go.md` and `python.md`.
+Language-agnostic rules for every test kind. Go tool names live in `go.md`.
 
 **Test outcomes, not interactions. Replace dependencies with stubs and fakes. Do not use mocks.**
 

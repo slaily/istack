@@ -43,7 +43,7 @@ Separate bugs from expected errors. Handle expected errors: bad input, a network
 - Pair critical checks: check the same property before a write and after the matching read.
 - Assert one condition per check. `check(a); check(b)` names the failure. `check(a && b)` hides it.
 - Never log a failed assertion and continue. The state is already wrong.
-- Fail a check in the language's production-safe way. Never rely on a mechanism the runtime can disable. See `go.md` and `python.md`.
+- Fail a check in the language's production-safe way. Never rely on a mechanism the runtime can disable. See `go.md` for Go.
 
 ## Comments
 
