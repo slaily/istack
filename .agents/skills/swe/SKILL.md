@@ -5,18 +5,7 @@ description: Write, test, and refactor Go and Python code to a clean-code and te
 
 # SWE
 
-Write Go and Python that is clean, idiomatic, and tested through behavior. Work in one mode per invocation.
-
-## Modes
-
-- `write`: implement a change, and add unit tests for the new behavior.
-- `refactor`: improve structure without changing behavior.
-- `test`: add or improve tests for existing code, in one of three kinds:
-  - `unit` (default): fast, in-process tests. Includes table-driven, parametrized, property, and fuzz tests.
-  - `integration`: tests against real dependencies: database, queue, HTTP server, filesystem.
-  - `simulation`: deterministic simulation with fault injection, for concurrent, distributed, or retrying code.
-
-Infer the mode and the test kind from the request. Use `unit` when the request names no kind. Ask only when the request fits two modes or two kinds. In `test` mode, do not change production code unless a test exposes a bug. Report the bug first.
+Write Go and Python that is clean, idiomatic, and tested through behavior.
 
 ## Gotchas
 
@@ -26,66 +15,47 @@ Infer the mode and the test kind from the request. Use `unit` when the request n
 - Define Go interfaces in the package that consumes them, not next to the implementation. A producer-side interface with one implementation exists only to enable mocking. Delete it.
 - A test you never saw fail proves nothing. Break the code under test once per new test, confirm the test goes red, then restore the code.
 - Python: use `tmp_path`, not `tmpdir`. Use `monkeypatch.setenv`, not direct `os.environ` mutation, which leaks into other tests.
-- A property or simulation test can pass without reaching the interesting states. Prove the states were reached (see `references/testing.md`, "always and sometimes").
+- A property or simulation test can pass without reaching the interesting states. Prove the states were reached (see `references/testing.md`, "Always and sometimes").
 - An integration run that skipped because Docker or the database was unavailable did not pass. Report it as not run.
 - A failing simulation seed that does not replay means nondeterminism leaked in. Look for Go map iteration order, Python set order under `PYTHONHASHSEED`, the wall clock, real goroutine or thread scheduling, and real network calls.
-- `refactor` with no tests covering the code is a rewrite. Add characterization tests that pin current behavior first, including behavior that looks wrong.
 
 ## Workflow
 
 - [ ] Read the repo conventions: `AGENTS.md`, `go.mod`, `.golangci.yml`, `pyproject.toml` (`[tool.pytest.ini_options]`, `[tool.ruff]`), and the nearest `conftest.py`. Where they conflict with this skill's references, follow the repo.
-- [ ] Load the rules for the mode (below).
-- [ ] Do the work for the current mode only.
+- [ ] Load the references the task needs (below).
+- [ ] Do the task. Follow the rules by task (below).
 - [ ] Validate (below). Fix and rerun until everything passes.
 - [ ] Report what changed, which checks ran, and which checks could not run.
 
-## Load rules
+## Load references
 
-| Mode | Read |
-|---|---|
-| `write`, `refactor` | `references/clean-code.md`, plus `references/testing.md` when adding tests |
-| `test`, `unit` | `references/testing.md` |
-| `test`, `integration` | `references/testing.md`, `references/integration.md` |
-| `test`, `simulation` | `references/testing.md`, `references/simulation.md`, `references/clean-code.md` ("Assertions") |
+- Any code change: `references/clean-code.md`.
+- Go files: `references/go.md`.
+- Status or state fields, related booleans, or transitions spread across files: `references/state-machines.md`.
+- Writing tests: `references/testing.md`, plus the file for the test kind:
 
-In every mode:
+| Test kind | Use when | Also read |
+|---|---|---|
+| `unit` (default) | The behavior runs in-process with stubs and fakes. Includes table-driven, property, and fuzz tests. | nothing |
+| `integration` | The risk needs a real database, queue, server, or filesystem. | `references/integration.md` |
+| `simulation` | The risk is ordering, concurrency, retries, or faults across components. | `references/simulation.md`, `references/clean-code.md` ("Assertions") |
 
-- Go files: also read `references/go.md`.
-- Code with a status or state field, related booleans, or transitions spread across files: also read `references/state-machines.md`.
+Use the kind the user names. Otherwise use `unit`, and suggest `integration` or `simulation` when unit tests cannot reach the risk.
 
-## Mode: write
+## Rules by task
 
-1. Find the smallest change that delivers the behavior. Follow the patterns already in the package.
-2. Write the code to the loaded rules.
-3. Add unit tests for the new behavior and for each new error path. Suggest an `integration` or `simulation` test when unit tests cannot reach the risk.
-
-## Mode: refactor
-
-1. Run the tests. If they fail before you start, stop and report.
-2. If coverage is missing, add characterization tests first.
-3. Change structure in small steps. Run the tests after each step.
-4. Do not change public signatures, behavior, or error types unless the user asks.
-
-## Mode: test
-
-1. Pick the kind and load its references.
-2. List what to cover:
-   - `unit`: behaviors through the public API, error paths, and the boundary where valid input becomes invalid.
-   - `integration`: risks a fake cannot prove. See `references/integration.md`, "What belongs here".
-   - `simulation`: `always` invariants, `sometimes` targets, and faults. See `references/simulation.md`.
-3. Write one test per behavior or risk, following the kind's reference.
-4. Break the code once per new test and confirm the test fails. Restore the code.
-5. Run the kind's validation.
+- Refactoring: run the tests first and stop if they fail. If no tests cover the code, add characterization tests that pin current behavior, including behavior that looks wrong. Do not change public signatures, behavior, or error types unless the user asks.
+- Tests-only request: do not change production code. If a test exposes a bug, report the bug before fixing anything.
 
 ## Validate
 
 Prefer the repo's own commands from its `Makefile`, `justfile`, `Taskfile`, or CI config. Otherwise run:
 
-| Mode and kind | Go | Python |
+| Scope | Go | Python |
 |---|---|---|
-| all | `gofmt -l .` (expect no output), `go vet ./...`, `golangci-lint run` if installed | `ruff check`, `ruff format --check` |
-| `write`, `refactor`, `test` `unit` | `go test -race ./...` | `pytest -q` |
-| `test` `integration` | `go test -race -tags integration ./...` | `pytest -q -m integration` |
-| `test` `simulation` | `go test -race -run Sim ./...`, then the long seed run from `references/simulation.md` | `pytest -q -k sim`, then the long seed run |
+| Always | `gofmt -l .` (expect no output), `go vet ./...`, `golangci-lint run` if installed | `ruff check`, `ruff format --check` |
+| Unit tests (every change) | `go test -race ./...` | `pytest -q` |
+| Integration tests added or touched | `go test -race -tags integration ./...` | `pytest -q -m integration` |
+| Simulation tests added or touched | `go test -race -run Sim ./...`, then the long seed run from `references/simulation.md` | `pytest -q -k sim`, then the long seed run |
 
 Prefix Python commands with `uv run` when `uv.lock` exists. If a tool is not installed, say so in the report. Do not claim a check passed when it did not run.
