@@ -7,19 +7,9 @@ description: Write, test, and refactor code to a clean-code and testing standard
 
 Write clean code and tests that check behavior.
 
-## Critical rules
-
-- No mocks. Replace dependencies with stubs or fakes and assert on outcomes, never on which calls were made.
-- Do not copy the repo's existing `gomock`, `mockery`, `testify/mock`, or `assert_called_with` pattern into new tests. Leave existing mock-based tests alone unless asked.
-- See the test for each new behavior fail once: break the code, confirm red, restore.
-- Refactoring: tests pass before you start. If no tests cover the code, add characterization tests that pin current behavior, including behavior that looks wrong. Keep public signatures, behavior, and error types unless asked.
-- Tests-only request: do not change production code. Report a bug a test exposes before fixing it.
-- Go: check the `go` directive in `go.mod` before using version-gated features (loop variables 1.22; `t.Context`, `t.Chdir`, `b.Loop` 1.24; `testing/synctest` 1.25).
-- A check that did not run did not pass. Report skipped or missing tools as not run.
-
 ## Workflow
 
-- [ ] Explore the project first: `AGENTS.md`, `go.mod`, linter config, test config, and the code around the change. Where the repo's conventions conflict with this skill, follow the repo.
+- [ ] Explore the project first: its conventions, config, and the code around the change. Where the repo's conventions conflict with this skill, follow the repo.
 - [ ] Load the references the task needs (below).
 - [ ] Do the task.
 - [ ] Run the repo's lint and test commands. Fix and rerun until they pass.
