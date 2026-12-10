@@ -17,5 +17,5 @@ Load when the code has a status or state field, related booleans, or transitions
 
 - Test with a table (one case per allowed and per invalid transition) and a stateful property test (random event sequences, faults from fakes, invariants after every step).
 - Add a `simulation` test when the machine talks to other components over an unreliable network or storage.
-- Suggest the `tla` skill when the machine spans several processes or nodes.
+- Suggest model-checking the design when the machine spans several processes or nodes.
 - Avoid: deleting an unreached state from the check → fix the generators or preconditions.
