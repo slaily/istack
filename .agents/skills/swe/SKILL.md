@@ -14,7 +14,6 @@ Write Go and Python that is clean, idiomatic, and tested through behavior.
 - Check the `go` directive in `go.mod` before using version-gated features: per-iteration loop variables (1.22), `t.Context()`, `t.Chdir()`, and `b.Loop()` (1.24), and `testing/synctest` (1.25).
 - Define Go interfaces in the package that consumes them, not next to the implementation. A producer-side interface with one implementation exists only to enable mocking. Delete it.
 - A test you never saw fail proves nothing. Break the code under test once per new test, confirm the test goes red, then restore the code.
-- Python: use `tmp_path`, not `tmpdir`. Use `monkeypatch.setenv`, not direct `os.environ` mutation, which leaks into other tests.
 - A property or simulation test can pass without reaching the interesting states. Prove the states were reached (see `references/testing.md`, "Always and sometimes").
 - An integration run that skipped because Docker or the database was unavailable did not pass. Report it as not run.
 - A failing simulation seed that does not replay means nondeterminism leaked in. Look for Go map iteration order, Python set order under `PYTHONHASHSEED`, the wall clock, real goroutine or thread scheduling, and real network calls.
@@ -31,6 +30,7 @@ Write Go and Python that is clean, idiomatic, and tested through behavior.
 
 - Any code change: `references/clean-code.md`.
 - Go files: `references/go.md`.
+- Python files: `references/python.md`.
 - Status or state fields, related booleans, or transitions spread across files: `references/state-machines.md`.
 - Writing tests: `references/testing.md`, plus the file for the test kind:
 
@@ -39,6 +39,8 @@ Write Go and Python that is clean, idiomatic, and tested through behavior.
 | `unit` (default) | The behavior runs in-process with stubs and fakes. Includes table-driven, property, and fuzz tests. | nothing |
 | `integration` | The risk needs a real database, queue, server, or filesystem. | `references/integration.md` |
 | `simulation` | The risk is ordering, concurrency, retries, or faults across components. | `references/simulation.md`, `references/clean-code.md` ("Assertions") |
+
+The test files are language-agnostic. The language file maps each rule to its tools.
 
 Use the kind the user names. Otherwise use `unit`, and suggest `integration` or `simulation` when unit tests cannot reach the risk.
 

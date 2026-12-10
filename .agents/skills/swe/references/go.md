@@ -50,3 +50,41 @@ Opinionated defaults. Sources: Go Code Review Comments, the Google Go Style Guid
 - Copy slices and maps at API boundaries when the caller could mutate them later.
 - Use `any`, not `interface{}`. Use generics only when the same logic repeats across types, not to look general.
 - Use `time.Duration` for durations, never a bare `int` of seconds.
+
+## Assertions
+
+- Return a wrapped `ErrInvariant` that names the violated property. Panic only if the repo already uses panics for invariants.
+
+## Testing tools
+
+Rules live in `testing.md`, `integration.md`, and `simulation.md`. This section maps them to Go.
+
+### Unit
+
+- Use the stdlib `testing` package. Use `testify/assert` or `require` only if the repo already does. Never add `testify/mock` or `gomock`.
+- Write test doubles as hand-written structs that implement the consumer-side interface. A recording fake appends to a slice field.
+- Write table tests as a slice of named cases, and run each case with `t.Run(tc.name, ...)`. Call `t.Parallel()` when cases share no state.
+- Mark helpers with `t.Helper()`. Register teardown with `t.Cleanup()`.
+- Use `t.TempDir()` and `t.Setenv()`. From Go 1.24, use `t.Context()` and `t.Chdir()`. `t.Setenv` and `t.Chdir` cannot be used in parallel tests.
+- Compare values with `cmp.Diff(want, got)` from `github.com/google/go-cmp/cmp`. Print `(-want +got)`.
+- Use `httptest.NewServer` as a fake for HTTP dependencies, and `httptest.NewRecorder` to test handlers.
+- Use golden files under `testdata/` with an `-update` flag for large, stable outputs.
+- Write `FuzzXxx` tests for parsers and decoders. Commit interesting corpus entries under `testdata/fuzz/`.
+- Use `pgregory.net/rapid` for property and stateful tests. In `t.Repeat(map[string]func(*rapid.T){...})`, put the invariant check under the `""` key so it runs after every action.
+- Prove `sometimes` targets: count states in a map declared outside `rapid.Check`, then `t.Fatalf` after `rapid.Check` returns if a state is missing.
+- Use `package foo_test` (black-box) by default. Use `package foo` only when no public API can reach the behavior.
+- From Go 1.24, write benchmarks with `for b.Loop() { ... }`.
+- Always run with `-race`.
+
+### Integration
+
+- Put `//go:build integration` on the first line of each integration test file. Run with `go test -race -tags integration ./...`.
+- Use `testcontainers-go` when the repo has no other setup. Set a wait strategy with a startup timeout, and call `Terminate` through `t.Cleanup` right after creating the container.
+- Use `httptest.NewServer` with the real handler and router to test the HTTP boundary end to end.
+
+### Simulation
+
+- From Go 1.25, use `testing/synctest` for virtual time. `synctest` does not make goroutine interleaving deterministic. For exact replay, have the simulator deliver events one at a time from its seeded queue.
+- Seed with `rand.New(rand.NewPCG(seed, seed))` from `math/rand/v2`. Never read the global `rand` or `time.Now` in simulated code.
+- Never iterate over a map where the order affects the simulation. Sort the keys first.
+- Read the seed count from a `-sim.seeds` flag or a `SIM_SEEDS` env var in `TestSim`. Run with `go test -race -run Sim ./...`.
