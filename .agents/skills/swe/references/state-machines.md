@@ -1,45 +1,38 @@
 # State machines
 
-Load when the code has a status or state field, several related booleans, or transitions spread across files.
+Load when the code has a status or state field, related booleans, or transitions spread across files.
 
-## Spot an implicit state machine
+## Principles
 
-- A `status` string or enum that several functions compare and assign.
-- Two or more booleans that change together: `isActive`, `isDeleted`, `isVerified`.
-- A field that is only valid in some states: `cancelledAt` set while `status == "active"`.
-- The same `if status == ...` guard copied into several handlers.
+- Make the state machine explicit.
+- Make illegal states unrepresentable.
+- Check invariants after every transition.
+- A randomized test proves nothing until it reaches every state.
 
-## Make it explicit
+## Best practices
 
+- Spot an implicit machine: a `status` field compared in many places, booleans that change together, fields valid only in some states, the same guard copied into several handlers.
 - Define one type for the states: an enum or a named type with constants.
-- Replace related booleans with that one state type when their combinations encode the state.
-- Put every transition in one place: a `transition(state, event) -> (state, error)` function or a table of allowed `(from, event) -> to` entries.
+- Replace related booleans with that one state type.
+- Put every transition in one place: a `transition(state, event) -> (state, error)` function or a table of allowed moves.
 - Reject an invalid transition with a typed error that names the from-state and the event.
-- Make illegal states unrepresentable. Keep state-specific data in the state that owns it, not in nullable fields on the parent.
-- Keep the transition function pure. Do side effects (persist, publish, notify) in the caller after the transition succeeds.
+- Keep state-specific data inside the state that owns it.
+- Keep the transition function pure; do side effects in the caller after it succeeds.
+- Write each invariant as a named check covering what must hold and what must never hold.
+- Run the invariant check after every transition in tests, and after load and before save in production.
+- Write a table test with one case per allowed transition and one per invalid transition.
+- Write a stateful property test: random event sequences, invariants checked after every step, compared against a simple model when one exists.
+- Let fakes fail, time out, or duplicate as generated actions.
+- Count visited states during the run; fail after the run if a known state was never reached.
+- Seed every run and print the seed.
+- Add a `simulation` test when the machine talks to other components over a network or storage that can fail.
+- Suggest the `tla` skill when the machine spans several processes or nodes.
 
-## Check invariants
+## Anti-patterns
 
-- Write each invariant as a named function, such as `check_invariants(order)`.
-- Assert the positive and the negative space: what must hold, and what must never hold. Example: a shipped order has a tracking number, and a pending order has none.
-- Call the invariant check after every transition in tests, and at trust boundaries in production code: after a load, before a save.
-- Pair critical checks. Check the same property before a write and after the matching read.
-- Fail an invariant check as `clean-code.md` ("Assertions") describes. The language file shows the mechanism.
-
-## Test the machine
-
-1. **Transition table test.** One table-driven or parametrized case per allowed transition, plus cases for invalid transitions that expect the typed error. This test proves every transition is reachable.
-2. **Stateful property test.** Generate random sequences of events, apply them, and check the invariants after every step.
-   - The language file names the stateful testing tool.
-   - Compare against a simple model when one exists: an in-memory map or list that holds the expected state.
-3. **Inject faults through fakes.** Let the fake store or fake network fail, time out, or return duplicates as one of the generated actions. Check that the invariants still hold.
-4. **Prove the run reached the interesting states.** A property test that never leaves the initial state passes without testing anything.
-   - Count each visited state during the run. After the run, fail if a known state was never reached. The language file shows how.
-   - If a state never appears, fix the generators or preconditions. Do not delete the state from the check.
-5. **Keep runs reproducible.** Inject the clock and seed randomness. Rerun a failure with the seed or failure file the tool prints.
-
-## When to go further
-
-If the machine talks to other components over a network or storage that can fail, add a `simulation` test.
-
-If the state machine spans several processes or nodes, with retries, leader election, or exactly-once delivery, the design itself can be wrong. Suggest the `tla` skill to model-check the design before more code is written.
+- `status` strings compared across handlers → one state type and one transition function.
+- Booleans like `isActive` + `isDeleted` that encode state → one state type.
+- Nullable fields valid only in some states (`cancelledAt` on an active order) → move the data into that state.
+- Side effects inside the transition function → do them in the caller.
+- Property test that never leaves the initial state → count states and fail on unreached ones.
+- Deleting an unreached state from the check → fix the generators or preconditions.

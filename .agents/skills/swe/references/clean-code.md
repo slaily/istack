@@ -1,57 +1,53 @@
 # Clean code
 
-Rules for every language. The repo's own conventions override these.
+Load for any code change. The repo's own conventions override these.
 
-## Names
+## Principles
 
-- Name for what a thing means to the caller, not how it works: `activeUsers`, not `filteredList`.
-- Scale name length with scope. A loop index is `i`. A package-level value gets a full name.
+- Optimize for the next reader.
+- Keep it small: delete before abstracting.
+- Keep side effects at the edges, logic in the middle.
+- Separate bugs from expected errors: handle expected errors, assert on bugs.
+
+## Best practices
+
+- Name things for what they mean to the caller: `activeUsers`, not `filteredList`.
+- Scale name length with scope: `i` in a loop, a full name at package level.
 - Name booleans as questions: `isExpired`, `hasAccess`.
-- Use one word per concept across the codebase. Do not mix `fetch`, `get`, and `load` for the same operation.
-- Do not encode the type in the name: `users`, not `userList` or `usersMap`.
-
-## Functions
-
-- Keep one level of abstraction per function. Do not mix orchestration with string parsing in the same body.
-- Handle edge cases with guard clauses and early returns. Keep the happy path at the lowest indentation.
-- Do not add a special-case `if` to a function that is about something else. Give the special case its own function, or handle it at the caller.
-- Prefer fewer parameters. When three or more travel together, group them in a struct or dataclass.
-- Do not use boolean flag parameters that switch behavior. Split into two functions.
+- Use one word per concept across the codebase.
+- Keep one level of abstraction per function.
+- Handle edge cases with guard clauses and early returns; keep the happy path unindented.
+- Group three or more parameters that travel together into one struct.
 - Return values instead of mutating arguments.
-
-## Structure
-
-- Duplicate twice, abstract on the third time. A wrong abstraction costs more than duplication.
-- Delete code before abstracting it. Remove dead code, unused parameters, and commented-out blocks. Git keeps history.
-- Keep side effects (I/O, time, randomness, network) at the edges. Pass their results into pure functions.
-- Inject dependencies through constructors or parameters. Do not reach for globals or singletons.
-- Write the same check once. Do not copy-paste a validation into several files.
-
-## Errors
-
-- Add context when you propagate an error: what the code was trying to do, and with which identifier.
-- Handle an error once. Either log it or return it, never both.
-- Do not swallow errors. An empty `except` or an ignored `err` needs a comment that says why.
-- Fail fast on invalid input at the boundary. Do not re-validate deep inside.
-
-## Assertions
-
-Separate bugs from expected errors. Handle expected errors: bad input, a network failure, a missing record. Assert on bugs: states the code must never reach.
-
+- Duplicate twice, abstract on the third time.
+- Inject dependencies through constructors or parameters.
+- Pass I/O, time, and randomness results into pure functions.
+- Write each validation once, at the boundary, and fail fast there.
+- Add context when propagating an error: the action and the identifier.
+- Handle an error once: log it or return it.
 - Assert preconditions on entry, postconditions before return, and invariants after each state change.
-- Assert the positive and the negative space: what must hold, and what must never hold.
-- Pair critical checks: check the same property before a write and after the matching read.
-- Assert one condition per check. `check(a); check(b)` names the failure. `check(a && b)` hides it.
-- Never log a failed assertion and continue. The state is already wrong.
-- Fail a check in the language's production-safe way. Never rely on a mechanism the runtime can disable. See `go.md` for Go.
+- Assert both what must hold and what must never hold.
+- Pair critical checks: before a write and after the matching read.
+- Assert one condition per check.
+- Fail checks in a production-safe way the runtime cannot disable (see `go.md` for Go).
+- Comment why, not what. Document public APIs with a comment that starts with the name.
 
-## Comments
+## Anti-patterns
 
-- Comment why, not what. Delete comments that restate the code.
-- Document exported or public APIs with a doc comment that starts with the name.
-- Turn a `TODO` into a ticket reference or delete it.
-
-## Size
-
-- If you add 100 lines where 20 would do, stop and simplify.
-- Do not add configuration, options, or extension points nobody asked for.
+- Special-case `if` inside a function about something else → give it its own function or handle it at the caller.
+- Boolean flag parameter that switches behavior → two functions.
+- Encoding the type in the name (`userList`) → `users`.
+- Mixing `fetch`, `get`, and `load` for one operation → pick one.
+- Premature abstraction → wait for the third duplicate.
+- Dead code, unused parameters, commented-out blocks → delete them.
+- Globals and singletons → inject the dependency.
+- The same check copy-pasted across files → one function.
+- Swallowed error or empty catch → handle it, or comment why it is safe to ignore.
+- Logging and returning the same error → do one.
+- Re-validating deep inside → validate once at the boundary.
+- `check(a && b)` → `check(a); check(b)`.
+- Logging a failed assertion and continuing → fail; the state is already wrong.
+- Comments that restate the code → delete them.
+- Bare `TODO` → ticket reference, or delete it.
+- 100 lines where 20 would do → simplify.
+- Options and extension points nobody asked for → remove them.

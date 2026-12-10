@@ -14,7 +14,7 @@ Write Go and Python that is clean, idiomatic, and tested through behavior.
 - Check the `go` directive in `go.mod` before using version-gated features: per-iteration loop variables (1.22), `t.Context()`, `t.Chdir()`, and `b.Loop()` (1.24), and `testing/synctest` (1.25).
 - Define Go interfaces in the package that consumes them, not next to the implementation. A producer-side interface with one implementation exists only to enable mocking. Delete it.
 - A test you never saw fail proves nothing. Break the code under test once per new test, confirm the test goes red, then restore the code.
-- A property or simulation test can pass without reaching the interesting states. Prove the states were reached (see `references/testing.md`, "Always and sometimes").
+- A property or simulation test can pass without reaching the interesting states. Prove the states were reached.
 - An integration run that skipped because Docker or the database was unavailable did not pass. Report it as not run.
 - A failing simulation seed that does not replay means nondeterminism leaked in. Look for Go map iteration order, Python set order under `PYTHONHASHSEED`, the wall clock, real goroutine or thread scheduling, and real network calls.
 
@@ -37,7 +37,7 @@ Write Go and Python that is clean, idiomatic, and tested through behavior.
 |---|---|---|
 | `unit` (default) | The behavior runs in-process with stubs and fakes. Includes table-driven, property, and fuzz tests. | nothing |
 | `integration` | The risk needs a real database, queue, server, or filesystem. | `references/integration.md` |
-| `simulation` | The risk is ordering, concurrency, retries, or faults across components. | `references/simulation.md`, `references/clean-code.md` ("Assertions") |
+| `simulation` | The risk is ordering, concurrency, retries, or faults across components. | `references/simulation.md` |
 
 The test files are language-agnostic. The language file maps each rule to its tools.
 
