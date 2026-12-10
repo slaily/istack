@@ -7,7 +7,7 @@ Iliyan Slavov's opinionated AI stack.
 | Skill | Use when… |
 |---|---|
 | `code-review` | You need a diff or PR reviewed. Emits structured findings, a score, and an `APPROVE` / `COMMENT` / `REQUEST_CHANGES` verdict. |
-| `swe` | You want Go or Python written, tested, or refactored to a clean-code standard, one mode at a time: write, test, or refactor. Tests use stubs and fakes, never mocks. |
+| `swe` | You want Go or Python written, tested, or refactored to a clean-code standard, one mode at a time: write, test, or refactor. Tests use stubs and fakes, never mocks, and state machines get explicit transitions, invariants, and stateful property tests. |
 | `architect` | You need to design a system, module, or component from scratch across distributed systems, agentic workloads, or cloud infrastructure. |
 | `openwiki-setup` | You want to onboard a repo to OpenWiki. |
 | `entrepreneur` | You want startup coaching with NFX frameworks, extended with First Round, a16z, and Bessemer playbooks, one mode at a time: checkup, bootstrap, idea, speed, moat, gtm, raise, operate, or investor-lens. Keeps a `startup/profile.md` between sessions. |
@@ -15,6 +15,7 @@ Iliyan Slavov's opinionated AI stack.
 | `run-evals` | You want to run an eval suite and grade the results. |
 | `shaping` | You have a framed problem and need to compare solutions and slice them for build. |
 | `swarm` | You want to fan out parallel workers and return one consolidated report. Use for `/swarm`, 'swarm this', or parallel coverage, races, gauntlets, and exploration. |
+| `tla` | You want a design or existing code modeled in TLA+ and model-checked with TLC in one pass, with counterexamples explained and vacuity checks. Needs Java and `tla2tools.jar`. |
 | `technical-writing` | You are writing or reviewing docs, ADRs, RFCs, or READMEs. |
 | `unslop-skills` | You want to audit and refactor an existing skill. |
 | `writer` | You want to write a blog post or essay one mode at a time: research, ideate, draft, review, revise, or polish. |
