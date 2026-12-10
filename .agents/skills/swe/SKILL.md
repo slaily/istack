@@ -1,6 +1,6 @@
 ---
 name: swe
-description: Write, test, and refactor Go and Python code to a clean-code and testing standard. Use when asked to write or change Go code, add or improve tests, write pytest or Go tests, write a table-driven test, refactor or clean up a function, make code idiomatic, or remove mocks from tests. Not for reviewing a PR or diff (use code-review).
+description: Write, test, and refactor Go and Python code to a clean-code and testing standard. Use when asked to write or change Go code, add or improve tests, write pytest or Go tests, write a table-driven test, refactor or clean up a function, make code idiomatic, make a state machine explicit, or remove mocks from tests. Not for reviewing a PR or diff (use code-review).
 ---
 
 # SWE
@@ -23,6 +23,8 @@ Infer the mode from the request. Ask only when the request fits two modes.
 - Define Go interfaces in the package that consumes them, not next to the implementation. A producer-side interface with one implementation exists only to enable mocking. Delete it.
 - A test you never saw fail proves nothing. In `test` mode, break the code under test once, confirm the new test goes red, then restore the code.
 - Python: use `tmp_path`, not `tmpdir`. Use `monkeypatch.setenv`, not direct `os.environ` mutation, which leaks into other tests.
+- Python `assert` statements vanish under `python -O`. Raise an explicit exception for invariants in production code.
+- A stateful property test can pass without leaving the initial state. Prove every state was reached (see `references/state-machines.md`).
 - `refactor` with no tests covering the code is a rewrite. Add characterization tests that pin current behavior first, including behavior that looks wrong.
 
 ## Workflow
@@ -38,6 +40,7 @@ Infer the mode from the request. Ask only when the request fits two modes.
 - Every mode: read `references/clean-code.md`.
 - Go files: also read `references/go.md`.
 - Any mode that writes or changes tests: also read `references/testing.md`. This includes `write` and the characterization tests in `refactor`.
+- Code with a status or state field, related booleans, or transitions spread across files: also read `references/state-machines.md`.
 
 ## Mode: write
 
