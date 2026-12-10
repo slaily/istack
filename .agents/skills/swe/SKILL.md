@@ -44,7 +44,7 @@ Use the kind the user names. Otherwise use `unit`, and suggest `integration` or 
 
 Prefer the repo's own commands from its `Makefile`, `justfile`, `Taskfile`, or CI config. For Go without them:
 
-- Always: `gofmt -l .` (expect no output), `go vet ./...`, `golangci-lint run` if installed.
+- Always: `gofmt -l .` (expect no output), `go vet ./...`, and `golangci-lint` as `references/go.md` describes, if installed.
 - Unit: `go test -race ./...`
 - Integration: `go test -race -tags integration ./...`
 - Simulation: `go test -race -run Sim ./...`, then a long seed run.
