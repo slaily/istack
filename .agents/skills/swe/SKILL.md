@@ -11,11 +11,12 @@ Write Go and Python that is clean, idiomatic, and tested through behavior. Work 
 
 - `write`: implement a change, and add unit tests for the new behavior.
 - `refactor`: improve structure without changing behavior.
-- `unit`: add or improve fast, in-process tests. Includes table-driven, parametrized, property, and fuzz tests. **Default when the user asks for tests without naming a kind.**
-- `integration`: test against real dependencies: database, queue, HTTP server, filesystem.
-- `simulation`: deterministic simulation with fault injection, for concurrent, distributed, or retrying code.
+- `test`: add or improve tests for existing code, in one of three kinds:
+  - `unit` (default): fast, in-process tests. Includes table-driven, parametrized, property, and fuzz tests.
+  - `integration`: tests against real dependencies: database, queue, HTTP server, filesystem.
+  - `simulation`: deterministic simulation with fault injection, for concurrent, distributed, or retrying code.
 
-Infer the mode from the request. Ask only when the request fits two modes. In the three test modes, do not change production code unless a test exposes a bug. Report the bug first.
+Infer the mode and the test kind from the request. Use `unit` when the request names no kind. Ask only when the request fits two modes or two kinds. In `test` mode, do not change production code unless a test exposes a bug. Report the bug first.
 
 ## Gotchas
 
@@ -43,9 +44,9 @@ Infer the mode from the request. Ask only when the request fits two modes. In th
 | Mode | Read |
 |---|---|
 | `write`, `refactor` | `references/clean-code.md`, plus `references/testing.md` when adding tests |
-| `unit` | `references/testing.md` |
-| `integration` | `references/testing.md`, `references/integration.md` |
-| `simulation` | `references/testing.md`, `references/simulation.md`, `references/clean-code.md` ("Assertions") |
+| `test`, `unit` | `references/testing.md` |
+| `test`, `integration` | `references/testing.md`, `references/integration.md` |
+| `test`, `simulation` | `references/testing.md`, `references/simulation.md`, `references/clean-code.md` ("Assertions") |
 
 In every mode:
 
@@ -56,7 +57,7 @@ In every mode:
 
 1. Find the smallest change that delivers the behavior. Follow the patterns already in the package.
 2. Write the code to the loaded rules.
-3. Add unit tests for the new behavior and for each new error path. Suggest `integration` or `simulation` when unit tests cannot reach the risk.
+3. Add unit tests for the new behavior and for each new error path. Suggest an `integration` or `simulation` test when unit tests cannot reach the risk.
 
 ## Mode: refactor
 
@@ -65,35 +66,26 @@ In every mode:
 3. Change structure in small steps. Run the tests after each step.
 4. Do not change public signatures, behavior, or error types unless the user asks.
 
-## Mode: unit
+## Mode: test
 
-1. Read the code under test. List the behaviors: inputs to outputs, error paths, and the boundary where valid input becomes invalid.
-2. Write one test per behavior through the public API.
-3. Add a property or fuzz test for parsers, encoders, and pure functions with large input spaces.
+1. Pick the kind and load its references.
+2. List what to cover:
+   - `unit`: behaviors through the public API, error paths, and the boundary where valid input becomes invalid.
+   - `integration`: risks a fake cannot prove. See `references/integration.md`, "What belongs here".
+   - `simulation`: `always` invariants, `sometimes` targets, and faults. See `references/simulation.md`.
+3. Write one test per behavior or risk, following the kind's reference.
 4. Break the code once per new test and confirm the test fails. Restore the code.
-
-## Mode: integration
-
-1. List what unit tests cannot cover: queries against the real schema, wire formats, migrations, timeouts and retries against a real server.
-2. Write one test per risk, isolated from every other test.
-3. Keep integration tests out of the default unit run.
-
-## Mode: simulation
-
-1. Find every source of nondeterminism and put it behind a seam the test controls.
-2. Build the simulator loop with fault-injecting fakes.
-3. Write `always` invariants and `sometimes` targets. Check both.
-4. Run many seeds. Replay one failing seed until the bug is fixed.
+5. Run the kind's validation.
 
 ## Validate
 
 Prefer the repo's own commands from its `Makefile`, `justfile`, `Taskfile`, or CI config. Otherwise run:
 
-| Mode | Go | Python |
+| Mode and kind | Go | Python |
 |---|---|---|
 | all | `gofmt -l .` (expect no output), `go vet ./...`, `golangci-lint run` if installed | `ruff check`, `ruff format --check` |
-| `write`, `refactor`, `unit` | `go test -race ./...` | `pytest -q` |
-| `integration` | `go test -race -tags integration ./...` | `pytest -q -m integration` |
-| `simulation` | `go test -race -run Sim ./...`, then the long seed run from `references/simulation.md` | `pytest -q -k sim`, then the long seed run |
+| `write`, `refactor`, `test` `unit` | `go test -race ./...` | `pytest -q` |
+| `test` `integration` | `go test -race -tags integration ./...` | `pytest -q -m integration` |
+| `test` `simulation` | `go test -race -run Sim ./...`, then the long seed run from `references/simulation.md` | `pytest -q -k sim`, then the long seed run |
 
 Prefix Python commands with `uv run` when `uv.lock` exists. If a tool is not installed, say so in the report. Do not claim a check passed when it did not run.

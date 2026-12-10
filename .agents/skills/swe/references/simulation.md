@@ -1,6 +1,6 @@
 # Simulation tests
 
-Load in `simulation` mode. Deterministic simulation testing (DST) runs the real code against fake time, randomness, network, and storage. A seed drives every choice, so any failure replays exactly. Approach adapted from TigerBeetle's VOPR and Antithesis.
+Load for `test` mode, `simulation` kind. Deterministic simulation testing (DST) runs the real code against fake time, randomness, network, and storage. A seed drives every choice, so any failure replays exactly. Approach adapted from TigerBeetle's VOPR and Antithesis.
 
 ## When to use
 
@@ -8,7 +8,7 @@ Load in `simulation` mode. Deterministic simulation testing (DST) runs the real 
 - Bugs depend on ordering: a message arrives late, a crash hits between two writes, two clients race.
 - Unit and integration tests pass, but production shows rare failures nobody can reproduce.
 
-Do not use simulation for pure functions. Use a property test in `unit` mode.
+Do not use simulation for pure functions. Use a property test of the `unit` kind.
 
 ## 1. Control every source of nondeterminism
 

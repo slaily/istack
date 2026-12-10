@@ -1,6 +1,6 @@
 # Integration tests
 
-Load in `integration` mode. Integration tests run code against real dependencies. They still follow `testing.md`: no mocks, one behavior per test, outcome assertions.
+Load for `test` mode, `integration` kind. Integration tests run code against real dependencies. They still follow `testing.md`: no mocks, one behavior per test, outcome assertions.
 
 ## What belongs here
 

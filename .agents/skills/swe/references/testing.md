@@ -59,7 +59,7 @@ Do not assert on call counts or argument lists through a mocking library.
 - Make tests deterministic. Inject the clock, seed randomness, and never call the real network.
 - Make every test own its data. No test depends on another test's side effects or on run order.
 - See every new test fail once before you trust it.
-- Keep unit tests fast, under ~100 ms each. Tests that need a real database, queue, or server belong in `integration` mode.
+- Keep unit tests fast, under ~100 ms each. Tests that need a real database, queue, or server belong in the `integration` kind.
 - Use property tests or fuzz tests for parsers, encoders, and pure functions with large input spaces.
 - Assert on error identity or type. Do not assert on error message text unless the message is the contract.
 - Test the boundary where valid input becomes invalid: the last valid value and the first invalid one. Clearly valid and clearly invalid cases miss off-by-one bugs.

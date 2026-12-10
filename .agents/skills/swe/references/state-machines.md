@@ -42,6 +42,6 @@ Load when the code has a status or state field, several related booleans, or tra
 
 ## When to go further
 
-If the machine talks to other components over a network or storage that can fail, test it in `simulation` mode.
+If the machine talks to other components over a network or storage that can fail, add a `simulation` test.
 
 If the state machine spans several processes or nodes, with retries, leader election, or exactly-once delivery, the design itself can be wrong. Suggest the `tla` skill to model-check the design before more code is written.
