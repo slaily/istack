@@ -1,6 +1,6 @@
 # Go
 
-Opinionated defaults. Sources: Go Code Review Comments, the Google Go Style Guide, and the Uber Go Style Guide. The repo's own conventions and `.golangci.yml` override these.
+Opinionated defaults. The repo's own conventions and `.golangci.yml` override these.
 
 ## Errors
 

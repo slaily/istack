@@ -36,7 +36,7 @@ Rules for every language. The repo's own conventions override these.
 
 ## Assertions
 
-Separate bugs from expected errors. Handle expected errors: bad input, a network failure, a missing record. Assert on bugs: states the code must never reach. (TigerBeetle's TigerStyle.)
+Separate bugs from expected errors. Handle expected errors: bad input, a network failure, a missing record. Assert on bugs: states the code must never reach.
 
 - Assert preconditions on entry, postconditions before return, and invariants after each state change.
 - Assert the positive and the negative space: what must hold, and what must never hold.

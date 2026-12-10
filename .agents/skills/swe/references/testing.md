@@ -4,11 +4,9 @@ Language-agnostic rules for every test kind. Tool names for each language live i
 
 **Test outcomes, not interactions. Replace dependencies with stubs and fakes. Do not use mocks.**
 
-Sources: Kent Beck's Test Desiderata, *Software Engineering at Google* (chapters 11–13), John Hughes's *How to Specify It!*, Antithesis.
-
 ## The quality bar
 
-Judge every test against Kent Beck's Test Desiderata. A good test is:
+Judge every test against these properties. A good test is:
 
 | Property | Meaning |
 |---|---|
@@ -29,7 +27,7 @@ The properties trade off: more predictive tests are usually slower. Choose the t
 
 ## Size and scope
 
-Size and scope are separate choices (Google):
+Size and scope are separate choices:
 
 - **Size** is what the test may use. Small: one process, no sleep, no I/O, no network. Medium: localhost only. Large: several machines.
 - **Scope** is how much code the test covers. Unit: one behavior of one unit. Integration: a few components. End-to-end: the whole system.
@@ -88,7 +86,7 @@ Do not assert on call counts or argument lists through a mocking library.
 
 ## Property-based tests
 
-Use properties for parsers, encoders, data structures, and pure functions with large input spaces. Choose properties from these five kinds (Hughes):
+Use properties for parsers, encoders, data structures, and pure functions with large input spaces. Choose properties from these five kinds:
 
 | Kind | Checks | Example |
 |---|---|---|
@@ -102,7 +100,7 @@ Prefer model-based and metamorphic properties. Invariant properties alone miss m
 
 ## Always and sometimes
 
-Terms from Antithesis, used by property, stateful, and simulation tests:
+Used by property, stateful, and simulation tests:
 
 - **always**: a property that must hold every time it is checked. One failure fails the test.
 - **sometimes**: a state or event that must happen at least once across the run.

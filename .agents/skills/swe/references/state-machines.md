@@ -1,6 +1,6 @@
 # State machines
 
-Load when the code has a status or state field, several related booleans, or transitions spread across files. Approach adapted from TigerBeetle (assertions everywhere, deterministic simulation) and Antithesis (`always` and `sometimes` properties).
+Load when the code has a status or state field, several related booleans, or transitions spread across files.
 
 ## Spot an implicit state machine
 

@@ -2,8 +2,6 @@
 
 Load when a test targets ordering, concurrency, retries, or faults across components. Deterministic simulation testing (DST) runs the real code against simulated time, randomness, network, and storage. A seed drives every choice, so any failure replays exactly. Tool names for each language live in `go.md` and `python.md`.
 
-Sources: FoundationDB's simulation testing, TigerBeetle's VOPR (safety, liveness, and protocol-aware simulation), Antithesis.
-
 ## When to use
 
 - The code has concurrency, retries, timeouts, or I/O across several components.
@@ -24,14 +22,14 @@ Put each source behind a seam the test owns. The production code receives it thr
 | Storage | Store interface | In-memory store that fails writes, tears writes, and loses unsynced data on crash |
 | Scheduling | Caller decides what runs next | Simulator picks the next event from a seeded queue |
 
-Run the whole simulated system on one thread, as FoundationDB does. The simulator delivers one event at a time. Real threads and real schedulers break replay.
+Run the whole simulated system on one thread. The simulator delivers one event at a time. Real threads and real schedulers break replay.
 
 ## 2. Build the simulator loop
 
 1. Read the seed from a flag or environment variable. Generate one if absent. Print it before the run starts.
 2. Build the system from the real code and the simulated dependencies, all derived from the seed.
 3. **Safety phase.** Run a random workload: client operations mixed with faults. Each step picks one event from the seed. After every step, check the `always` invariants. Stop at the first violation and print the seed and step number.
-4. **Liveness phase.** Pick a core: the minimum set of components that must stay available, such as a quorum. Restart and reconnect every core component. Keep faults outside the core permanent. Run without new faults, then check within a timeout that the core makes progress: requests complete, replicas converge, queues drain. (TigerBeetle's liveness mode. Healing everything hides bugs that only appear while part of the system stays down.)
+4. **Liveness phase.** Pick a core: the minimum set of components that must stay available, such as a quorum. Restart and reconnect every core component. Keep faults outside the core permanent. Run without new faults, then check within a timeout that the core makes progress: requests complete, replicas converge, queues drain. Do not heal everything: some bugs only appear while part of the system stays down.
 5. At the end, check the `sometimes` targets.
 
 Keep a simple model of the expected state next to the real system when one exists, such as a map of committed values. Compare the system to the model in the `always` checks.
@@ -49,7 +47,7 @@ Keep a simple model of the expected state next to the real system when one exist
 Inject faults as workload events, from the seed:
 
 - Network: drop, delay, duplicate, reorder, partition, heal.
-- Network "swizzle-clog" (FoundationDB): pick a random subset of nodes, clog their connections one by one, then unclog them in a random order. It finds deep bugs that single partitions miss.
+- Network swizzle-clog: pick a random subset of nodes, clog their connections one by one, then unclog them in a random order. It finds deep bugs that single partitions miss.
 - Process: crash and restart. Keep durable state, lose volatile state. Slow one process down.
 - Storage: failed write, torn write, unsynced data lost on crash, slow sync.
 - Time: clock jumps forward, timers fire late.

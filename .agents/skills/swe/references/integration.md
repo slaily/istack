@@ -2,8 +2,6 @@
 
 Load when a test needs a real database, queue, server, or filesystem. Integration tests still follow `testing.md`: no mocks, one behavior per test, outcome assertions. Tool names for each language live in `go.md` and `python.md`.
 
-Sources: Martin Fowler (*IntegrationTest*, *ContractTest*, *The Practical Test Pyramid*), *Software Engineering at Google* chapter 14, Testcontainers documentation.
-
 ## Narrow by default
 
 - **Narrow**: exercise only the code that talks to one dependency, against a real local instance of that dependency. Fast enough for every pipeline run.
