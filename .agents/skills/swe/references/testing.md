@@ -59,9 +59,22 @@ Do not assert on call counts or argument lists through a mocking library.
 - Make tests deterministic. Inject the clock, seed randomness, and never call the real network.
 - Make every test own its data. No test depends on another test's side effects or on run order.
 - See every new test fail once before you trust it.
-- Keep unit tests fast, under ~100 ms each. Tag integration tests and run them separately.
+- Keep unit tests fast, under ~100 ms each. Tests that need a real database, queue, or server belong in `integration` mode.
 - Use property tests or fuzz tests for parsers, encoders, and pure functions with large input spaces.
 - Assert on error identity or type. Do not assert on error message text unless the message is the contract.
+- Test the boundary where valid input becomes invalid: the last valid value and the first invalid one. Clearly valid and clearly invalid cases miss off-by-one bugs.
+
+## Always and sometimes
+
+Terms from Antithesis, used by property, stateful, and simulation tests:
+
+- **always**: a property that must hold every time it is checked. One failure fails the test.
+- **sometimes**: a state or event that must happen at least once across the run. Use it to prove the generated inputs reached the cases that matter.
+
+A randomized test with `always` checks and no `sometimes` checks can pass while exercising only trivial inputs. For each randomized test, list the interesting states and confirm each one was reached:
+
+- Python: call `hypothesis.event(...)` and run with `--hypothesis-show-statistics`, or count in a variable and assert after the run.
+- Go: count in a map declared outside `rapid.Check`, then `t.Fatalf` after the run if a state is missing.
 
 ## Anti-patterns
 

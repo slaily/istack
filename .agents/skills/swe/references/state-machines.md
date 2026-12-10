@@ -24,8 +24,7 @@ Load when the code has a status or state field, several related booleans, or tra
 - Assert the positive and the negative space: what must hold, and what must never hold. Example: a shipped order has a tracking number, and a pending order has none.
 - Call the invariant check after every transition in tests, and at trust boundaries in production code: after a load, before a save.
 - Pair critical checks. Check the same property before a write and after the matching read.
-- Go: return a wrapped `ErrInvariant` from the check. Panic only if the repo already uses panics for invariants. Never log and continue.
-- Python: raise an explicit exception. Do not use `assert` for invariants in production code.
+- Follow `clean-code.md` ("Assertions") for how to fail an invariant check in Go and Python.
 
 ## Test the machine
 
@@ -37,10 +36,12 @@ Load when the code has a status or state field, several related booleans, or tra
 3. **Inject faults through fakes.** Let the fake store or fake network fail, time out, or return duplicates as one of the generated actions. Check that the invariants still hold.
 4. **Prove the run reached the interesting states.** A property test that never leaves the initial state passes without testing anything.
    - Python: call `hypothesis.event(f"state={s}")` in each rule and run with `--hypothesis-show-statistics`. Every state must appear.
-   - Go: count visited states inside the `rapid.Check` body and `t.Fatalf` if a known state was never reached.
+   - Go: count visited states in a map declared outside `rapid.Check`. After `rapid.Check` returns, `t.Fatalf` if a known state was never reached.
    - If a state never appears, fix the generators or preconditions. Do not delete the state from the check.
 5. **Keep runs reproducible.** Inject the clock and seed randomness. Use `testing/synctest` (Go 1.25+) for timers and goroutines. Rerun a failure with the seed or failure file the tool prints.
 
 ## When to go further
+
+If the machine talks to other components over a network or storage that can fail, test it in `simulation` mode.
 
 If the state machine spans several processes or nodes, with retries, leader election, or exactly-once delivery, the design itself can be wrong. Suggest the `tla` skill to model-check the design before more code is written.
