@@ -2,14 +2,9 @@
 
 Load for Go files. The repo's conventions and `.golangci.yml` override these.
 
-## Principles
-
-- Accept interfaces, return concrete types; define interfaces where they are consumed.
-- Every goroutine has an owner that knows how it stops.
-- Test with the stdlib and hand-written fakes.
-
 ## Best practices
 
+- Accept interfaces, return concrete types; define interfaces where they are consumed.
 - Wrap with `%w` when callers may inspect the cause, `%v` to hide it.
 - Use a sentinel error when callers branch on identity, a typed error when they need fields.
 - Return a wrapped `ErrInvariant` for a violated invariant; panic only if the repo already does.

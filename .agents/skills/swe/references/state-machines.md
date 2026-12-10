@@ -2,12 +2,6 @@
 
 Load when the code has a status or state field, related booleans, or transitions spread across files.
 
-## Principles
-
-- Make the state machine explicit.
-- Make illegal states unrepresentable.
-- Check invariants after every transition.
-
 ## Best practices
 
 - Define one state type and put every transition in one `transition(state, event) -> (state, error)` function or table.

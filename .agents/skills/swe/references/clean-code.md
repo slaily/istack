@@ -2,14 +2,10 @@
 
 Load for any code change.
 
-## Principles
-
-- Keep it small: delete before abstracting, and add nothing nobody asked for.
-- Keep side effects at the edges and logic in pure functions.
-- Handle expected errors; assert on bugs.
-
 ## Best practices
 
+- Keep side effects at the edges and logic in pure functions.
+- Handle expected errors; assert on bugs.
 - Duplicate twice, abstract on the third time.
 - Inject dependencies through constructors or parameters.
 - Validate once, at the boundary, and fail fast there.

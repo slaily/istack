@@ -2,14 +2,11 @@
 
 Load when writing any test. Go tools live in `go.md`.
 
-## Principles
+## Best practices
 
 - Test outcomes through the public API, not implementation details.
 - Push each test to the smallest size and scope that catches the bug.
 - Only a behavior change should require editing an existing test.
-
-## Best practices
-
 - Choose doubles in order: the real dependency if fast and deterministic, else a fake (small working implementation), else a stub (canned answers).
 - Make fakes honor the real contract: same errors, ordering, and limits. Run one contract test suite against both the fake and the real implementation.
 - When the call is the outcome (email sent, event published), use a recording fake and assert on what it stored.

@@ -2,12 +2,6 @@
 
 Load when a test targets ordering, concurrency, retries, or faults across components.
 
-## Principles
-
-- One seed drives every choice, so every failure replays exactly.
-- Run the real code against simulated time, randomness, network, and storage.
-- Check safety after every step and liveness after faults stop.
-
 ## Best practices
 
 - Put time, randomness, network, storage, and scheduling behind seams the test owns.

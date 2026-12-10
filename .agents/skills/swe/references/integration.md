@@ -2,15 +2,10 @@
 
 Load when a test needs a real database, queue, server, or filesystem.
 
-## Principles
+## Best practices
 
 - Test only what a fake cannot prove.
 - Prefer narrow tests: one real dependency, run locally.
-- Match production: same engine, version, and config path.
-- Every test owns its data.
-
-## Best practices
-
 - Cover each serialization boundary: queries against the real schema, migrations (up, down, up with data), wire formats, queue semantics, real configuration loading, timeouts and retries.
 - Run each fake's contract test suite against the real dependency.
 - Use the repo's existing setup for dependencies; default to Testcontainers.
