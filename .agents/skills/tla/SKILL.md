@@ -49,7 +49,3 @@ If the user brings an existing `.tla` file, start at step 3. Ask for the list fr
 ## Where files go
 
 Follow the repo's existing spec location. Otherwise put files in `specs/<name>/`. Propose the path before writing.
-
-## Handoff to code
-
-Each counterexample is a test case. Suggest that the `swe` skill turn each trace into a test in the code's own language, so the design bug stays guarded after it is fixed.
