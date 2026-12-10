@@ -1,6 +1,6 @@
 ---
 name: tla
-description: Model a design or existing code in TLA+ and model-check it with TLC in one pass. Use when asked to write a TLA+ spec, model-check a protocol, verify a distributed or concurrent design, check a state machine for race conditions or deadlocks, find a counterexample, or check an existing .tla file. Not for unit or property tests of code (use swe).
+description: Model a design or existing code in TLA+ and model-check it with TLC in one pass. Use when asked to write a TLA+ spec, model-check a protocol, verify a distributed or concurrent design, check a state machine for race conditions or deadlocks, find a counterexample, or check an existing .tla file. Not for unit or property tests of code.
 ---
 
 # TLA

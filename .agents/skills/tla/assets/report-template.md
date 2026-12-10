@@ -39,4 +39,4 @@
 ## Next steps
 
 - <design fixes>
-- <tests to add with `swe`, one per counterexample>
+- <regression tests to add, one per counterexample>
