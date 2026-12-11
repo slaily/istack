@@ -16,7 +16,8 @@ Turn a design or code into a TLA+ spec, model-check it with TLC, and report what
 - A liveness property without fairness fails on a stuttering counterexample: the system just stops. Add `WF_vars` or `SF_vars` to `Spec` for each action that must eventually happen.
 - Every action must give every variable a next value, or list it in `UNCHANGED`. A missing variable is the most common TLC error in generated specs.
 - The module name must match the file name: `MODULE Payment` lives in `Payment.tla`.
-- TLC writes `states/` and `*_TTrace_*.tla` files next to the spec. Pass `-metadir` with a temp directory so these never land in the repo.
+- `-metadir` moves only `states/`. On a violation TLC still writes `<Name>_TTrace_*.tla` and `.bin` next to the spec. Pass `-noGenerateSpecTE` too.
+- `pcal.trans` overwrites `<Name>.cfg` unless you pass `-nocfg`, and it leaves a `<Name>.old` backup next to the spec. Delete the backup.
 - "No error found" on 40 distinct states means the model is too small or the spec is stuck. Read the state count in every report.
 
 ## Setup
@@ -33,15 +34,16 @@ Copy this checklist and tick each step.
 
 - [ ] **1. Model.** Read the design or code. List the variables, the actions, the invariants (what must always hold), and the liveness properties (what must eventually happen). Confirm the list with the user before writing TLA+.
 - [ ] **2. Specify.** Write `<Name>.tla` and `<Name>.cfg` with a small model. Read `references/modeling.md` first.
-- [ ] **3. Parse.** Run SANY. Fix parse errors until the spec is clean.
+- [ ] **3. Parse.** If the spec has a `--algorithm` block, translate it with `pcal.trans` first. Run SANY. Fix parse errors until the spec is clean.
 - [ ] **4. Check.** Run TLC. Read `references/tlc.md` for commands, config, and output.
   - On a violation, decide: is the spec wrong, or is the design wrong? Explain the counterexample as numbered plain-language steps.
   - Fix a spec bug and rerun. Stop after 3 failed fix attempts and ask the user.
   - Report a design bug. Do not edit the spec to hide it.
-- [ ] **5. Prove it can fail.** Do both checks, then restore the spec:
+- [ ] **5. Prove it can fail.** Copy the spec and its configs to the run's temp directory and make every change there. Never edit the spec in place.
   - **Mutation:** weaken one guard in `Next` per invariant. TLC must report a violation.
   - **Reachability:** for each key state, add an invariant that says the state is never reached. TLC must report a violation with a trace to that state.
-  - If TLC still passes, the invariant is vacuous or the state is unreachable. Fix the spec.
+  - **Liveness:** for each `P ~> Q`, add the invariant `~P`. TLC must reach `P`. Then remove one fairness condition the property depends on. TLC must report a temporal violation.
+  - If TLC still passes, the property is vacuous or the state is unreachable. Fix the spec.
 - [ ] **6. Report.** Fill `assets/report-template.md`.
 
 If the user brings an existing `.tla` file, start at step 3. Ask for the list from step 1 only if the spec does not make it clear.

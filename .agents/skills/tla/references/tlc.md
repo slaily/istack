@@ -4,21 +4,28 @@ Load in step 4, before running TLC.
 
 ## Commands
 
-Set `JAR="$TLA2TOOLS_JAR"` and a temp metadir. Run from the spec directory.
+Create one temp directory per run and keep its path. Run from the spec directory.
 
 ```bash
+JAR="$TLA2TOOLS_JAR"
+RUN="$(mktemp -d)"; echo "$RUN"
+
+# Translate PlusCal (only if the spec has a --algorithm block)
+java -cp "$JAR" pcal.trans -nocfg Lock.tla && rm -f Lock.old
+
 # Parse
 java -cp "$JAR" tla2sany.SANY Lock.tla
 
 # Model-check
 java -XX:+UseParallelGC -cp "$JAR" tlc2.TLC \
-  -config Lock.cfg -workers auto -metadir "$(mktemp -d)" \
-  -dumpTrace json "$(mktemp -d)/trace.json" Lock.tla
+  -config Lock.cfg -workers auto -metadir "$RUN/states" \
+  -noGenerateSpecTE -dumpTrace json "$RUN/trace.json" Lock.tla
 ```
 
 - Use `-workers auto` for exhaustive checks.
 - Use `-simulate num=<N> -depth <D>` only when the exhaustive state space does not finish. Report simulation results as "no violation found in N random runs", never as "verified".
-- Read the JSON trace when the text trace is long.
+- Read `$RUN/trace.json` when the text trace is long.
+- Rerun `pcal.trans` after every edit to the `--algorithm` block. SANY checks the stale translation otherwise.
 
 ## Config
 
