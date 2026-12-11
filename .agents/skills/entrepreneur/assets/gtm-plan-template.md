@@ -10,7 +10,7 @@
 
 ## Recommendation
 
-[The plan. Cite every framework used.]
+[The plan.]
 
 ## Tests
 

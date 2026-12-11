@@ -9,19 +9,19 @@
 
 ## Framework
 
-[Framework name and source. Why it fits.]
+[Framework name. Why it fits.]
 
 ## Diagnosis
 
-[What the framework shows. Cite sources.]
+[What the framework shows.]
 
 ## Math (cash problems only)
 
-| Metric | Inputs | Calculation | Result | Target | Source |
-|---|---|---|---|---|---|
-| Runway | | | | | |
-| Burn multiple | | | | | |
-| CAC payback | | | | | |
+| Metric | Inputs | Calculation | Result | Target |
+|---|---|---|---|---|
+| Runway | | | | |
+| Burn multiple | | | | |
+| CAC payback | | | | |
 
 ## Actions
 

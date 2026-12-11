@@ -5,13 +5,13 @@
 
 ## Claimed defensibilities
 
-| Defensibility | NFX type | Live or planned | Evidence | Verdict | Source |
-|---|---|---|---|---|---|
-| | | | | real / false positive / weak | |
+| Defensibility | Type | Live or planned | Evidence | Verdict |
+|---|---|---|---|---|
+| | | | | real / false positive / weak |
 
 ## False positives rejected
 
-- [Claim] — [why it is not a network effect or not defensible] — [source]
+- [Claim] — [why it is not a network effect or not defensible]
 
 ## Durability check
 

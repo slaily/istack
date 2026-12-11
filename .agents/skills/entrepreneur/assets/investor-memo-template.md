@@ -33,7 +33,7 @@
 - **Rung:**
 - **90-day proof that retires the risk:**
 
-## First-meeting questions an NFX partner would ask
+## First-meeting questions a VC partner would ask
 
 1.
 2.

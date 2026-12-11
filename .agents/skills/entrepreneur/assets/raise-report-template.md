@@ -2,7 +2,7 @@
 
 **Date:** [date]  
 **Round:** [pre-seed / seed / Series A]  
-**Market regime:** [downturn / upturn / VC 3.0 boom, as the founder sees it]
+**Market regime:** [downturn / upturn / boom, as the founder sees it]
 
 ## Readiness check
 

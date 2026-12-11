@@ -9,8 +9,8 @@
 
 ## Direction checks
 
-| Check | Finding | Evidence | Source |
-|---|---|---|---|
+| Check | Finding | Evidence |
+|---|---|---|
 | Technology window and stage | | | |
 | Critical mass: enabling tech | | | |
 | Critical mass: economic impetus | | | |
@@ -26,7 +26,7 @@
 
 ## Wedge
 
-- **Wedge:** [one of the 12 killer wedges]
+- **Wedge:** [killer wedge from `direction.md`]
 - **First customers (white-hot center):**
 - **Graduation path:**
 

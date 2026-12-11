@@ -5,19 +5,19 @@
 
 ## Where you are
 
-| Exit signal for this step | Met? | Evidence | Source |
-|---|---|---|---|
-| | yes / no / unknown | | |
+| Exit signal for this step | Met? | Evidence |
+|---|---|---|
+| | yes / no / unknown | |
 
 **Earlier steps with missing evidence:** [list, or "none"]
 
 ## PMF level (B2B only)
 
 - **Level:** [1 Nascent | 2 Developing | not yet Level 1]
-- **Benchmarks met / missed:** [customers, ARR, how the last 5 customers arrived, renewals, NRR. Quote each benchmark with "2024, B2B".]
+- **Benchmarks met / missed:** [customers, ARR, how the last 5 customers arrived, renewals, NRR.]
 - **Yellow flags present:**
 
-For consumer, PLG or marketplace products, replace this section with the NFX retention tests from `early-traction.md`.
+For consumer, PLG or marketplace products, replace this section with the retention tests from `early-traction.md`.
 
 ## The gap that blocks the next step
 
@@ -25,9 +25,9 @@ For consumer, PLG or marketplace products, replace this section with the NFX ret
 
 ## This week
 
-| Action | Pass signal | Fail signal | Source |
-|---|---|---|---|
-| | | | |
+| Action | Pass signal | Fail signal |
+|---|---|---|
+| | | |
 
 ## Exit criteria for the next step
 

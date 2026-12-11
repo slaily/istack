@@ -6,18 +6,18 @@
 
 ## Current learning speed
 
-| Metric | Now | Target | Source of target |
-|---|---|---|---|
-| Prototype → ship | | | |
-| V1 → V2 | | | |
-| Experiments per week | | | |
-| Decision turnaround (one-way doors) | | | |
+| Metric | Now | Target |
+|---|---|---|
+| Prototype → ship | | |
+| V1 → V2 | | |
+| Experiments per week | | |
+| Decision turnaround (one-way doors) | | |
 
 ## Scorecard
 
-| Dimension | Score (1–5) | Evidence | Source |
-|---|---|---|---|
-| [dimension from references/speed.md] | | | |
+| Dimension | Score (0–3) | Evidence |
+|---|---|---|
+| [dimension from `speed.md`] | | |
 
 ## Fake-speed traps found
 
