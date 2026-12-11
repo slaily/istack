@@ -4,7 +4,7 @@
 **Output:** review comments in chat, in the format below.
 
 - [ ] Read the draft. Do not edit it.
-- [ ] Check the draft in the check order of `references/style-rules.md`.
+- [ ] Check the draft against `references/style-rules.md`.
 - [ ] Report findings in this format. Give a fix only when it is not obvious.
 
 ```
