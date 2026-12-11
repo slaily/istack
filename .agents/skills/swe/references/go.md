@@ -1,12 +1,5 @@
 # Go
 
-Load for Go files. The repo's conventions and linter config override these.
-
-## Linters
-
-- Run the repo's `golangci-lint` config. Without one, run `golangci-lint run --enable=revive,errorlint,containedctx,nilnil` (staticcheck and govet are on by default).
-- The linters enforce initialisms, MixedCaps, error-string format, receiver names, `else` after `return`, `ctx` position, doc comments, `%w` use, copied mutexes, and leaked cancels. Fix their findings instead of restating those rules.
-
 ## Naming
 
 - Name a package for what it provides.
