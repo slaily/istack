@@ -1,6 +1,6 @@
 # Testing
 
-Load when writing any test. Go tools live in `go.md`.
+Load when writing any test.
 
 ## Scope
 

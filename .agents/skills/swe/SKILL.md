@@ -1,6 +1,6 @@
 ---
 name: swe
-description: Write, test, and refactor code to a clean-code and testing standard, with Go idioms. Use when asked to write or change Go code, add or improve tests in any language, write unit, integration, property, fuzz, or simulation tests, add fault injection or deterministic simulation, refactor or clean up code, make a state machine explicit, or remove mocks from tests. Not for reviewing a PR or diff.
+description: Write, test, and refactor code to a clean-code and testing standard. Use when asked to write or change code, add or improve tests in any language, write unit, integration, property, fuzz, or simulation tests, add fault injection or deterministic simulation, refactor or clean up code, make a state machine explicit, or remove mocks from tests. Not for reviewing a PR or diff.
 ---
 
 # SWE
