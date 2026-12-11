@@ -16,7 +16,7 @@ Iliyan Slavov's opinionated AI stack.
 | `shaping` | You have a framed problem and need to compare solutions and slice them for build. |
 | `swarm` | You want to fan out parallel workers and return one consolidated report. Use for `/swarm`, 'swarm this', or parallel coverage, races, gauntlets, and exploration. |
 | `tla` | You want a design or existing code modeled in TLA+ and model-checked with TLC in one pass, with counterexamples explained and vacuity checks. Needs Java and `tla2tools.jar`. |
-| `technical-writing` | You are writing or reviewing docs, ADRs, RFCs, or READMEs. |
+| `technical-writer` | You are writing or reviewing docs, ADRs, RFCs, or READMEs. |
 | `unslop-skills` | You want to audit and refactor an existing skill. |
 | `writer` | You want to write a blog post or essay one mode at a time: research, ideate, draft, or review. |
 
