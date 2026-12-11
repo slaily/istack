@@ -18,7 +18,7 @@ Iliyan Slavov's opinionated AI stack.
 | `tla` | You want a design or existing code modeled in TLA+ and model-checked with TLC in one pass, with counterexamples explained and vacuity checks. Needs Java and `tla2tools.jar`. |
 | `technical-writing` | You are writing or reviewing docs, ADRs, RFCs, or READMEs. |
 | `unslop-skills` | You want to audit and refactor an existing skill. |
-| `writer` | You want to write a blog post or essay one mode at a time: research, ideate, draft, review, revise, or polish. |
+| `writer` | You want to write a blog post or essay one mode at a time: research, ideate, draft, or review. |
 
 ## Setup
 
