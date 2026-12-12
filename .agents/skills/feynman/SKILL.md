@@ -82,47 +82,14 @@ Draw it this way:
 
 ## Quiz
 
-- Ask 3 questions, one per turn: one recall, one application, one "spot the error".
+- Ask 3 questions: one recall, one application, one "spot the error".
+- Give no hints during the quiz. The first answer counts.
 - If teach-back ran, aim the questions at the gaps it found. Otherwise, aim them at the most common misconceptions about the topic.
 - Ask for a one-line answer to the recall question. Options would turn recall into recognition.
-- Give the application and "spot the error" questions A/B/C options built from real misconceptions. Put the correct answer in a different position each time.
-- After each answer, give feedback, then the next question.
-- When they miss one, have them explain the right answer in their own words before the next question.
-
-If the session has a tool that asks the user a multiple-choice question with clickable options (such as `AskUserQuestion`), use it for each A/B/C question. Put the question type and number in the header, such as "Q2 · Apply". Give each option a short label. If the tool requires an option description, restate the option in other words. Never say in a description whether the option is right, or why.
-
-Otherwise, format each A/B/C question like this. For the recall question, replace the options and the last line with *Answer in one line.*
-
-```markdown
-**Question 2 of 3 · Application**
-
-<one-line scenario or question>
-
-- **A.** <option>
-- **B.** <option>
-- **C.** <option>
-
-*Reply with A, B or C.*
-```
-
-Format feedback like this:
-
-```markdown
-✅ **Correct: B.** <one line on why>
-```
-
-```markdown
-❌ **Not quite. It's B.** <one line on why their option is tempting and wrong>
-```
-
-At the end, show the result like this:
-
-```markdown
-**Score: 2 / 3**
-
-1. ✅ <what it tested>
-2. ❌ <what it tested>
-3. ✅ <what it tested>
-
-**Review next:** <the one idea behind the missed question>
-```
+- Ask the application and "spot the error" questions with the `AskUserQuestion` tool:
+  - Give 3 options built from real misconceptions. Put the correct one in a different position each time.
+  - Put the question number and type in the header, such as "Q2 · Apply".
+  - Restate each option in its description. Never say in a description whether the option is right.
+- If `AskUserQuestion` is not available, list the options as A, B and C and ask for the letter.
+- After each answer, start with ✅ or ❌, name the right answer, and give one line on why.
+- At the end, give the score, a ✅ or ❌ for each question with what it tested, and the one idea to review next.
