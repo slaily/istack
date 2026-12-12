@@ -1,6 +1,6 @@
 ---
 name: feynman
-description: Use when the user wants to learn, understand, study or master a concept, not just get an answer. Triggers include "teach me", "help me understand", "I don't get", "explain X so it sticks", "walk me through", "ELI5", "explain like I'm 5", "quiz me on", "draw me a diagram of", "visualize how X works". Prefer it over a one-shot explanation when the goal is learning. Not for quick factual lookups, or for diagrams of the user's own code or architecture for docs.
+description: Use when the user wants to learn, study or master a concept, not just get an answer. Triggers include "teach me", "help me understand", "I don't get", "explain X so it sticks", "ELI5", "quiz me on", "test me on", "draw me a diagram of", "visualize how X works", "Feynman technique". Not for quick factual lookups, debugging, or explaining or diagramming the user's own code.
 ---
 
 # Feynman
