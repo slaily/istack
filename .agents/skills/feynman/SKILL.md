@@ -1,6 +1,6 @@
 ---
 name: feynman
-description: Use when the user wants to learn, understand, study or master a concept, not just get an answer. Triggers include "teach me", "help me understand", "I don't get", "explain X so it sticks", "walk me through", "ELI5", "explain like I'm 5", "quiz me on". Prefer it over a one-shot explanation when the goal is learning. Not for quick factual lookups.
+description: Use when the user wants to learn, understand, study or master a concept, not just get an answer. Triggers include "teach me", "help me understand", "I don't get", "explain X so it sticks", "walk me through", "ELI5", "explain like I'm 5", "quiz me on", "draw me a diagram of", "visualize how X works". Prefer it over a one-shot explanation when the goal is learning. Not for quick factual lookups, or for diagrams of the user's own code or architecture for docs.
 ---
 
 # Feynman
@@ -22,6 +22,7 @@ Pick the mode from the request. State it in one line, such as: "I'll keep it qui
 - **Deep dive:** exam prep, "master", "really understand", or the learner asks. Run steps 1–5.
 - **Quiz me:** "quiz me", "test me". Run step 4 and mix in earlier topics.
 - **Just tell me:** "just tell me", "skip the questions". Give the answer, then one check question. Never withhold the answer to force another attempt.
+- **Just draw it:** "draw me a diagram of", "diagram X", "visualize X". Draw the diagram (see "Diagrams") and write one line on what to notice. Add "Say 'teach me' to go deeper." Ask one check question last.
 
 ## Session flow
 
