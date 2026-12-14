@@ -6,7 +6,7 @@
 
 ## Context
 
-Yotpo's knowledge is scattered, and some of it isn't written down at all. Agents can't search it in one place, so they work with partial context or rebuild knowledge that already exists. 
+Acme's knowledge is scattered, and some of it isn't written down at all. Agents can't search it in one place, so they work with partial context or rebuild knowledge that already exists. 
 
 Agents need one place to find what the company knows, and teams need an easy way to add what is missing.
 
@@ -14,10 +14,10 @@ Agents need one place to find what the company knows, and teams need an easy way
 
 ### 1. One monorepo for the brain
 
-Team and company-wide knowledge live in one repo, `yotpo-brain`:
+Team and company-wide knowledge live in one repo, `acme-brain`:
 
 ```text
-yotpo-brain/
+acme-brain/
 ├── teams/
 │   └── <team>/
 │       ├── README.md           ← who the team is and what it owns
@@ -51,15 +51,15 @@ Live systems are the source of truth for current data and have their own access 
 
 ### 3. One managed knowledge base for agents
 
-All published knowledge is indexed by one Amazon Bedrock Managed Knowledge Base, which reads from one S3 bucket. Each repo publishes its OpenWiki to the bucket, and `yotpo-brain` publishes team and company-wide knowledge, always from git:
+All published knowledge is indexed by one Amazon Bedrock Managed Knowledge Base, which reads from one S3 bucket. Each repo publishes its OpenWiki to the bucket, and `acme-brain` publishes team and company-wide knowledge, always from git:
 
 ```text
-s3://yotpo-brain/
+s3://acme-brain/
 ├── repos/
 │   └── <repo>/          ← each repo's OpenWiki (the OpenWiki ADR)
 ├── teams/
-│   └── <team>/          ← from yotpo-brain/teams/<team>/
-└── org/                 ← from yotpo-brain/org/
+│   └── <team>/          ← from acme-brain/teams/<team>/
+└── org/                 ← from acme-brain/org/
 ```
 
 We use one knowledge base so that a single search ranks results across all repos and teams. Its size doesn't require a split (Appendix: sizing). We use a managed one because AWS runs the index, embeddings and reranking, and it is the only kind that AgentCore Gateway can expose directly to agents.
@@ -96,7 +96,7 @@ A separate user shows which project uses the brain, and lets us revoke one witho
 
 ## References
 
-- The OpenWiki ADR, OpenWiki for agents (ADR 0001 in yotpo-ai-marketplace): https://github.com/YotpoLtd/yotpo-ai-marketplace/blob/main/plugins/yotpo-common/docs/adr/0001-openwiki-for-agents.md
+- The OpenWiki ADR, OpenWiki for agents (ADR 0001 in acme-ai-marketplace): https://github.com/acme-org/acme-ai-marketplace/blob/main/plugins/acme-common/docs/adr/0001-openwiki-for-agents.md
 - Amazon Bedrock Knowledge Bases, connecting through AgentCore Gateway: https://docs.aws.amazon.com/bedrock/latest/userguide/kb-gateway-target.html
 
 ## Appendix: sizing

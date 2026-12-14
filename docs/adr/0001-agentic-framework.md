@@ -20,7 +20,7 @@ Two tools can provision these resources, and neither covers a whole project on i
 * Give teams high developer velocity without making them wait for another team to provision infrastructure.
 * Let teams use any AWS service their agent logic requires.
 * Keep strict guardrails and governance over the core AgentCore platform.
-* Minimize the continuous engineering and maintenance burden on the joint OCTO/DevOps effort.
+* Minimize the continuous engineering and maintenance burden on the joint Platform/DevOps effort.
 * Keep the local development and inspection loop identical regardless of which tool provisions the project.
 * Avoid owning AWS CDK. When the AgentCore CLI schema does not cover something, the only way forward is to maintain and extend the CDK stack it generates. We do not want a third tool.
 
@@ -28,7 +28,7 @@ Two tools can provision these resources, and neither covers a whole project on i
 
 ### Option 1: Centralized infrastructure
 
-All infrastructure lives in a central `agentic-infra` repository. Teams submit requests, and OCTO/DevOps writes the Terraform and provisions the resources.
+All infrastructure lives in a central `agentic-infra` repository. Teams submit requests, and Platform/DevOps writes the Terraform and provisions the resources.
 
 * **Trade-offs:** This gives maximum security and full visibility of resources. It also creates a large bottleneck. Wait times grow, and the infrastructure team must constantly learn application logic to provision correctly.
 
@@ -40,7 +40,7 @@ Teams own the infrastructure for their AgentCore projects in their own repositor
 
 ### Option 3: YAML-driven infrastructure
 
-Teams define their infrastructure needs in a YAML file. A custom orchestrator built by OCTO/DevOps parses the YAML, generates Terraform, and provisions it.
+Teams define their infrastructure needs in a YAML file. A custom orchestrator built by Platform/DevOps parses the YAML, generates Terraform, and provisions it.
 
 * **Trade-offs:** This gives an excellent developer experience that requires no infrastructure knowledge. But it needs large engineering effort to build and maintain. No YAML schema can cleanly cover every custom AWS use case.
 
@@ -48,9 +48,9 @@ Teams define their infrastructure needs in a YAML file. A custom orchestrator bu
 
 Chosen option: **Option 2: Decentralized infrastructure**.
 
-It is the only option that removes the operational bottleneck completely and minimizes the maintenance burden on OCTO/DevOps, who no longer have to write wrappers for standard AWS services.
+It is the only option that removes the operational bottleneck completely and minimizes the maintenance burden on Platform/DevOps, who no longer have to write wrappers for standard AWS services.
 
-To close the gap in infrastructure knowledge, OCTO/DevOps builds and maintains exactly two things:
+To close the gap in infrastructure knowledge, Platform/DevOps builds and maintains exactly two things:
 
 1. **Reusable infrastructure** — shared GitHub Actions workflows for deploy, invoke, and similar operations, plus a Terraform module for AgentCore resources.
 2. **A scaffolding Skill** — it generates the whole project for a use case. It is not a template to copy. The agent running it has access to the reusable infrastructure and to examples in our repos when it needs to decide what to create.
@@ -72,7 +72,7 @@ Both paths install the `agentcore` CLI because it does two separate jobs: it pro
 ## Consequences
 
 * Teams get maximum flexibility and zero dependencies. They provision exactly what they need with the official AWS provider.
-* OCTO/DevOps can focus on maintaining and securing the AgentCore modules. Core platform governance stays intact.
+* Platform/DevOps can focus on maintaining and securing the AgentCore modules. Core platform governance stays intact.
 * The scaffolding Skill generates a working project, not a starting point to assemble. Setup time drops, and every project begins on the reusable infrastructure rather than as a copy of it.
 * Every project keeps the same local development loop regardless of how it deploys. Onboarding and debugging are identical across both paths.
 * No project has to edit generated CDK to get the IAM or networking it needs. That requirement routes it to Path B instead.

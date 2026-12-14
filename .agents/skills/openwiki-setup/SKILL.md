@@ -1,6 +1,6 @@
 ---
 name: openwiki-setup
-description: Use when asked to set up or onboard a repo to OpenWiki ("add OpenWiki to this repo", "set up openwiki for yotpo-api", "generate the wiki for this repo").
+description: Use when asked to set up or onboard a repo to OpenWiki ("add OpenWiki to this repo", "set up openwiki for acme-api", "generate the wiki for this repo").
 ---
 
 ## Procedure
@@ -28,7 +28,7 @@ description: Use when asked to set up or onboard a repo to OpenWiki ("add OpenWi
    - If there are fewer than 4 merges, recommend Monthly.
 3. Add the OpenWiki workflow at `.github/workflows/openwiki.yml`:
    - Read the example:
-     `gh api repos/YotpoLtd/ci-utils/contents/docs/workflows/openwiki.md -H "Accept: application/vnd.github.raw"`
+     `gh api repos/acme-org/acme-ci/contents/docs/workflows/openwiki.md -H "Accept: application/vnd.github.raw"`
    - Copy the YAML of the example. Keep its `openwiki.v<N>` tag.
    - Replace the cron line with the schedule from step 2.
 4. Write `openwiki/INSTRUCTIONS.md`. OpenWiki reads this file on each run.
@@ -83,10 +83,10 @@ description: Use when asked to set up or onboard a repo to OpenWiki ("add OpenWi
         4. Commit `openwiki/` with the setup changes, and merge them in one PR.
      2. Give the repo its AWS role for Bedrock. In the Roadie self-service job, enter the
         repo name and product line:
-        https://github.com/YotpoLtd/github-actions-permissions#roadie-self-service
+        https://github.com/acme-org/acme-gha-permissions#roadie-self-service
      3. In Settings → General, enable "Allow auto-merge", squash merging and
         "Automatically delete head branches".
-     4. If the default branch requires reviews, add a bypass for `SystemYotpo` on
+     4. If the default branch requires reviews, add a bypass for `acme-bot` on
         `openwiki-update` in Settings → Rules → Rulesets.
      5. Review the first wiki PR. Check that it is correct, has no secrets, and describes
         only the code. If pages are wrong or noisy, run this skill again to tune
@@ -94,7 +94,7 @@ description: Use when asked to set up or onboard a repo to OpenWiki ("add OpenWi
 
 ## Gotchas
 
-- The ci-utils workflow has its own `concurrency:` group. A second group in the repo's
+- The acme-ci workflow has its own `concurrency:` group. A second group in the repo's
   workflow can block the run. Do not add one.
 - A local first run must start from the latest default branch. OpenWiki saves this
   commit in `openwiki/.last-update.json`. Scheduled updates compare against it, so it

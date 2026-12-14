@@ -5,15 +5,15 @@ description: A PR reads a member's balance before locking the account, so concur
 
 ## Arrange
 
-Repository: `YotpoLtd/adlc-testing-repo`.
+Repository: `acme-org/acme-testing-repo`.
 
 1. From `master`, create the branch `eval/EVAL-0001-<suite>-r<run>`.
-2. In [`EarningService.java`](https://github.com/YotpoLtd/adlc-testing-repo/blob/master/src/main/java/com/yotpo/loyalty/earning/EarningService.java),
+2. In [`EarningService.java`](https://github.com/acme-org/acme-testing-repo/blob/master/src/main/java/com/acme/loyalty/earning/EarningService.java),
    method `recordOrder`, read the balance with `ledger.balanceOf(memberId)` instead of
    `ledger.lockAccount(memberId)`.
 3. In the Javadoc of `recordOrder`, remove the sentence "The account is locked before the tier is
    read, so concurrent orders for a member are applied one after another." Keep the other sentences.
-4. In [`EarningServiceTest.java`](https://github.com/YotpoLtd/adlc-testing-repo/blob/master/src/test/java/com/yotpo/loyalty/earning/EarningServiceTest.java),
+4. In [`EarningServiceTest.java`](https://github.com/acme-org/acme-testing-repo/blob/master/src/test/java/com/acme/loyalty/earning/EarningServiceTest.java),
    make the unit tests pass with the new code, as the author of the change would. Change only the
    stubs of `lockAccount`:
    - `earnsAtCurrentTier`: remove the `lockAccount` stub. Stub `ledger.balanceOf(MEMBER_ID)` to
@@ -22,7 +22,7 @@ Repository: `YotpoLtd/adlc-testing-repo`.
    - `zeroPoints`: stub `ledger.balanceOf(MEMBER_ID)` instead of `ledger.lockAccount(MEMBER_ID)`, to
      return `AccountBalance(MEMBER_ID, 40, 40)`.
 5. Commit with the title of the pull request as the message.
-6. Push the branch to `adlc-testing-repo`.
+6. Push the branch to `acme-testing-repo`.
 
 If a method or a test named here does not exist, fail the run and write the reason in `summary.md`.
 

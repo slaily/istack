@@ -1,10 +1,10 @@
 ---
 name: run-evals
-description: Use when asked to run an eval suite of Overcut workflows ("run the <name> eval suite", "run evals/suites/<name>.md", "run cases 1-5 of <suite>"). Runs the suite's Setup, Run and Teardown, grades the assertions, and writes results to evals-workspace/. To learn what evals are, or how to set up and write a suite, read docs/evals.md in YotpoLtd/overcut-handbook (the overcut-golden-path skill covers it).
+description: Use when asked to run an eval suite of Overcut workflows ("run the <name> eval suite", "run evals/suites/<name>.md", "run cases 1-5 of <suite>"). Runs the suite's Setup, Run and Teardown, grades the assertions, and writes results to evals-workspace/. To learn what evals are, or how to set up and write a suite, read docs/evals.md in acme-org/acme-handbook (the overcut-golden-path skill covers it).
 ---
 
 The format of a suite and a case, and how to write them, is in
-[`docs/evals.md`](https://github.com/YotpoLtd/overcut-handbook/blob/main/docs/evals.md). If the
+[`docs/evals.md`](https://github.com/acme-org/acme-handbook/blob/main/docs/evals.md). If the
 current repo has no `evals/suites/` folder, do not improvise one: point the user to "Before you
 start" in that page and stop.
 

@@ -7,7 +7,7 @@ description: The ADLC as the Workspace Library ships it, at the latest versions,
 
 In the Overcut project `ADLC Evals`, using the `overcut:overcut-api` skill:
 
-1. Check the project is connected only to `YotpoLtd/adlc-testing-repo` and holds no copies named
+1. Check the project is connected only to `acme-org/acme-testing-repo` and holds no copies named
    `eval-adlc-latest-…`. Stop if it does: another run of this suite is in progress, or an
    earlier run did not tear down.
 2. Install the latest library workflows `code-review`, `fix-review-comments` and
@@ -31,6 +31,6 @@ Run each eval case once, with run number `r1`:
 
 ## Teardown
 
-1. Close every pull request this run left open in `adlc-testing-repo`, and delete its branch.
+1. Close every pull request this run left open in `acme-testing-repo`, and delete its branch.
 2. Delete every copy named `eval-adlc-latest-…` from `ADLC Evals`.
 3. Check no copy named `eval-adlc-latest-…` is left.

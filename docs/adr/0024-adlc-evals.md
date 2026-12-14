@@ -27,19 +27,19 @@
     - **Act** starts the ADLC on it, for example by opening a PR and triggering the orchestration.
     - **Assert** checks the outcome a person sees.
   - Eval suites reference eval cases instead of copying them, so one eval case can be reused by eval suite that needs it.
-  - Both live in `adlc-evals` repo, one file each:
+  - Both live in `acme-evals` repo, one file each:
     ```
     evals/
     ├── suites/   # one eval suite per file, e.g. reviewer-opus-5-5.md
     └── cases/    # one eval case per file, e.g. 0001-sql-injection-flagged.md
     ```
-- **Real pull requests.** `pr-review` starts only on a PR event, so every check starts with a real PR: `adlc-evals` pushes an eval case's branch to `adlc-testing-repo` and opens the PR there.
+- **Real pull requests.** `pr-review` starts only on a PR event, so every check starts with a real PR: `acme-evals` pushes an eval case's branch to `acme-testing-repo` and opens the PR there.
 - **Two new repos: one runs the checks, the other is what they run against.**
-  - `YotpoLtd/adlc-evals` holds the eval suites, the eval cases and the GitHub workflows that run them. It is not onboarded to ADLC, so changing a check never starts the orchestration.
-  - `YotpoLtd/adlc-testing-repo` is onboarded to ADLC like a team repo, and holds only sample code.
+  - `acme-org/acme-evals` holds the eval suites, the eval cases and the GitHub workflows that run them. It is not onboarded to ADLC, so changing a check never starts the orchestration.
+  - `acme-org/acme-testing-repo` is onboarded to ADLC like a team repo, and holds only sample code.
 - **A dedicated Overcut project, `ADLC Evals`.**
-  - It is the only project connected to `adlc-testing-repo`, so no team's pipeline ever starts on a test PR.
-  - `adlc-evals` may commit there without asking, to install and remove each eval suite's copies. This applies only to `ADLC Evals`.
+  - It is the only project connected to `acme-testing-repo`, so no team's pipeline ever starts on a test PR.
+  - `acme-evals` may commit there without asking, to install and remove each eval suite's copies. This applies only to `ADLC Evals`.
 - **Each eval suite run gets its own isolated Overcut resources.** The eval suite prepares an environment in `ADLC Evals`: copies of the orchestration, workflows and agents from the library, with its changes applied, such as a different model for an agent, or a workflow with a step added, removed or edited. All its eval cases run in that environment, and at the end it is removed, so nothing leaks into the next run. Each environment's PR trigger is scoped to its eval suite's branches, so a PR starts only its own eval suite's orchestration, and eval suites can run in parallel. Apart from the eval suite's changes, the scope is the only difference from the library. Each copy's name carries its eval suite's ID, as described under Naming.
 - **Naming.**
   - A name says what makes the thing different, in as few words as stay unambiguous, and never repeats what its context already says. Names are lowercase kebab-case.
@@ -51,10 +51,10 @@
     - agents: `eval-reviewer-opus-5-5-code-reviewer-v0.1.0`, and the same for the others
   - In `ADLC Evals` this replaces the rule that installed copies keep the library name verbatim; the library name stays in the copy's name, so the version under test is still visible.
 - **Scheduled runs catch regressions.** The same eval cases run on a fixed schedule, so a regression shows up even when nothing changed on our side, for example after an Overcut release or a model update.
-- **Manual runs on demand.** Any eval suite can also be started by hand, by triggering the GitHub workflow in `adlc-evals` or with the `run-evals` skill from the `yotpo-overcut` plugin, without waiting for the schedule.
+- **Manual runs on demand.** Any eval suite can also be started by hand, by triggering the GitHub workflow in `acme-evals` or with the `run-evals` skill from the `acme-overcut` plugin, without waiting for the schedule.
 - **Model comparison.** An eval suite sets the candidate model on temporary agent copies, so an experiment never changes what teams or scheduled runs use. It is compared with the library as it is, run back to back on the same eval cases, which shows whether the candidate is cheaper, faster or better.
 - **Changing the model teams use.** The model is set on the Overcut Workspace Library Agents, which every team shares, so a change reaches all teams at once. It is made only after a model comparison favours it, and by the Office of the CTO, who own the library.
-- **A PAT for GitHub access.** `adlc-evals` will open PRs in `adlc-testing-repo` and read their comments, labels and CI results. GitHub's built-in workflow token works only in its own repo, so `adlc-evals` will use one fine-grained PAT with access to `adlc-testing-repo` only.
+- **A PAT for GitHub access.** `acme-evals` will open PRs in `acme-testing-repo` and read their comments, labels and CI results. GitHub's built-in workflow token works only in its own repo, so `acme-evals` will use one fine-grained PAT with access to `acme-testing-repo` only.
 - **Results in Databricks, on an Evals dashboard page.** Test and eval results go to `dev.ai_dlc_metrics`, next to the PR-loop data from [0017](0017-pr-review-loop-ground-truth-in-databricks.md), and to an Evals page on the `AI-DLC Metrics` dashboard. The page shows:
   - **Regressions:** the pass rate of each assertion per eval case over time.
   - **Model comparison:** cost, speed and quality of each model on the same eval cases.
@@ -62,7 +62,7 @@
 
 ## Rejected
 
-- **Keeping the checks in `adlc-testing-repo`.** That repo is onboarded to ADLC, so every change to a check would start the pipeline it is meant to test.
+- **Keeping the checks in `acme-testing-repo`.** That repo is onboarded to ADLC, so every change to a check would start the pipeline it is meant to test.
 - **Installing once and changing the copies in place for experiments.** An experiment would leak into the next scheduled run.
 - **Keeping library names verbatim in `ADLC Evals`.** Parallel eval suites would create resources with the same name, impossible to tell apart in the UI and the logs.
 - **Keeping changed orchestrations, workflows and agents as exported JSON in the repo.** Exports are hard to read and review. An eval suite describes the resources and their changes in words, and an agent creates the environment from that with the Overcut skills and API.
@@ -72,8 +72,8 @@
 ## Consequences
 
 - **Every run costs money.** It spends Overcut tokens, workspace slots and CI minutes, and each extra model in a comparison is another full run.
-- **`adlc-evals` needs two more credentials, each limited to what it uses.**
+- **`acme-evals` needs two more credentials, each limited to what it uses.**
   - An Overcut API token that can read runs, and create, commit and remove orchestrations, workflows and agents, in `ADLC Evals` only.
   - A Databricks credential that can write the eval tables in `dev.ai_dlc_metrics`.
 - **Evals compete with teams for Overcut capacity.** Workspace slots are shared, so parallel eval suites can delay teams' pipelines. Eval runs cap their parallelism and are scheduled off-hours.
-- **`adlc-testing-repo` must keep up with the ADLC contract.** When a library version needs repo changes, the test repo needs them too, or every eval case fails for a reason unrelated to the change under test.
+- **`acme-testing-repo` must keep up with the ADLC contract.** When a library version needs repo changes, the test repo needs them too, or every eval case fails for a reason unrelated to the change under test.
