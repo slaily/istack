@@ -19,6 +19,7 @@ Write clean code and tests that check behavior.
 
 - Any code change: `references/clean-code.md`.
 - Go files: `references/go.md`.
+- Code that handles untrusted input, auth, secrets, files, shell, outbound HTTP, dependencies, CI workflows, or LLM calls: `references/security.md`. Suggest the `security` skill when the user wants a security audit.
 - Status or state fields, related booleans, or transitions spread across files: `references/state-machines.md`.
 - Writing tests: `references/testing.md`, plus the file for the test kind:
 
