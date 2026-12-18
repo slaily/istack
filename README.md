@@ -11,6 +11,7 @@ Iliyan Slavov's opinionated AI stack.
 | `swe` | You want code written, tested, or refactored to a clean-code standard; tests are unit by default, integration, or simulation, with stubs and fakes, never mocks. |
 | `architect` | You need to design a system, module, or component from scratch across distributed systems, agentic workloads, or cloud infrastructure. |
 | `security` | You want code or a design checked for exploitable vulnerabilities, including LLM, agent, MCP, supply-chain, and CI risks. Maps the attack surface, then reports each finding with a traced path and proof. |
+| `personal-brand` | You want your LinkedIn brand as the software factory voice planned and checked, not drafted: plan, check, profile, engage, proof, or review. Pair with `writer` for drafting. |
 | `openwiki-setup` | You want to onboard a repo to OpenWiki. |
 | `entrepreneur` | You want startup coaching, one decision and one mode at a time: checkup, bootstrap, idea, speed, moat, gtm, raise, operate, or investor-lens. Keeps a `startup/profile.md` between sessions. |
 | `feynman` | You want to learn or master a concept with the Feynman technique: predict, explain simply, teach back, and a short quiz, with visual diagrams. |
