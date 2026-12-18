@@ -10,23 +10,23 @@
 
 ## Counts
 
-- `<question_id>`: <n positive> of <n> sessions (mean <value>), <n unverified>
+- `<question_id>`: <n yes> of <n> sessions, <n unverified>
 
 ## Ranked sessions
 
-Ranked by `<question_id>`.
+Ranked by yes answers to `<question_id>`.
 
-- `<session id>` · <project> · <value> — <one-line gist>
+- `<session id>` · <project> · <n yes answers> — <one-line gist>
 
 ## Evidence
 
 ### `<session id>`
 
-- `<question_id>` = <value> (confidence <c>): "<quote>" — line <n> · <timestamp>
+- `<question_id>` = <yes | option>: "<quote>" — line <n> · <timestamp>
 
 ## Unsure or unverified
 
-- `<session id>` · `<question_id>`: <near 0.5 | low confidence | no quote | quote does not support answer>
+- `<session id>` · `<question_id>`: <no quote | quote not at cited line | quote does not support answer>
 
 ## Proposed changes
 
