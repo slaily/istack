@@ -6,6 +6,7 @@ Iliyan Slavov's opinionated AI stack.
 
 | Skill | Use when… |
 |---|---|
+| `agent-trace-analyzer` | You want to learn from past Claude Code or Codex sessions: what you keep correcting, unfinished tasks, and candidate `CLAUDE.md` / `AGENTS.md` lines or skill fixes, each backed by quoted transcript evidence. |
 | `code-review` | You need a diff or PR reviewed. Emits structured findings, a score, and an `APPROVE` / `COMMENT` / `REQUEST_CHANGES` verdict. |
 | `swe` | You want code written, tested, or refactored to a clean-code standard; tests are unit by default, integration, or simulation, with stubs and fakes, never mocks. |
 | `architect` | You need to design a system, module, or component from scratch across distributed systems, agentic workloads, or cloud infrastructure. |
