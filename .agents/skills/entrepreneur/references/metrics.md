@@ -1,24 +1,7 @@
 # Metrics
 
-Load in modes `operate`, `raise`, and `investor-lens` when the founder gives numbers. Check the definition before the value. Runway, burn multiple, CAC-payback formula, and Rule of 40 are in `operating.md`. Quote only benchmarks stated here; never fill a missing one from memory. Segment is B2B SaaS unless a line says otherwise.
-
-## Questions
-
-1. Is that number bookings, billings, or recognized revenue? Does ARR include services or one-time fees?
-2. Is your growth rate CMGR or a simple average of monthly rates?
-3. Is churn gross or net, logo or dollar, monthly or annual?
-4. What is paid CAC next to blended CAC? Which costs are in it?
-5. Is LTV built on revenue, gross profit, or contribution margin?
-6. What are logo churn, dollar churn, and net retention? Which segment drags the blended rate?
-7. What share of churn happens in year one? What are the top two coded reasons? How many days to first value?
-8. For AI products: what is retention rebased to M3, and M12 / M3? Which cohort retains best? Do you bill monthly or annually?
-9. What are your efficiency score and growth endurance over the last two years?
-10. What would you have to believe, in 3–5 inputs, to hit next year's plan? Which input is already off?
-11. What is liquid cash after receivables, restricted cash, and covenant minimums? Which payables land in the next 90 days?
-12. What probability does your revenue plan have? Your cash plan? When did you last update the forecast?
-13. Why do newer cohorts retain worse, why is CAC rising, why did organic stall?
-
 ## Definitions
+- Assume B2B SaaS unless a line names another segment.
 
 - Separate bookings (contract value), billings, and recognized revenue. LOIs and verbal deals are none of them.
 - ARR counts recurring subscription revenue only. Never multiply one month's all-in bookings by 12.
@@ -31,8 +14,7 @@ Load in modes `operate`, `raise`, and `investor-lens` when the founder gives num
 - LTV = monthly contribution margin × lifespan, lifespan = 1 / monthly churn. Example: $60 × (1 / 0.04) = $1,500. With thin data, report 12- and 24-month historical LTV, or assume 3–4 years (SMB) and 5–7 years (enterprise).
 - Any LTV basis works if stated. Compare a ratio only with benchmarks on the same basis. Use contribution margin to set the CAC ceiling.
 - Define "active" for active users. Treat downloads as vanity; show cohort engagement.
-- Net burn is the true burn. Use the `operating.md` monthly net burn for runway, smoothed with a 3-month average; an annual average lags.
-- Investors read size first (revenue, GMV, bookings), then growth.
+- Net burn is the true burn. Use the `operate.md` monthly net burn for runway, smoothed with a 3-month average; an annual average lags.
 - Avoid: LOIs or signed TCV in the revenue line → separate bookings, billings, revenue.
 - Avoid: one month × 12 with services included → recurring revenue only.
 - Avoid: volatile months averaged to a high MoM → CMGR.
@@ -53,7 +35,6 @@ Load in modes `operate`, `raise`, and `investor-lens` when the founder gives num
 - Write the financial hypothesis: the 3–5 inputs you must believe to hit the goal. Mark each proven or disproven against actuals.
 - Track usage as an input metric, even in B2B with annual contracts.
 - Write one definition for each non-GAAP metric. Present forecasts as ranges.
-- Say when a benchmark comes from VC portfolios; it is a top-company subset.
 - Avoid: TCV-chasing reps pushing long, services-heavy deals → pay on CMRR and prepayment.
 - Avoid: KPI beats and misses reviewed with no change in tactics → tie each KPI to an action; cut to 5–6.
 - Avoid: a VC benchmark quoted as "typical SaaS" → say it is a top-company subset.
@@ -61,7 +42,7 @@ Load in modes `operate`, `raise`, and `investor-lens` when the founder gives num
 ## Unit economics
 
 - CAC payback: use under 3–6 months as the Seed–A gate. Extend toward 12 months only after payback was short and retention flattened. Treat 24 months as a ceiling for a scaled enterprise seller near exit. Measure quarterly per unit and per sales org.
-- Consumer LTV:CAC: 3x+ reached within 5 years. Per $100 of S&M: 2x gives about 16% operating margin, 3x about 33%, 5x about 46%. Those margins traded near 1.5x, 5.3x, and 8.4x forward gross profit; 2x → 3x can nearly triple value. Prefer monthly-cohort LTV against that month's CAC.
+- Consumer LTV:CAC: 3x+ reached within 5 years. Per $100 of S&M: 2x gives about 16% operating margin, 3x about 33%, 5x about 46%. Prefer monthly-cohort LTV against that month's CAC.
 - A customer is profitable only once LTV/CAC passes 1x.
 - Efficiency score = ARR growth % + FCF margin %. 40+ is the gold standard; public cloud median is about 33. Example: 50% + (−20%) = 30. Benchmark with stock comp included.
 - Before about $10M ARR, judge spend by the growth it buys and unit economics. At scale, in a tight market, or near a PE exit, hold the 40 line.
@@ -73,15 +54,17 @@ Load in modes `operate`, `raise`, and `investor-lens` when the founder gives num
   5. People: span of control 5+ (under 3 is a flag); involuntary attrition under 5% suggests weak performance management; require a written case for backfills.
   6. Pricing: raise 3–7% a year with grace periods; default to annual upfront.
 - Make a cost reset large enough to avoid a second round.
+- Label every spend line a burn-sink or an investment with its reason. Name the unsaturated channels, the segments you will drop, and the features that drive retention.
 - Avoid: a second cost-cut round → one substantial reset.
 - Avoid: free implementation to close deals → charge or move it to partners.
 - Avoid: heavy stock comp flattering margins → benchmark with it included.
+- Avoid: spend with no reason tied to growth → label each line sink or investment.
 
 ## Growth
 
 - Scorecard at $1M–$10M ARR: gross and net retention, ARR growth, CAC payback, LTV/CAC, gross margin, growth endurance, efficiency score, FCF margin.
 - Growth endurance = next year's growth / this year's; about 70% is typical. To grow 100%+ at $10M ARR, grow about 140%+ the year before.
-- Map runway to milestones in an 8-quarter plan. Prioritize the metrics behind a top-quartile next round.
+- Map runway to milestones in an 8-quarter plan.
 - Pick a product North Star that leads revenue (signed documents, API calls, activations).
 - Get strong net retention in the core ICP before expanding the product suite.
 - Hire 1–2 reps first. Add reps only when they hit quota alone and lead flow exceeds quota capacity.
@@ -148,10 +131,3 @@ Load in modes `operate`, `raise`, and `investor-lens` when the founder gives num
 - Avoid: a missed budget called "aspirational" afterwards → agree the probability before the year.
 - Avoid: a forecast untouched for a quarter → monthly updates.
 - Avoid: capacity cut after a 10% dip in one metric → apply the 10%, 2-quarter rule.
-
-## Raise and exit metrics
-
-- Before a raise in a tight market, answer with numbers: why newer cohorts retain worse, why CAC is rising, why organic stalled. Fix red unit economics before scaling.
-- Label every spend line a burn-sink or an investment with its reason. Name the unsaturated channels, the segments you will drop, and the features that drive retention.
-- PE buyers of software want: growth % + FCF margin % above 40 and cash-flow positive; gross dollar retention above 90%; net retention above 100%; CAC payback under 24 months; gross margin above 80%; growth vectors (cross-sell, M&A, new markets). Position for 40%+ growth at breakeven, or low growth with high profit. Under 30% growth while burning draws the least interest. Pair with the acquisition steps in `operating.md`.
-- Avoid: spend with no reason tied to growth → label each line sink or investment.

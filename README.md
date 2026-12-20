@@ -13,7 +13,7 @@ Iliyan Slavov's opinionated AI stack.
 | `security` | You want code or a design checked for exploitable vulnerabilities, including LLM, agent, MCP, supply-chain, and CI risks. Maps the attack surface, then reports each finding with a traced path and proof. |
 | `personal-brand` | You want your LinkedIn brand as the software factory voice planned and checked, not drafted: plan, check, profile, engage, proof, or review. Pair with `writer` for drafting. |
 | `openwiki-setup` | You want to onboard a repo to OpenWiki. |
-| `entrepreneur` | You want startup coaching, one decision and one mode at a time: checkup, bootstrap, idea, speed, moat, gtm, raise, operate, or investor-lens. Keeps a `startup/profile.md` between sessions. |
+| `entrepreneur` | You want startup coaching, one decision and one mode at a time: checkup, bootstrap, idea, speed, gtm, or operate. |
 | `pmf` | You are a B2B founder working toward product-market fit through founder-led sales with the PULL framework: PULL statements, call prep and review, 5-call sprints, outbound, and building to demand. Based on Rob Snyder's PULL framework. |
 | `multipliers` | Your company has paying customers and growth stalled, or you want more from the current team and budget: diagnose the stalled lever, define the ideal customer, choose a price strategy and raise prices, rework positioning, compute the churn ceiling, or read an A/B test. Adapted from Jason Cohen's [asb-skills](https://github.com/asmartbear/asb-skills) (CC BY 4.0). |
 | `feynman` | You want to learn or master a concept with the Feynman technique: predict, explain simply, teach back, and a short quiz, with visual diagrams. |

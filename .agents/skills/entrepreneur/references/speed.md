@@ -1,112 +1,82 @@
 # Speed
 
-Load in mode `speed`. Check direction before rate: going fast on the wrong idea has no value (see `direction.md`).
+## Steps
+1. Get the stage, the headcount, and the current project from the founder.
+2. If the company is before PMF, also load `early-traction.md`.
+3. Get the founder's definition of one experiment.
+4. Get four numbers: prototype→ship time, V1→V2 time, experiments each week, and decision turnaround for one-way doors. Write UNKNOWN for each missing number.
+5. Score each dimension in "Audit dimensions" from 0 to 3. Use only evidence that the founder gives.
+6. Do not average the scores.
+7. If the Direction score is 0 or 1, tell the founder that the company may be in slow water. Recommend `idea` mode before any speed fix.
+8. Find each fake-speed trap from the Avoid lines in "Real vs fake speed". Give the sign and the fix for each trap.
+9. Pick the three dimensions with the lowest scores. These are the three bottlenecks.
+10. For each bottleneck, name the cause: mindset, decisions, org, or tooling.
+11. For each bottleneck, give one fix that the team can start this week.
+12. For each fix, give one metric that shows progress within 30 days.
+13. Write the result with `speed-audit-template.md`.
 
-## Questions
-
-1. What is your timeline for the current project? Who outside your industry would do it in one-tenth of the time?
-2. What is live now that was not live last week?
-3. What were your last prototype→ship and V1→V2 times? Is the trend shrinking?
-4. What counts as one experiment? How many did you run last week and last month? What is your hit rate?
-5. When did you last debrief a win? What did it change?
-6. Which decisions have been open for more than a week? Who owns each one?
-7. What is not shipped because it is not perfect?
-8. What could you borrow instead of inventing?
-9. What share of engineering time goes to measurement?
-10. Before the next hire: did you honestly test whether AI can do the work?
-11. Is the team in person, and near its talent, capital, and customers?
-12. How much thinking time is on the CEO's calendar this week?
+## Audit dimensions
+- 1, Speed bar: a named benchmark that is 10x faster for the current project.
+- 2, Direction: the technology window is open, the water is fast-moving, and the core segment is white-hot (`idea.md`).
+- 3, Language: a one-line customer promise that the team repeats.
+- 4, Decision latency: no decision open for more than a week; one owner for each decision.
+- 5, Experiment rate: experiments each week and each month, with the unit defined.
+- 6, Learning speed: prototype→ship and V1→V2 times, with a shrinking trend.
+- 7, Learning rituals: a debrief after each iteration, wins included.
+- 8, Data: a daily report; a written definition for each KPI; the share of engineering time on measurement.
+- 9, Org: outcome roles; a human, AI, and review map; in person; a team size that fits its water.
+- 10, Quality bar: an eval bar that blocks slop.
+- 11, Revenue speed: willingness to pay tested; paid pilots.
+- 12, Network position: the team is near its talent and its customers.
+- 13, Responsiveness: turnaround on customer and team email.
 
 ## Speed bar and mindset
-
-- Set the speed bar from a 10x faster benchmark, often from outside the founder's industry.
+- Set the speed bar from a benchmark that is 10x faster, often from outside the founder's industry.
 - Treat the product as an experiment, not as the founder's identity: ship the core, polish later.
 - Borrow proven patterns; differentiate on one element.
-- Have co-founders name recurring stalls before launches.
 - Avoid: timelines that match "industry standard" → name the 10x benchmark.
 - Avoid: longer hours or productivity hacks as the fix → fix mindset, decisions, and org.
-- Avoid: boldness that appears only in the last months of runway → adopt it from the start.
 
 ## Real vs fake speed
-
 - Measure speed as learning-cycle time: prototype→ship and V1→V2. The trend must shrink.
 - Count only shipped, measured results.
 - Skip polish on non-core features and tests. Hold a strict eval bar on the core and on anything AI generates.
-- Avoid: token or AI usage reported as progress → cycle-time metrics.
-- Avoid: many AI drafts shipped with no quality bar → an eval bar and one person who judges "good enough to ship".
-- Avoid: busy individuals while customer metrics stay flat → share what each person creates and learns daily; count live results only.
-- Avoid: features users meet only in month 8 → cut them from the current build.
+- Avoid: token or AI usage reported as progress → report cycle-time metrics.
+- Avoid: many AI drafts shipped with no quality bar → set an eval bar and name one person who judges "good enough to ship".
+- Avoid: busy individuals while customer metrics stay flat → share what each person creates and learns each day; count live results only.
+- Avoid: features that users meet only in month 8 → cut them from the current build.
 
 ## Experiments and learning
-
-- Agree with the founder on what one experiment is before comparing pace.
 - Benchmarks by unit: small product and growth tests, 20–100 per month (fast teams: per week); strategic bets, 5–10 per seed stage without agents, 50–100 with agents.
-- Odds of at least one hit at a 5% hit rate: 10 tries ≈ 40%, 100 tries ≈ 99%.
 - Take big swings: at 10% monthly growth, look for 40%.
 - Spend 20–40% of engineering time on measurement.
 - Debrief every iteration, wins as hard as losses. Tag each: won and learned, won and did not learn, failed and learned, failed and did not learn.
 - Run experiments inside the focused segment.
-- Avoid: comparing a feature count with a copy-test benchmark → define the unit first.
-- Avoid: only low-risk A/B tweaks, with 5–20% called a win → big swings.
+- Avoid: only low-risk A/B tweaks, with 5–20% called a win → take big swings.
 - Avoid: the CEO asking for more experiments than the team → the team pushes harder than the CEO.
-- Avoid: the same mistakes repeating → debriefs and failure celebrations so people surface mistakes early.
+- Avoid: the same mistakes repeating → run debriefs and celebrate failures so people surface mistakes early.
 - Avoid: expanding into new segments before the core is white-hot → stay focused.
 - Avoid: scaling on early momentum while later cohorts worsen → check cohort quality first.
 
 ## Decisions
-
 - Decide two-way doors now. Decide one-way doors at about 70% of the information.
-- When several options work, pick one: most options work.
 - Give each decision one owner, a review date, and a reversal trigger.
-- Avoid: polling everyone on every decision → one owner.
+- Avoid: polling everyone on every decision → name one owner.
 - Avoid: decisions open for weeks → list them by age and close the two-way doors this week.
 
 ## Team and org
-
-- Stay small until the company is in fast-moving water. Each added person adds meetings; check they add output faster.
-- Ask "can AI do this?" honestly before each hire. Then hire where growth is left on the table, juniors included.
+- Stay small until the company is in fast-moving water. Each added person adds meetings; check that they add output faster.
+- Ask "can AI do this?" before each hire. Then hire where growth is left on the table, juniors included.
 - Write roles as outcomes ("grow activation"), not processes or lanes.
 - Map each outcome to human, AI, and review, and design the handoffs.
 - Work in person for early teams. Accept remote only for proven remote workers screened for speed.
-- Build near the category's talent, capital, and customers.
 - Past 3–5 teams, run a monthly planning meeting: 20% trajectory, 50% six-month plan, 30% blockers. Founders set mission and KPIs; teams own tactics.
-- Book 30–60 minutes of CEO thinking time a day.
+- Book 30–60 minutes of CEO thinking time each day.
 - Avoid: no juniors and gaps called "lean" → underbuilt is not lean.
 - Avoid: a headcount plan before an AI test → test AI first.
 - Avoid: teams that wait on central approval to ship → each team ships on its own.
 - Avoid: a CEO day run from the inbox → timebox the calendar.
 
-## Speed audit
-
-Score each dimension 0–3 with evidence the founder gives. Do not average. Act on the three lowest.
-
-| # | Dimension | Measure |
-|---|---|---|
-| 1 | Speed bar | A named 10x faster benchmark for the current project |
-| 2 | Direction | Window, fast-moving water, white-hot center (`direction.md`) |
-| 3 | Language | A one-line customer promise the team repeats |
-| 4 | Decision latency | Decisions open more than a week; one owner each |
-| 5 | Experiment rate | Experiments per week and month, unit defined |
-| 6 | Learning speed | Prototype→ship and V1→V2 times, trend shrinking |
-| 7 | Learning rituals | Debriefs per iteration, wins included |
-| 8 | Data | Daily report; KPIs precisely defined; engineering share on measurement |
-| 9 | Org | Outcome roles; human/AI/review map; in person; team small for its water |
-| 10 | Quality bar | An eval bar that blocks slop |
-| 11 | Revenue speed | Willingness to pay tested; paid pilots (`revenue-gtm.md`) |
-| 12 | Network position | Team near its talent, capital, and customers |
-| 13 | Fundraising readiness | Current and next Ladder of Proof rung known (`fundraising.md`) |
-| 14 | Responsiveness | Turnaround on customer, investor, and team email |
-
-Output the top three constraints with one action each this week. Flag "slow water?" and route to `direction.md`.
-
 ## Weekly review
-
-1. What is live now that was not live last week?
-2. What did we learn, and what changes because of it?
-3. One win and one loss, each tagged with its learning quadrant.
-4. Experiments: count, hit rate, biggest swing.
-5. Cycle-time trend.
-6. KPI delta.
-7. Blockers: handoffs and approvals the team waited on.
-
-Flag any week with zero new live items.
+- Run the review each week with seven items: what is live that was not live last week; what was learned and what changes; one win and one loss, each tagged with its learning quadrant; experiment count, hit rate, and biggest swing; cycle-time trend; KPI delta; handoffs and approvals the team waited on.
+- Flag any week with zero new live items.

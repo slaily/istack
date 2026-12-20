@@ -1,8 +1,7 @@
-# [Company] — GTM plan: [pricing | motion | naming | launch]
+# [Company] — GTM plan: [pricing | sales motion | naming | launch]
 
-**Date:** [date]  
-**Ideal customer:** [who]  
 **Question:** [the one question this plan answers]
+**Ideal customer:** [who]
 
 ## Diagnosis
 
@@ -10,12 +9,11 @@
 
 ## Recommendation
 
-[The plan.]
+[The answer to the one question.]
 
 ## Tests
 
-| Test | Hypothesis | Pass/fail threshold | Duration | Owner |
-|---|---|---|---|---|
+- **[Test]:** hypothesis [what you expect] — pass/fail [threshold] — [duration] — owner [name]
 
 ## Risks
 

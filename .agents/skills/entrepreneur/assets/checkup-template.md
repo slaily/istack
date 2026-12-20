@@ -1,32 +1,25 @@
 # [Company] — Checkup
 
-**Date:** [date]  
-**Stage:** [idea / pre-product-market fit / post-product-market fit / scaling] — placed by: [signals]
+**Date:** [date]
+**Live today:** [what is live, who uses it, how many would be very disappointed without it]
+**Stage:** idea / pre-PMF / post-PMF / scaling — **signals:** [the signals that decided it]
+**Runway:** [months] — **net burn:** [per month]
 
-## Where you are
+## Cross-stage checks
 
-- **Highest Ladder of Proof rung with evidence:**
-- **Runway band:** [months] — [what the band means]
-- **Learning speed:** [prototype-to-ship time, trend]
+- **Runway:** OK / RED — [evidence]
+- **Learning speed:** OK / RED — [evidence]
+- **Co-founder health:** OK / RED — [evidence]
+- **Direction:** OK / RED — [evidence]
 
-## Cross-stage red flags
-
-| Check | Status | Note |
-|---|---|---|
-| Runway band | ok / red | |
-| The 6 basics | ok / red | |
-| Learning speed | ok / red | |
-| Co-founder health | ok / red | |
-| Direction | ok / red | |
-
-## Next decisions (one or two)
+## Next decisions
 
 1. **Decision:** [what to decide] — **by:** [date] — **mode:** `[mode]` — **why now:** [reason]
-2.
+2. [optional second decision, same fields]
 
 ## Not now
 
-- [Topics the founder raised that can wait, and why]
+- [topic] — [why it can wait]
 
 ## Open questions
 

@@ -1,42 +1,36 @@
 # [Company or idea] — Bootstrap plan
 
-**Journey step:** 0 Founder ready | 1 Problem | 2 Promise and MVP | 3 Level 1 Nascent | 4 Level 2 Developing  
-**Stage and context:** [business type, B2B or consumer, headcount, date]
+**Context:** [business type, B2B or consumer, headcount, date]
+**Evidence:** [customers, ARR, renewals, NRR, how the last 5 customers arrived]
 
-## Where you are
+## Journey step
 
-| Exit signal for this step | Met? | Evidence |
-|---|---|---|
-| | yes / no / unknown | |
+- **Step:** 0 Founder ready / 1 Problem / 2 Promise and MVP / 3 Level 1 Nascent / 4 Level 2 Developing
+- [exit signal] — met / missing / unknown — [evidence]
+- **Earlier steps with missing evidence:** [list, or "none"]
 
-**Earlier steps with missing evidence:** [list, or "none"]
+## PMF level
 
-## PMF level (B2B only)
-
-- **Level:** [1 Nascent | 2 Developing | not yet Level 1]
-- **Benchmarks met / missed:** [customers, ARR, how the last 5 customers arrived, renewals, NRR.]
-- **Yellow flags present:**
-
-For consumer, PLG or marketplace products, replace this section with the retention tests from `early-traction.md`.
+- **B2B level:** 1 Nascent / 2 Developing / not yet Level 1 — [the benchmark it fails]
+- **Yellow flags present:** [list, or "none"]
+- **Consumer, PLG, or marketplace:** [retention test results from `early-traction.md`, in place of the two lines above]
 
 ## The gap that blocks the next step
 
-[One sentence. Name the P lever it touches: Persona, Problem, Promise, or Product.]
+- **Gap:** [one sentence]
+- **P lever:** Persona / Problem / Promise / Product
 
 ## This week
 
-| Action | Pass signal | Fail signal |
-|---|---|---|
-| | | |
+- [action] — pass: [signal] — fail: [signal]
 
-## Exit criteria for the next step
+## Exit signals for the next step
 
-- [ ]
-- [ ]
+- [exit signal]
 
 ## Hand-off
 
-[The mode that takes the next decision, and why: `idea`, `gtm`, `raise`, or `operate`. Or "stay in bootstrap".]
+[`gtm` or `operate`, and why. Or "stay in bootstrap".]
 
 ## Open questions
 

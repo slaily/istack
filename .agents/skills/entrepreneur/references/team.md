@@ -1,22 +1,5 @@
 # Team
 
-Load in mode `operate` for co-founders, hiring, executives, equity, performance, culture, leadership, layoff execution, and AI agents. Cash, cut depth, the board, and founder time are in `operating.md`.
-
-## Questions
-
-1. Without this co-founder, do you have a company? Can they keep growing with it? Did you work together on a real project before you committed?
-2. What are each founder's three non-negotiables? Does each founder's role energize them more than half the time?
-3. When did you last hold a co-founder 1:1? What was your last fight about: power, closeness, or recognition?
-4. Draw your 18-month org chart. Which roles are missing? Which leaders are V1 (0 to 1) and which are V2 (scale)?
-5. What share of your week goes to recruiting? When did you last meet a great candidate with no open role?
-6. Which open role does the most damage if you hire wrong? Is its job description written, with the pay range set?
-7. Which current hire would you not hire again today? How long have you known?
-8. Do your interviews ask about past events or hypotheticals? Which practical test does each key role use?
-9. What share of the equity pool went to the first ten hires? What do employees get at 2.5 years?
-10. Are company goals published? Does each manager hold weekly 1:1s from a hire's first week?
-11. Does anyone tell you things they will not tell the person concerned? Can every employee name the values and a ritual for each?
-12. For each AI agent: what context did it get, and who reviews its log of steps?
-
 ## Co-founder search
 
 - Fill Key Activities and Key Resources on the Business Model Canvas. The gap between what is needed and what the founder brings is the co-founder profile. Fill only gaps for the first milestone; contractors cover non-core work.
@@ -31,7 +14,7 @@ Load in mode `operate` for co-founders, hiring, executives, equity, performance,
 
 ## Co-founder conflict
 
-- Check three facets red/amber/green: vision and strategy, each founder's growth, the relationship. For the 13-item score, use the co-founder pyramid in `operating.md`.
+- Check three facets red/amber/green: vision and strategy, each founder's growth, the relationship. For the 13-item score, use "Co-founder pyramid".
 - Classify friction by the 3 Rs: Role (energized less than 50% of the time), Rules (comp, equity, commitment; write them down and recalibrate), Relationship (a loop like criticize-defend; name the loop as the enemy).
 - Set the cadence: weekly 1:1 of about 45 minutes; quarterly 2+ hours in person outside work; yearly 3–4-hour strategy session. Get outside support (shared coach, peers, therapy) before a crisis.
 - State decision rights and one owner per outcome. Debate in private; show the team one message.
@@ -40,9 +23,16 @@ Load in mode `operate` for co-founders, hiring, executives, equity, performance,
   - Care and closeness ("do you have my back?") → acknowledge, validate, own your part.
   - Respect and recognition → the credit taker says "we".
 - Give one fight rule for the next disagreement: one issue per fight; no "you always/never"; grant the excuses you give yourself; keep it short and ask them to reflect it back.
-- When only one founder talks, stay neutral and ask for the other side.
 - Avoid: "we never fight" or no time together since the team grew → co-founder 1:1s and outside support.
 - Avoid: lateness turning into "you never pull your weight" → one issue per fight.
+
+## Co-founder pyramid
+- Score each item red, amber, or green. Return 3 actions.
+- Values (3): transparent, frequent communication with no hype; every area mapped to one owner, CEO breaks ties; aligned vision on impact, kind of company, kind of work.
+- Principles (5): give co-founders public credit; 1:1s and reviews from day one; raise small pinches early and separate task from relationship conflict; disagree in private, then commit; ask for help ahead of time.
+- Failure modes (5): power and ego (unclear decision rights); misaligned destination (sell for $20M, IPO, impact); a facade from skipped 1:1s; a competency gap (re-run the gap analysis); a commitment gap (find the cause before criticizing).
+- When a role outgrows a co-founder, offer recruiting, key customers, new products, or culture.
+- Avoid: "we talk all day anyway" → 1:1s and reviews from day one.
 
 ## Hiring
 
@@ -118,16 +108,12 @@ Load in mode `operate` for co-founders, hiring, executives, equity, performance,
 - Know the details and the metrics. Delegate the decisions and the ownership.
 - Past 30–50 people, build mechanisms: test every candidate with a mission, give every project one owner who approves without escalation.
 - In a crisis, protect people's safety and livelihood first, then run strategy with wartime discipline: cut until the cuts are felt, hold one communication routine past the worst, and map every disruption vector in a continuity plan.
-- Avoid: always "crushing it" → ask for help with appropriate authenticity.
+- Avoid: always "crushing it" → name bad news and ask for help.
 - Avoid: crisis updates that stop after week one → a fixed communication routine.
 
 ## Layoffs
 
-Decide whether and how deep to cut with "Layoffs" in `operating.md`. This section is execution.
-
 - Decide by role, not person. Involve counsel and HR. Get board approval with counsel present.
-- In a team of hundreds, a broad pay cut can save roles. In a small team, cut leaders' pay as a symbol, furlough or lay off once, and protect IC pay. A 10–20% pay cut barely moves burn below hundreds of staff, and people start looking within 2–3 pay periods.
-- Consider a 3–12-month furlough first: salary stops, benefits continue.
 - Set severance by tenure: 2–4 weeks per year of service, capped at 4 or 8 weeks.
 - Have counsel check visas, adverse impact on protected groups, WARN notice, and releases.
 - The CEO owns the message. Notify each person privately and fast, two company people per call (one from HR). Script and rehearse; say it twice ("we are eliminating your role"), then wait. Give no false hope. Then address the stay team the same day.

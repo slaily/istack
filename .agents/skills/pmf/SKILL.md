@@ -1,6 +1,6 @@
 ---
 name: pmf
-description: Coach a B2B founder to product-market fit through founder-led sales with the PULL framework (Project, Unavoidable, List of options, Limitations). Modes are pull, prep, review, sprint, outbound, and build. Use when a founder asks 'who would be weird not to buy', 'write our PULL statement', 'prep my sales call', 'review this sales call transcript', 'did they pull', 'plan a sales sprint', 'nobody replies to outbound', 'customers keep asking for this feature', or 'should we run design partners'. Not for fundraising, hiring, or runway (use entrepreneur), or for pricing strategy, positioning, or churn on an established base (use multipliers).
+description: Coach a B2B founder to product-market fit through founder-led sales with the PULL framework (Project, Unavoidable, List of options, Limitations). Modes are pull, prep, review, sprint, outbound, and build. Use when a founder asks 'who would be weird not to buy', 'write our PULL statement', 'prep my sales call', 'review this sales call transcript', 'did they pull', 'plan a sales sprint', 'nobody replies to outbound', 'customers keep asking for this feature', or 'should we run design partners'. Not for hiring or runway (use entrepreneur), or for pricing strategy, positioning, or churn on an established base (use multipliers).
 ---
 
 # PMF
