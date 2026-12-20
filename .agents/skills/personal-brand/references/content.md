@@ -1,20 +1,19 @@
 # Content
 
-Load in `plan`, `check`, and `review`.
+Load in `plan` and `check`.
 
-## Topics and post shape
+## Post shape
 
-- Four topic types: the problem, why it happens, the solution, and the owner's journey (mistakes and lessons).
-- Every post has four parts in order: a question → why it matters → the owner's answer → one next step.
+- Every post has four parts in order: Dana's question → why it matters → the owner's answer → one next step.
+- The question fits in the first two lines, before "…see more".
 - The next step is either "follow for more on building a software factory" or "comment with your case". Pick one.
-- Open with the question Dana would ask, not with a statement about the owner.
 - Avoid: a post that opens with "I'm excited to share" → open with Dana's question.
 - Avoid: a list of tips with no point of view → state the answer the owner would defend.
 - Avoid: a post that only reports a success → add what broke first.
 
 ## Content matrix
 
-Rows are topics and columns are styles: step-by-step, contrarian take, my mistake, X vs Y. Each cell is one post.
+Rows are topics and columns are styles. Each cell is one post.
 
 - Repo readiness
   - Step-by-step: 5 checks before letting an agent touch a repo.
@@ -37,19 +36,25 @@ Rows are topics and columns are styles: step-by-step, contrarian take, my mistak
   - My mistake: I underestimated the fear of being replaced.
   - X vs Y: early adopters vs skeptics.
 
-- Before a plan, ask which cells the owner already used.
-- In a plan of four posts, use four different rows and at least three different styles.
 - Add a new cell only if it fits one of the four rows.
-- Avoid: two posts from the same row in one week → spread across rows.
 - Avoid: a "my mistake" post with no concrete failure → ask the owner what broke.
 
-## Deep dive
+## Plan
 
-- Once a month, plan one long post or a carousel on one row of the matrix.
-- Plan three or four short cuts of the deep dive. Each short post stands alone and uses the post shape.
-- Avoid: short posts that say "see my carousel" → each one makes its own point.
+1. Ask which cells the owner already used and what happened at work this week.
+2. Pick unused cells. In a batch of four, use four different rows and at least three styles.
+3. Write one brief per post: the cell, Dana's question, the answer the owner would defend, the proof needed, and the next step.
+4. Once a month, plan a deep dive instead: one long post or carousel on one row, plus three or four short cuts. Each cut stands alone and uses the post shape.
 
-## Reposting
+- Avoid: two posts from the same row in one week → spread across rows.
+- Avoid: short cuts that say "see my carousel" → each one makes its own point.
 
-- Every 3–4 months, repost the best posts.
-- Repost as-is, or with a new angle: a new number, a follow-up result, or a counter-argument the owner heard.
+## Check
+
+Report every failed item with the quoted line.
+
+- [ ] The question fits in the first two lines.
+- [ ] The four parts appear in order.
+- [ ] It ends with one next step, not two.
+- [ ] It ties to trust in AI-written code and is written for Dana.
+- [ ] It names a concrete failure, number, or scene from the owner's work.

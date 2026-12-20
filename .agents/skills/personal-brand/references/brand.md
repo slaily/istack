@@ -19,3 +19,4 @@ Load in every mode. If the owner rewrites any line in `profile`, offer to update
 - Secondary readers: staff and principal engineers, and AI engineering voices.
 - Avoid: posts for juniors, founders, or AI hobbyists → reframe for Dana or drop.
 - Avoid: model or tool comparisons with no link to shipping → tie to repo readiness, merge gates, ROI, or adoption.
+
