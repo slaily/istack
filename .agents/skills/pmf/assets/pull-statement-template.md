@@ -1,8 +1,5 @@
-# PULL statements
+# PULL statement — [short name]
 
-## P[n] — [short name]
-
-**Status:** hypothesis / tested in sprint [n] / repeats
 **Anecdote:** [the one real person, their role, and what happened, in their words]
 
 - **Project:** [a to-do card for this week, with no product category]
@@ -12,15 +9,21 @@
 
 **Tests:**
 
-- [ ] Cannot delay or avoid the project.
-- [ ] Cannot do the project by other means.
-- [ ] One coherent situation, not four boxes from different stories.
+- **P test:** PASS / FAIL — [why]
+- **U test:** PASS / FAIL — [why]
+- **L+L test:** PASS / FAIL — [why]
+- **One situation:** PASS / FAIL — [why]
 
 **Recap line:** "You're trying to [P] because [U]. You've looked at [L1], but it's not good enough because [L2]. Is that right?"
 **Supply line:** "We are [category] that enables [people in this situation] to do [P] without [Limitations]."
 **When line:** [the trigger moment the product is relevant, not what it is]
 
 **Size:** [people who fit the description] × [share in the stuck moment at any time] = [count]
+
+**Attack vectors** (only with more than one customer story):
+
+- [vector] — [the customer story it comes from]
+- **Recommended:** [vector] — [why it gets buyers to try to buy]
 
 **Open questions:**
 

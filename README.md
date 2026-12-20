@@ -14,7 +14,7 @@ Iliyan Slavov's opinionated AI stack.
 | `personal-brand` | You want your LinkedIn brand as the software factory voice planned and checked, not drafted: plan, check, profile, engage, proof, or review. Pair with `writer` for drafting. |
 | `openwiki-setup` | You want to onboard a repo to OpenWiki. |
 | `entrepreneur` | You want startup coaching, one decision and one mode at a time: checkup, bootstrap, idea, speed, moat, gtm, raise, operate, or investor-lens. Keeps a `startup/profile.md` between sessions. |
-| `pmf` | You are a B2B founder working toward product-market fit through founder-led sales with the PULL framework: PULL statements, call prep and review, 5-call sprints, the B2B Standard scorecard, retention, outbound, and building to demand. Based on Rob Snyder's PULL framework. |
+| `pmf` | You are a B2B founder working toward product-market fit through founder-led sales with the PULL framework: PULL statements, call prep and review, 5-call sprints, outbound, and building to demand. Based on Rob Snyder's PULL framework. |
 | `multipliers` | Your company has paying customers and growth stalled, or you want more from the current team and budget: diagnose the stalled lever, define the ideal customer, choose a price strategy and raise prices, rework positioning, compute the churn ceiling, or read an A/B test. Adapted from Jason Cohen's [asb-skills](https://github.com/asmartbear/asb-skills) (CC BY 4.0). |
 | `feynman` | You want to learn or master a concept with the Feynman technique: predict, explain simply, teach back, and a short quiz, with visual diagrams. |
 | `framing` | You have a raw feature request or complaint and need to define the problem, outcome, and appetite. |

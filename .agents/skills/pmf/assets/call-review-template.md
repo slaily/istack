@@ -1,6 +1,6 @@
 # Call review — [buyer, role] — [date]
 
-**PULL statement tested:** P[n] — [short name]
+**PULL statement tested:** [short name]
 **Source:** recording transcript / notes after the call / reconstructed from memory
 
 ## 1. Did they pull?
@@ -24,9 +24,9 @@
 
 - **Looked for PULL before showing supply:** yes / no — "[quote]"
 - **Tested not-PULL (inverted, played dumb, called it out):** yes / no — "[quote]"
-- **Positioned to their P and Limitations with no extra concepts:** yes / no — "[quote]"
-- **Bug type A (founder pitched, persuaded, or convinced):** "[quote]" — root cause: [what the founder said or showed]
-- **Bug type B (buyer question or objection):** "[quote]" — root cause: [what the founder said or showed]
+- **Positioned to their P and Limitations, with a clear category and no extra concepts:** yes / no — "[quote]"
+- **Bug type A (founder pitched, persuaded, or convinced), one line per bug:** "[quote]" — root cause: [what the founder said or showed]
+- **Bug type B (buyer question or objection), one line per bug:** "[quote]" — root cause: [what the founder said or showed]
 
 ## 5. Change
 

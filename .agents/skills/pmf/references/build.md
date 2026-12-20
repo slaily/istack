@@ -1,6 +1,15 @@
 # Building to demand
 
-Load in `build`.
+## Steps
+1. Get the feature requests or the build question from the founder.
+2. For each request, find when it came up and what happened right before.
+3. Write the demand behind each request. Do not name a feature.
+4. Pick the smallest supply that fits each demand.
+5. Mark each backlog item that no PULL buyer needs to do P. Recommend that the founder cut it.
+6. If the founder asks about design partners or a pilot, use "Design partners and pilots".
+7. If the founder asks about the first price, shape the offer with "Pricing and offer".
+8. Change each product gap that the founder names into a reason to buy.
+9. Give the result in this order: demand, smallest supply, cuts, offer.
 
 ## Demand vs supply
 - Treat demand as what the customer is trying to get done in their world; treat supply as anything you build or say (product, features, pricing, messaging).
@@ -16,7 +25,6 @@ Load in `build`.
 - Ask "When did this come up?" and "What happened right before?", not "Why?"
 - Restate the demand without naming a feature, then pick the smallest supply that fits it.
 - Worked example: requests for "permissions" traced to one contractor archiving a project for everyone; demand = "prevent one person from unknowingly archiving a project for everybody"; fix = a confirmation prompt (hours) instead of a permissions system (months, ~100x the work, permanent tax on every later feature).
-- Expect close rates near 100% when demand is understood and supply fits it.
 - Avoid: asking for requirements, showing mockups, or asking "why" → they produce supply-side justifications like "it will save me time".
 - Avoid: letting customers dictate features → they can't speak supply language.
 
@@ -33,7 +41,6 @@ Load in `build`.
 - Ship before it's ready: PULL buyers buy a rough v1, thank you for a janky MVP, and push you to improve it instead of churning.
 - Use a service or manual version first when it confirms PULL and reveals what they want.
 - Check whether the PULL fits a done-for-you service better than a tool (e.g. buyers who refuse to have their team use software want RFPs run for them).
-- Keep future optionality in the design without weakening fit to the current PULL.
 - Size a test to get a clear signal, not the minimum spend; an inconclusive tiny test is worse than a costlier clear one.
 - Avoid: a 10-slide deck arguing why the DIY option can't do it → it converts only people who'd have bought anyway.
 - Avoid: broad "platform" scope to appeal to everyone → it becomes too big for anyone to buy.
@@ -46,20 +53,15 @@ Load in `build`.
 - Avoid: abandoning the product after weak calls without checking who pulled → the signal is in the few who did.
 
 ## Design partners and pilots
-- Don't start with unpaid design partners; they create an illusion of validation and often don't buy later.
-- Don't say "we're looking for design partners" on a sales call; it sabotages the sale.
-- Don't give the product away free early; you can't tell whether PULL is real.
 - Treat pilots, POCs, trials, SOC 2, demos, and reference calls as preventers to minimize, not causes of a purchase.
+- Avoid: saying "we're looking for design partners" on a sales call → it sabotages the sale.
 - Avoid: many custom features for divergent early partners → engineering thrashes and no case study repeats.
 
 ## Pricing and offer
-- Price long-term on the value of completing their project versus the cost of the options on their list.
-- Charge early enough that a failing customer complains instead of ghosting, but not so much that deal velocity drops.
 - Keep first deals small to cut objections and approvals, especially in enterprise; velocity speeds learning.
 - Package the offer around the project, not the software (e.g. "Get your QA automated": one-month proof of concept with a money-back guarantee).
 - Frame price against DIY cost or an itemized value list; create urgency by adding value, not discounting.
-- Sell services when bootstrapping to cover cash while learning.
-- Avoid: optimizing price for revenue before the B2B Standard is met → accept the close-rate hit only later.
+- Avoid: optimizing price for revenue before the case study repeats → accept the close-rate hit only later.
 - Avoid: standard three-tier pricing pages as the early offer → design what the PULL buyer would eagerly accept.
 
 ## Reframe flaws as fit

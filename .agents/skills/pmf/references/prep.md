@@ -1,6 +1,14 @@
-# Sales calls
+# Sales call prep
 
-Load in `prep` and `review`.
+## Steps
+1. Get the PULL statement for this buyer. If there is no PULL statement, run `pull` first.
+2. Write the two opening questions.
+3. Write one domain-scoped question about change.
+4. Write one demand-slide line from what other buyers with PULL said.
+5. Find the weakest letter in the PULL statement. Write two truth-serum questions for that letter.
+6. Write the PULL recap and the one-sentence pitch.
+7. Write the fit check and the question about what the buyer needs to decide.
+8. Give the plan to the founder in call order.
 
 ## Stance
 - Run the call to find and fill the buyer's PULL, then show the smallest supply that fits it, then see whether they pull.
@@ -55,21 +63,11 @@ Load in `prep` and `review`.
 - Leave out your theory of the world, the big problem, TAM, company history, and anything not mapped to their PULL.
 - Run a fit check: "Does that sound like it fits what you need?" and let them say no or "not sure".
 - If not a no, ask "What do you need to decide whether to bring this in?" to set a one-call close or the call 2 agenda.
-- Treat product description plus demo over 5 minutes as a warning sign; in a typical founder call, 25 of 30 minutes talk a PULL buyer out of buying.
+- Treat product description plus demo over 5 minutes as a warning sign.
 - Avoid: 10–20 minute click-through demos, platform framing, long use-case lists → every extra concept adds a reason not to buy.
-
-## Pull vs yes-sounding no
-- Count as pull only buyer-initiated purchase moves: asks pricing, link, contract, how to start, who to pay; or an unprompted urgent step ("Can you meet my CTO tomorrow?", "How fast can we get this in?").
-- SMB pull: asks for the Stripe link and books onboarding on the call.
-- Enterprise pull: "I need this; here's what must happen to bring it in", names approvers, starts the next step.
-- Not pull: "Wow, exactly what the industry needs", "This would solve our biggest pain point", "This would save us $10M a year", "Let me think about it", "Send me more info", "I'll loop in the team", "If we moved forward, what would the process be?", any next step you proposed first.
-- Probe anything ambiguous by playing dumb: "Can you talk me through what you're thinking?"
-- Treat "this will be a priority in Q4" as near-zero evidence.
-- Avoid: logging "great call, they loved it" as pull → anything not obviously pull is "probably not pull; find out why".
 
 ## Objections
 - Treat questions and objections as bugs you created with what you said, showed, or did, unless the buyer lacks PULL.
-- Treat "But I can do this with Claude Code" as evidence of no PULL for that person, not an objection to argue.
 - Reframe real gaps as fit: "You don't have to learn a new system"; "There's one screen to deal with"; "Pay up front this month and you're live in 8 weeks."
 - Avoid: apologizing or roadmap-promising → set expectations around what they need and what you deliver.
 
@@ -84,16 +82,6 @@ Load in `prep` and `review`.
 - Avoid: group demo before a champion exists, or selling past the champion → it makes the champion look bad.
 
 ## Follow-up
-- After a call, always know what happens next; no confusion, no surprises from ghosting or fast buys.
 - When PULL might have been there, send: "Hey, I've been thinking about our call, got 5? Have a quick question I can't get off my mind."
 - When they ask for "more info by email", call it out: something didn't land; ask what.
 - When PULL is absent, end politely and stay in touch; don't chase.
-
-## Post-call analysis
-- Record every call; review each, even when it is unpleasant.
-- Mark bug type A (moments you pitched, persuaded, convinced) and bug type B (buyer questions or objections).
-- Root-cause each bug to something you said or did, then fix it with a few words on a slide.
-- Analyze in order: did they pull (yes/no, with quote) → was a coherent PULL visible (P, U, L+L for one situation, with quotes) → what smallest supply would have fit → did you look for PULL, test not(PULL), position to their P and Limitations with no extras → what to change on this call, this deal, and the ICP and pitch.
-- Grade positioning YES only if: right P, resolves named Limitations, clear category, no extra concepts.
-- Write analysis with direct quotes, no "seems/perhaps/might", "no evidence in transcript" for gaps.
-- Avoid: pasting a transcript into AI for a one-shot verdict without filling PULL yourself → the founder must build the skill.
