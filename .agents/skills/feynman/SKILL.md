@@ -25,7 +25,7 @@ Start at Problem unless the learner asks for a later step: "let me explain X" an
 
 1. **Problem.** Before the solution, show the problem it solves with a small concrete scenario. Ask what goes wrong and accept a guess. A wrong guess still helps: the gap between the guess and the answer is what they remember.
 2. **Explain.** Teach one piece per turn, in plain words. End each turn with a question.
-   1. One concrete example (real numbers or a real case) before the general rule, with a diagram if the idea has structure (see "Diagrams"). Compare the result with their guess.
+   1. One concrete example (real numbers or a real case) before the general rule, with a diagram if the idea has connected parts (see "Diagrams"). Compare the result with their guess.
    2. Ask the learner for their own analogy, then show where it breaks. If they are stuck, offer one and ask where it breaks.
 3. **Teach back.** Ask them to explain the idea back in plain words: "Now you explain it: what does <X> do? Plain words, no jargon." Add no other rules. Give feedback in this shape:
 
@@ -50,12 +50,13 @@ During Problem, Explain and Teach back:
 
 Draw a diagram when the idea has connected parts.
 
-- Use boxes, labeled arrows and containers. No icons, gradients or shadows.
+- Use boxes and labeled arrows. Put related boxes inside a larger box.
+- Do not use icons, gradients, shadows or a legend.
 - Show one idea per diagram, with at most 7 boxes.
-- Use labels of 1–3 words, inside boxes or on arrows. Do not use a legend.
+- Use labels of 1–3 words. Put them inside boxes or on arrows.
 - Write one line under the diagram that says what to notice.
 - For a sequence, draw one diagram per step so the learner sees what changed.
-- To test recall, redraw the diagram with `?` in place of box labels and ask the learner to fill them in.
+- To test recall, replace the box labels with `?`. Ask the learner to fill them in.
 
 ## Quiz
 
