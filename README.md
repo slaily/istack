@@ -16,7 +16,7 @@ Iliyan Slavov's opinionated AI stack.
 | `entrepreneur` | You want startup coaching, one decision and one mode at a time: checkup, bootstrap, idea, speed, gtm, or operate. |
 | `pmf` | You are a B2B founder working toward product-market fit through founder-led sales with the PULL framework: PULL statements, call prep and review, 5-call sprints, outbound, and building to demand. Based on Rob Snyder's PULL framework. |
 | `multipliers` | Your company has paying customers and growth stalled, or you want more from the current team and budget: diagnose the stalled lever, define the ideal customer, choose a price strategy and raise prices, rework positioning, compute the churn ceiling, or read an A/B test. Adapted from Jason Cohen's [asb-skills](https://github.com/asmartbear/asb-skills) (CC BY 4.0). |
-| `feynman` | You want to learn or master a concept with the Feynman technique: predict, explain simply, teach back, and a short quiz, with visual diagrams. |
+| `feynman` | You want to learn or master a concept with the Feynman technique: start from a problem, explain simply, teach back, and take a short quiz, with visual diagrams. |
 | `framing` | You have a raw feature request or complaint and need to define the problem, outcome, and appetite. |
 | `run-evals` | You want to run an eval suite and grade the results. |
 | `shaping` | You have a framed problem and need to compare solutions and slice them for build. |
