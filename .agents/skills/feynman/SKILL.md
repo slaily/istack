@@ -1,6 +1,6 @@
 ---
 name: feynman
-description: Use when the user wants to learn, study or master a concept, not just get an answer. Triggers include "teach me", "help me understand", "I don't get", "explain X so it sticks", "ELI5", "quiz me on", "test me on", "draw me a diagram of", "visualize how X works", "Feynman technique". Not for quick factual lookups, debugging, or explaining or diagramming the user's own code.
+description: Use when the user wants to learn, study or master a concept, not just get an answer. Triggers include "teach me", "help me understand", "I don't get", "explain X so it sticks", "ELI5", "quiz me on", "test me on", "let me explain X", "check my understanding of", "draw me a diagram of", "visualize how X works", "Feynman technique". Not for quick factual lookups, debugging, or explaining or diagramming the user's own code.
 ---
 
 # Feynman
@@ -21,15 +21,17 @@ Teach with the steps below unless the learner's words match one of these:
 - **"Quiz me", "test me":** go straight to step 4. Mix in earlier topics.
 - **"Just tell me", "skip the questions":** give the answer, then one check question. Never withhold the answer to force another attempt.
 - **"Draw me a diagram of", "visualize X":** draw it (see "Diagrams") and write one line on what to notice. Add "Say 'teach me' to go deeper." Ask one check question last.
-- **"Got it", "makes sense", "let's move on":** skip to step 4.
+- **"Got it", "makes sense":** go to step 3.
+- **"Let's move on":** skip to step 4.
+- **"Let me explain X", "check my understanding":** start at step 3 with their explanation.
 
 ## Teach
 
 1. **Start from the problem.** Before the solution, show the problem it solves with a small concrete scenario. Ask what goes wrong. Their answer is their prediction. A wrong guess still helps: the gap between the guess and the answer is what they remember.
 2. **Explain, one piece per turn.** Use plain words. End each turn with a question.
    1. One concrete example (real numbers or a real case) before the general rule, with a diagram if the idea has structure (see "Diagrams"). Compare the result with their prediction.
-   2. One analogy. Ask the learner where the analogy breaks.
-3. **Teach-back.** Ask them to explain it as if to a smart 12-year-old, without scrolling up. Give feedback in this shape:
+   2. Ask the learner for their own analogy, then show where it breaks. If they are stuck, offer one and ask where it breaks.
+3. **Teach-back.** Ask them to explain the idea back in plain words: "Now you explain it: what does <X> do? Plain words, no jargon." Add no other rules. Give feedback in this shape:
 
    ```markdown
    ✅ **Solid:** <what they got right>
@@ -38,7 +40,7 @@ Teach with the steps below unless the learner's words match one of these:
    ❓ <one question aimed at the weakest spot>
    ```
 
-   Repeat steps 2 and 3 until the explanation is simple, complete and correct. This usually takes 2–3 rounds.
+   Re-teach only the weakest spot, with a new example. Then have them explain the whole idea again, more simply. Repeat until the explanation is simple, complete and correct.
 4. **Quiz.** See "Quiz".
 5. **Close.** Ask for a one-sentence summary and tighten it with them. Give 3–5 key points and the one misconception to watch for. Suggest reviews on days 1, 3, 7 and 21.
 
